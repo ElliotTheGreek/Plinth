@@ -11,9 +11,9 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: dc806b92c01160047ad398f7cb13c3f6, type: 3}
   m_Name: MCPSettings
-  m_EditorClassIdentifier: MCPBridge.Editor::ElliotTheGreek.Editor.MCP.MCPSettings
+  m_EditorClassIdentifier: MCPBridge.Editor::InventaPlay.Editor.MCP.MCPSettings
   serverHost: 127.0.0.1
-  serverPort: 9876
+  serverPort: 9877
   autoConnect: 1
   maxConcurrentSessions: 8
   requireAuthToken: 0

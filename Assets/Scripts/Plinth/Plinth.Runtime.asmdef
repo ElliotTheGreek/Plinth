@@ -1,0 +1,30 @@
+{
+    "autoReferenced":  true,
+    "includePlatforms":  [
+
+                         ],
+    "references":  [
+                       "Unity.TextMeshPro",
+                       "Unity.XR.CoreUtils",
+                       "Unity.XR.Interaction.Toolkit",
+                       "Unity.XR.ARFoundation",
+                       "MRTemplate"
+                   ],
+    "excludePlatforms":  [
+
+                         ],
+    "overrideReferences":  false,
+    "allowUnsafeCode":  false,
+    "precompiledReferences":  [
+
+                              ],
+    "name":  "Plinth.Runtime",
+    "rootNamespace":  "Plinth.VR",
+    "versionDefines":  [
+
+                       ],
+    "defineConstraints":  [
+
+                          ],
+    "noEngineReferences":  false
+}

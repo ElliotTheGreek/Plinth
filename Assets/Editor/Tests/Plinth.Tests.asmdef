@@ -1,0 +1,29 @@
+{
+    "autoReferenced":  false,
+    "includePlatforms":  [
+                             "Editor"
+                         ],
+    "references":  [
+                       "Plinth.Runtime",
+                       "Unity.TextMeshPro",
+                       "UnityEngine.TestRunner",
+                       "UnityEditor.TestRunner"
+                   ],
+    "excludePlatforms":  [
+
+                         ],
+    "overrideReferences":  true,
+    "allowUnsafeCode":  false,
+    "precompiledReferences":  [
+                                  "nunit.framework.dll"
+                              ],
+    "name":  "Plinth.Tests",
+    "rootNamespace":  "Plinth.VR.Tests",
+    "versionDefines":  [
+
+                       ],
+    "defineConstraints":  [
+
+                          ],
+    "noEngineReferences":  false
+}

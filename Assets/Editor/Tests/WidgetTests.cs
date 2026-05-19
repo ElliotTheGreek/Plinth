@@ -1,10 +1,10 @@
-using FlowDot.VR.UI;
-using FlowDot.VR.UI.Widgets;
+using Plinth.VR.UI;
+using Plinth.VR.UI.Widgets;
 using NUnit.Framework;
 using UnityEngine;
 using UnityEngine.UI;
 
-namespace FlowDot.VR.Tests
+namespace Plinth.VR.Tests
 {
     /// <summary>
     /// EditMode tests for the Meta-style widget primitives. Each test

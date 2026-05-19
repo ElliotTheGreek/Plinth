@@ -1,0 +1,24 @@
+{
+  "name": "com.inventaplay.aimcpbridge",
+  "displayName": "AI MCP Bridge",
+  "version": "1.0.0",
+  "unity": "6000.0",
+  "description": "Model Context Protocol bridge for the Unity Editor. Lets AI assistants (Claude Code, Cursor, Claude Desktop, and any MCP-compatible client) inspect, debug, and control your Unity 6 project — 90+ tools covering hierarchy, components, animator, materials, particles, profiler, builds, and tests.",
+  "keywords": [
+    "mcp",
+    "ai",
+    "bridge",
+    "editor",
+    "tools",
+    "automation",
+    "claude",
+    "cursor"
+  ],
+  "author": {
+    "name": "InventaPlay",
+    "url": "https://elliotmousseau.com"
+  },
+  "dependencies": {
+    "com.unity.nuget.newtonsoft-json": "3.2.2"
+  }
+}

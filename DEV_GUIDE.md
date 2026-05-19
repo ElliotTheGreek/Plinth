@@ -82,7 +82,7 @@ Plinth/
 
 | Tool | Version | Notes |
 |---|---|---|
-| Unity Editor | **6000.3.9f1** (Unity 6.3) | Open through Unity Hub. The project requires this version. |
+| Unity Editor | **6000.4.5f1** (Unity 6.4) | Open through Unity Hub. The project requires this version. Bumped from the FlowDot-VR baseline of 6000.3.9f1 on 2026-05-19 during the Plinth fork. |
 | Unity modules | Android Build Support, OpenJDK, Android SDK, Android NDK | Installed alongside the editor by Unity Hub. |
 | ADB | 1.0.41+ | On the maintainer's machine: `C:\adb\adb.exe`. |
 | Quest device | Quest 3, 3S, or Pro (Quest 2 works with reduced passthrough features) | Developer mode + USB pairing. |
@@ -104,7 +104,7 @@ Phase 0 updates the Company Name, Product Name, and Bundle Identifier in Player 
 
 This list is the operator's responsibility because every step touches a UI Unity exposes only through the editor. Treat it as the Phase 0 checklist.
 
-1. Open `E:\FlowdotPlatform\Plinth\` in Unity Hub (Add → choose folder → Open with 6000.3.9f1).
+1. Open `E:\FlowdotPlatform\Plinth\` in Unity Hub (Add → choose folder → Open with 6000.4.5f1).
 2. Wait for the first import to complete. Unity will rebuild the Library folder (~5 minutes).
 3. `Edit > Project Settings > Player`:
    * Company Name: `Inventaplay`
