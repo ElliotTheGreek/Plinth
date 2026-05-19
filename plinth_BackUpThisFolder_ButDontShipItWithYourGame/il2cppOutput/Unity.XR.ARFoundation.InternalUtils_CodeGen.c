@@ -44,7 +44,7 @@ static Il2CppMethodPointer s_methodPointers[23] =
 };
 static const int32_t s_InvokerIndices[23] = 
 {
-	37429,
+	37433,
 	22607,
 	-1,
 	-1,
@@ -56,16 +56,16 @@ static const int32_t s_InvokerIndices[23] =
 	-1,
 	-1,
 	-1,
-	30885,
-	30885,
-	35407,
+	30889,
+	30889,
+	35411,
 	22607,
 	-1,
 	-1,
 	-1,
-	35248,
-	35428,
-	35428,
+	35252,
+	35432,
+	35432,
 	-1,
 };
 static const Il2CppTokenRangePair s_rgctxIndices[8] = 

@@ -34,17 +34,17 @@ static Il2CppMethodPointer s_methodPointers[11] =
 };
 static const int32_t s_InvokerIndices[11] = 
 {
-	37447,
+	37451,
 	22607,
 	14655,
 	17158,
-	27482,
-	29960,
-	28178,
-	37343,
-	37343,
+	27485,
+	29964,
+	28182,
+	37347,
+	37347,
 	22607,
-	37343,
+	37347,
 };
 IL2CPP_EXTERN_C const Il2CppCodeGenModule g_Unity_XR_OpenXR_Features_RuntimeDebugger_CodeGenModule;
 const Il2CppCodeGenModule g_Unity_XR_OpenXR_Features_RuntimeDebugger_CodeGenModule = 

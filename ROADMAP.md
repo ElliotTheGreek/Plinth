@@ -10,11 +10,13 @@ Style:
 
 ---
 
-## Phase 0 — Strip and rename
+## Phase 0 — Strip and rename — DONE 2026-05-19
 
 **Goal:** turn the FlowDot-VR fork into a Plinth project that builds, deploys, and shows a clean empty wrist menu in headset. Nothing functional beyond chrome and inputs.
 
 **Effort:** small, but touches every file with FlowDot in the name or namespace.
+
+**Outcome:** all deliverables landed. Editor bumped to 6000.4.5f1 (Unity 6.4) from 6000.3.9f1 (Unity 6.3) baseline. ~60 FlowDot-specific scripts deleted via the unity-mcp bridge in a single session. Folder + namespace + asmdef bulk-rename via PowerShell sed. 5 new nano-banana icons generated for Build / Scene / Plugins / Settings / More + a plinth.png orb-on-pedestal logo. `Plinth.Runtime.dll` + `Plinth.Tests.dll` compile clean. APK installs and launches on Quest 3 with the Plinth-branded wrist menu rendering correctly.
 
 ### Deliverables
 
@@ -50,29 +52,89 @@ The bulk-rename has cascade risk. Renaming a script while another script referen
 
 ---
 
-## Phase 1 — Scene core
+## Phase 1 — Scene core — IN PROGRESS (started 2026-05-19)
+
+Phase 1 is split into three sub-phases because the cube + edit-mode work has its own demo-able milestones before the scene-graph plumbing starts.
+
+* **Phase 1a — Starter cube + Object/Edit toggle + vertex grab + two-handed scale.** Shipped 2026-05-19.
+* **Phase 1b — Edit-mode sub-modes (Vertex / Edge / Face) + hover/grab visual states.** Planned next.
+* **Phase 1c — Scene graph + multi-primitive palette + selection + save/load.** Planned after 1b.
 
 **Goal:** Plinth becomes a useful 3D editor with primitives, selection, manipulation, and scene save/load. No file I/O for external models yet, no plugins yet.
 
 **Effort:** moderate.
 
-### Deliverables
+### What's landed so far (Phase 1a)
+
+The Blender-style starter cube + edit-mode toggle was built ahead of the originally-planned scene-graph-first sequence because it's the most legible "Plinth feels like a modeler" demo and validates the XRI grab plumbing end-to-end.
+
+* **`Assets/Scripts/Plinth/Scene/`** — new namespace `Plinth.VR.Scene` with four files:
+  * `PlinthEditMode.cs` — static singleton, `Mode` enum (Object / Edit), `Toggle()`, `ModeChanged` event
+  * `PlinthCubeMesh.cs` — procedural 24-vert cube generator + corner→mesh-vert index mapping (each of the 8 corners maps to 3 mesh verts, one per adjacent face)
+  * `EditableObject.cs` — runtime cube host: owns the mesh, the root `XRGrabInteractable` (Object mode), and 8 `VertexHandle` children (Edit mode). Switches between the two via `PlinthEditMode.ModeChanged`
+  * `VertexHandle.cs` — per-corner grab sphere. Uses `Owner.transform.InverseTransformPoint` to compute mesh-local positions from world (robust to the un-parenting that XRGrabInteractable's `Grab()` does)
+* **Two-handed transforms** — `EditableObject` adds `XRGeneralGrabTransformer` with `allowTwoHandedScaling = true`, `allowTwoHandedRotation = FirstHandDirectedTowardsSecondHand`, `thresholdMoveRatioForScale = 0` (no dead zone), `clampScaling = false`. Root `XRGrabInteractable.selectMode = Multiple` so two interactors can grip at once.
+* **`Assets/Scripts/Plinth/UI/Views/BuildView.cs`** — new wrist-menu tab. Mode toggle pill flips Object / Edit globally. Reset pill restores the cube's canonical shape.
+* **`PlinthBootstrap.SpawnStarterCube()`** — spawns an `EditableObject` at world `(0, 1.0, 0.6)` on `Start`.
+* **`PanelController`** — registers `BuildView` alongside `SettingsView`; defaults to `ShowView("build")` so the Build tab is the first thing the user sees.
+
+Plinth.Runtime.dll is 51,712 bytes (up from 13 KB Phase 0 baseline). Compile clean.
+
+### Phase 1b — Edit-mode sub-modes + hover states (planned next)
+
+**Goal:** Blender-style Vertex / Edge / Face sub-modes inside Edit mode. All three handle types react visually to hand proximity (idle / hovered / grabbed). Three input layers feed the same state so each user picks their muscle memory.
+
+**Effort:** moderate. Topology data is cheap; the hover-color helper is small; XRI's hover events do the heavy lifting.
+
+#### Deliverables
+
+1. **`PlinthEditMode.SubMode`** — new enum `{ Vertex, Edge, Face }`. New `SubModeChanged` event. `CycleSubMode()` no-ops when any handle on the active EditableObject is currently grabbed (so users can't half-finish a deformation by switching sub-modes mid-drag).
+2. **Topology data on `PlinthCubeMesh`**: `EdgesByCorner` (12 edges, each a 2-corner pair) and `FacesByCorner` (6 faces, each an ordered corner-index list). Future primitives will provide their own arrays via the eventual `IEditableTopology` interface — that lands in 1c.
+3. **`HandleVisualState.cs`** — shared component used by all three handle types. Listens to its `XRGrabInteractable`'s `hoverEntered` / `hoverExited` / `selectEntered` / `selectExited` events. Holds three color slots (Idle / Hovered / Grabbed). Writes to the renderer's material on every transition.
+4. **`EdgeHandle.cs`** — thin cylinder spanning two corners. Visual length floors at 1 cm so degenerate-collapsed edges remain visible and grabbable. BoxCollider sized to the cylinder's local AABB. On grab, applies the translation delta to both endpoint corners (rigid edge slide).
+5. **`FaceHandle.cs`** — procedural N-gon mesh built from the face's corner positions. Translucent material (face idle = olive 25% alpha → hovered 50% → grabbed white 60%). BoxCollider sized to the face polygon's local AABB. On grab, applies the translation delta to all face corners (rigid face slide).
+6. **`VertexHandle.cs`** retrofitted to use `HandleVisualState` (idle olive solid → hovered brighter olive → grabbed white).
+7. **`EditableObject.cs`** spawns all 26 handles at Awake (8 + 12 + 6). Three group roots (`_vertexHandlesRoot`, `_edgeHandlesRoot`, `_faceHandlesRoot`) toggle visibility on `SubModeChanged`. Whenever any corner moves (from any handle source), the currently-visible handle group repositions itself from the corner data.
+8. **`BuildView.cs`** gains a "Sub-mode" segmented row (3 short pills) when `PlinthEditMode.Current == Edit`. Hidden in Object mode.
+9. **`SubModeIndicator.cs`** — billboarded chip row parented to the EditableObject, ~10 cm above its bounds, always facing the head camera. Three chips: Vertex / Edge / Face. Active chip olive-filled, others outlined. Tap-to-switch directly. Visible only in Edit mode.
+10. **`SubModeInputBinding.cs`** — XRI `InputActionReference` to `<XRController>{LeftHand}/secondaryButton` (Y on left controller). On performed: cycle Vertex → Edge → Face → Vertex. Respects the "grabbed = no-op" rule.
+
+#### Exit criterion
+
+In headset:
+
+1. Enter Edit mode. All 8 vertex spheres appear; the cube mesh is visible behind them.
+2. Tap Y on the left controller. Vertex spheres disappear; 12 thin olive cylinders appear along the edges. Sub-mode indicator above the cube shows "Edge" filled.
+3. Move your controller near an edge — that one cylinder brightens. Grab it and drag — both endpoint corners follow, the cube mesh skews with them, the bordering faces and vertex positions stay coherent.
+4. Tap Y again. Edges disappear, 6 translucent olive face quads appear. Grab one and drag — the face translates, taking all 4 of its corners along.
+5. Tap Y once more — returns to Vertex.
+6. Same flow works from the wrist menu's Sub-mode row and from the floating indicator's chips.
+7. Hover behavior visible on all three types: idle is subtle, hovered is brighter, grabbed is white.
+
+#### Risk notes
+
+* **Face collider precision** — BoxColliders sized to local AABB are loose for non-axis-aligned faces. Cube faces are axis-aligned so it's a non-issue in 1b. When non-cube primitives land in 1c, revisit per-face: use the polygon's actual MeshCollider if the AABB approximation becomes too imprecise.
+* **All-handles-cost** — 26 handles per object means 26 XRGrabInteractables per object. Cheap for one cube; can become heavy if 1c adds many objects to one scene. If that happens, pool handles globally rather than per-object.
+* **Y-button conflicts** — verify nothing in the MR template's input actions already binds Y on the left controller. If it does, rebind through an InputActionReference rather than the raw path.
+
+### Phase 1c — Scene graph + multi-primitive palette + save/load (planned after 1b)
 
 1. **Scene graph data model** at `Assets/Scripts/Plinth/Scene/`:
    * `SceneObject` (id, name, transform, mesh source descriptor, material descriptor, optional parent id)
    * `SceneGraph` (list of SceneObjects, hierarchy, change events)
-2. **Primitive spawner** at `Assets/Scripts/Plinth/Primitives/`:
-   * Spawners for Cube, Sphere, Cylinder, Plane, Capsule, Torus, Quad
-   * Each spawner produces a `SceneObject` whose mesh source descriptor records "primitive: cube" rather than embedding the mesh bytes
-3. **Selection** via XRI raycast on the new collider attached to every spawned object. Tap to select, tap empty space to deselect. Visual selection indicator (outline shader or selection-marker child mesh).
-4. **Manipulation** through XRI two-handed grab. Single-hand grab translates; two-handed grab scales and rotates. Already largely working from the FlowDot-VR inheritance; refine for the new selection model.
+   * `EditableObject` adapts to be one kind of `SceneObject` rather than a standalone MonoBehaviour
+2. **`IEditableTopology` interface** — each primitive type supplies its own `CornerToMeshIndices`, `EdgesByCorner`, `FacesByCorner`. `PlinthCubeMesh` implements it; new primitives plug in via the same interface.
+3. **Full primitive palette** under `Assets/Scripts/Plinth/Scene/Primitives/`:
+   * Spawners for Sphere, Cylinder, Plane, Capsule, Torus, Quad
+   * Each spawner produces a `SceneObject` whose mesh source descriptor records "primitive: <kind>" rather than embedding the mesh bytes
+4. **Selection** via XRI raycast on the collider attached to every spawned object. Tap to select, tap empty space to deselect. Visual selection indicator (simple child wireframe at first; outline shader in Phase 6).
 5. **Action toolbar** as a spatial panel that floats near the selected object: Duplicate, Delete, Group, Ungroup, Reset Transform.
 6. **Scene serialization**:
    * Save current scene to JSON at `Application.persistentDataPath/scenes/<name>.json`
    * Load scene from JSON. Re-spawn primitives, re-apply transforms, re-create scene graph.
-   * Format documented as Plinth Scene Format v1, captured in this repo at `docs/scene-format-v1.md` (created in this phase).
-7. **Build view** as a new wrist-menu tab: list of primitives, tap to spawn. Spawned object appears 0.5 m in front of the user at table height.
-8. **Scene view** as a wrist-menu tab: list of all scene objects, select / rename / delete from list. Save / Load scene buttons.
+   * Format documented as Plinth Scene Format v1, captured at `docs/scene-format-v1.md`.
+7. **BuildView expansion**: list of primitives, tap to spawn. Spawn at 0.5 m in front of the user at table height.
+8. **SceneView**: list of all scene objects, select / rename / delete from list. Save / Load scene buttons.
 
 ### Exit criterion
 
@@ -80,15 +142,21 @@ A user wearing the headset can:
 
 1. Open the Build tab on the wrist menu.
 2. Spawn a cube and a sphere.
-3. Grab them, scale them, rotate them.
+3. Grab them, scale them, rotate them. Toggle Edit mode and deform one.
 4. Duplicate one of them.
 5. Save the scene as "test".
 6. Quit the app.
-7. Relaunch the app and load "test". The same cube and sphere are back in the same positions.
+7. Relaunch the app and load "test". The same cube and sphere are back in the same positions, including their deformations.
 
 ### Risk notes
 
 Selection indicator implementation is the most likely friction point. Outline shaders are URP-specific and can be expensive on mobile. Start with a simple child-mesh wireframe indicator (cheap, always works), promote to a proper outline shader in Phase 6 if needed.
+
+The XRGrabInteractable `Grab()` method calls `m_Transform.SetParent(null)` to unparent the interactable while held. Any code that reads `transform.localPosition` of a grabbed object is reading **world position**, not local. `VertexHandle.LateUpdate` learned this the hard way; use `Owner.transform.InverseTransformPoint(transform.position)` instead.
+
+### Open device-side issues at the Phase 1a checkpoint
+
+* **Hand tracking does not work on device** despite the XR Origin's `HandSubsystemManager` being active. OpenXR features or the AndroidManifest permission may have regressed during the editor 6.3 → 6.4 bump. Controllers work. Not blocking Phase 1 but on the punch list.
 
 ---
 

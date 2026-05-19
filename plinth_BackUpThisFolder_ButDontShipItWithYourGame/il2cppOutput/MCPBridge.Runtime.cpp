@@ -6434,7 +6434,7 @@ inline void List_1_AddWithResize_m79A9BF770BEF9C06BE40D5401E55E375F2726CC4 (List
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 115968
+// Method Definition Index: 115970
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_tF79FCF0209AE4DC2293DF880F052C080173BF5DD UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_mBDEE15641D59FA81ECBE5A05465150EF654A92A0 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6468,7 +6468,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_tF79FCF0209AE4DC2293DF880F052C
 		return L_6;
 	}
 }
-// Method Definition Index: 115969
+// Method Definition Index: 115971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_m7BA77D751777F2C88CCA6A8A87F18CD83251F57E (UnitySourceGeneratedAssemblyMonoScriptTypes_v1_tBCB783C022463A23EF4B85DDD28D238628DE589E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6554,7 +6554,7 @@ IL2CPP_EXTERN_C void MonoScriptData_tF79FCF0209AE4DC2293DF880F052C080173BF5DD_ma
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 115970
+// Method Definition Index: 115972
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Vector4Data__ctor_mD52680DCC67CA33978F497F90382F34A4506413B (Vector4Data_t3672673BEFABBBB3768D5CFABFD73494EB4876DA* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6564,7 +6564,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Vector4Data__ctor_mD52680DCC67CA33978F49
 		return;
 	}
 }
-// Method Definition Index: 115971
+// Method Definition Index: 115973
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Vector4Data__ctor_m5AD947047D118DFD11E9CDB0B279C8476BC4BD54 (Vector4Data_t3672673BEFABBBB3768D5CFABFD73494EB4876DA* __this, Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___0_v, const RuntimeMethod* method) 
 {
 	{
@@ -6590,7 +6590,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Vector4Data__ctor_m5AD947047D118DFD11E9C
 		return;
 	}
 }
-// Method Definition Index: 115972
+// Method Definition Index: 115974
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 Vector4Data_ToVector4_m08623B0C27921D43B5438B061B3D8C5DC1CE30D9 (Vector4Data_t3672673BEFABBBB3768D5CFABFD73494EB4876DA* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6613,7 +6613,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80E
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 115973
+// Method Definition Index: 115975
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColorData__ctor_mDB84B72BF4DCDFA05E232273C195E1C9628DBA5E (ColorData_tE83AC090DEB70B196A765228C9000B8F0F8D47E9* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6623,7 +6623,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColorData__ctor_mDB84B72BF4DCDFA05E23227
 		return;
 	}
 }
-// Method Definition Index: 115974
+// Method Definition Index: 115976
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColorData__ctor_m5003A0E3B3D784A69AE3487130687151923D5EDD (ColorData_tE83AC090DEB70B196A765228C9000B8F0F8D47E9* __this, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_c, const RuntimeMethod* method) 
 {
 	{
@@ -6649,7 +6649,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColorData__ctor_m5003A0E3B3D784A69AE3487
 		return;
 	}
 }
-// Method Definition Index: 115975
+// Method Definition Index: 115977
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ColorData_ToColor_mDC5A20EEC308DBDBD73C1DFD4840322EA0605AAB (ColorData_tE83AC090DEB70B196A765228C9000B8F0F8D47E9* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6672,7 +6672,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 115976
+// Method Definition Index: 115978
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RenderPipelineInfo__ctor_mA56AE125B548CB42E1332151BEDDE536E96191FD (RenderPipelineInfo_t35799AFB85AC38218BB2B48EFA19288846C92CD5* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6688,7 +6688,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RenderPipelineInfo__ctor_mA56AE125B548CB
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 115977
+// Method Definition Index: 115979
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RenderPipelineSettings__ctor_m852B3471EDC3209C799FF94135506CED6E5E6617 (RenderPipelineSettings_tF580555F36FAB2155A44E846F62C0B486ECD2DA5* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6704,7 +6704,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RenderPipelineSettings__ctor_m852B3471ED
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 115978
+// Method Definition Index: 115980
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void URPAssetInfo__ctor_m20CFF37018987E2F93B7DA22F2203AB23BB93AC4 (URPAssetInfo_t980E4522518956E8136A80C86173F1BDC167E994* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6732,7 +6732,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void URPAssetInfo__ctor_m20CFF37018987E2F93B7
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 115979
+// Method Definition Index: 115981
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RendererFeatureInfo__ctor_m2B18FB3481289B06108B6A26A16B3FFD275162A5 (RendererFeatureInfo_t7E865949E6F3BCCC3046548CE766F75C4567A400* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6760,7 +6760,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RendererFeatureInfo__ctor_m2B18FB3481289
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 115980
+// Method Definition Index: 115982
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetURPAssetParams__ctor_mF07227E8FA0DCEF9FA13AE61435EA4AE52DDD875 (GetURPAssetParams_t3D8998679A94B9926FBE4CFE4A27667AC03CD117* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6776,7 +6776,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetURPAssetParams__ctor_mF07227E8FA0DCEF
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 115981
+// Method Definition Index: 115983
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetURPAssetParams__ctor_m502A5F15BF14089FC93C87AAFA4C0D95360DD789 (SetURPAssetParams_tE30350C5DF701FE3FF7F2EE4516DE8E299682A43* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6792,7 +6792,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetURPAssetParams__ctor_m502A5F15BF14089
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 115982
+// Method Definition Index: 115984
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void URPAssetSettings__ctor_m88709FDAF445FCD51A1FB9D1C42F4B53F8834667 (URPAssetSettings_tB84FE1498005E0EBB61C6B1CB1F9FA3B9FF83DF0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6808,7 +6808,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void URPAssetSettings__ctor_m88709FDAF445FCD5
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 115983
+// Method Definition Index: 115985
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetRendererFeaturesParams__ctor_m9392FDEFD877B5E584FDD5B0E0FA2C5E23140CF0 (GetRendererFeaturesParams_t7B3766CCB928903B41FADD5EC96468A0B9D61CAD* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6824,7 +6824,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetRendererFeaturesParams__ctor_m9392FDE
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 115984
+// Method Definition Index: 115986
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RendererFeaturesResult__ctor_mD12DB34B553801119CA5F4F06923C5B9C3FA2FDD (RendererFeaturesResult_tAED0289DA1E3A0E9B469516614192F9CAAC36B67* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6852,7 +6852,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RendererFeaturesResult__ctor_mD12DB34B55
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 115985
+// Method Definition Index: 115987
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MaterialInfo__ctor_m8032C3277FBEC56B3FB6BC1EACBB79EAD90321EA (MaterialInfo_tFAC2E714FA8F45A659AC09BC8CDD1C85B3FB20E7* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6897,7 +6897,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MaterialInfo__ctor_m8032C3277FBEC56B3FB6
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 115986
+// Method Definition Index: 115988
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MaterialPropertyInfo__ctor_mB40893681EA2D6DC8D2DCBE6D509F43B0642D02F (MaterialPropertyInfo_t544D1224A5A9F50B17EDCFBD3EEEE0E81709DF5A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6913,7 +6913,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MaterialPropertyInfo__ctor_mB40893681EA2
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 115987
+// Method Definition Index: 115989
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MaterialPropertyDetails__ctor_m3B706FF8E8FF08D227B1B2499A3FF429B04452E3 (MaterialPropertyDetails_tD45C5845FF4D171FBA26A9201724B4B2C8E7D6E9* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6929,7 +6929,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MaterialPropertyDetails__ctor_m3B706FF8E
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 115988
+// Method Definition Index: 115990
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetMaterialParams__ctor_m85E66F83B2C1B701E7AA577D6328C41F68C7FE01 (GetMaterialParams_t7F552DA49101D938AC6EC5EC809A4190DDF14657* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6945,7 +6945,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetMaterialParams__ctor_m85E66F83B2C1B70
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 115989
+// Method Definition Index: 115991
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CreateMaterialParams__ctor_m6B95DDA0C53C0A0C0A6FC09C3C406EABA170BE67 (CreateMaterialParams_tABFA25AEFCE9303F992132037D487ABA2CD6C280* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6961,7 +6961,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CreateMaterialParams__ctor_m6B95DDA0C53C
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 115990
+// Method Definition Index: 115992
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MaterialInitialProperties__ctor_mB663E118E4CE71122174FD49A2A848DB670155B7 (MaterialInitialProperties_t5823F87A1642EEB9F8B33012B1A5A86279BF1971* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7003,7 +7003,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MaterialInitialProperties__ctor_mB663E11
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 115991
+// Method Definition Index: 115993
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MaterialFloatProperty__ctor_m07739F78393DDF0758F788EE8E5023262A44BC04 (MaterialFloatProperty_t64ACEBDD6AFE88B8F7C61616D86FBE514D456AE8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7019,7 +7019,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MaterialFloatProperty__ctor_m07739F78393
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 115992
+// Method Definition Index: 115994
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MaterialColorProperty__ctor_m8AA0EE402EB5AD0976F6CAD8147D10B2DB305B1D (MaterialColorProperty_tEEF56DDF6B9B08129E88F7E74E0EEAAF095F02C1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7035,7 +7035,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MaterialColorProperty__ctor_m8AA0EE402EB
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 115993
+// Method Definition Index: 115995
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CreateMaterialResult__ctor_m3D98BAD30A91C848C1D381C0D265C58261F42776 (CreateMaterialResult_t6A81075138C1A16C3DA64376CCE7A28A1E7A2256* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7051,7 +7051,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CreateMaterialResult__ctor_m3D98BAD30A91
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 115994
+// Method Definition Index: 115996
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetMaterialPropertyParams__ctor_m1B670BE84C3A6AD8828E73DB14B2BF503EDA4698 (SetMaterialPropertyParams_t8AF396587E338447BA4F6FBB12CF9C177E79F6D0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7067,7 +7067,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetMaterialPropertyParams__ctor_m1B670BE
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 115995
+// Method Definition Index: 115997
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AssignMaterialParams__ctor_m765891DC4C048B591E11AF9637B34EC1ACD9F397 (AssignMaterialParams_tF00FFDD1A78CA7B3C6071CC10CE06D6BA2DF0BAA* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7083,7 +7083,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AssignMaterialParams__ctor_m765891DC4C04
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 115996
+// Method Definition Index: 115998
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ListMaterialsParams__ctor_m06F52FAD3584C20D906141C49BFAEEDB6B637ED3 (ListMaterialsParams_tE1A2DD225F03EB884410D519DC113CFCBF8B8587* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7101,7 +7101,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ListMaterialsParams__ctor_m06F52FAD3584C
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 115997
+// Method Definition Index: 115999
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MaterialListResult__ctor_m0FF7D18C25F68CE02B77023785C3EFC38549F06D (MaterialListResult_tF5A31FA749C9E30743A4353AFA2348F40DB4D3C4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7129,7 +7129,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MaterialListResult__ctor_m0FF7D18C25F68C
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 115998
+// Method Definition Index: 116000
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MaterialListItem__ctor_mFDF61919AF6B8D00E0A74AC2AD0F2835A52E9070 (MaterialListItem_t69BF3B2ADE32883B12E0BD9CD8F07496A585DA1E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7145,7 +7145,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MaterialListItem__ctor_mFDF61919AF6B8D00
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 115999
+// Method Definition Index: 116001
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShaderInfo__ctor_m770D47FB667B59D28B45189ADD08F085EC4A63ED (ShaderInfo_t458B1B9A960882FCD0E8B206F93975013CFE7C0A* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7192,7 +7192,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShaderInfo__ctor_m770D47FB667B59D28B4518
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116000
+// Method Definition Index: 116002
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShaderPropertyInfo__ctor_m868E94A9044A02BA174A248190BC4CCC9B1B8B0E (ShaderPropertyInfo_t73D96785859B1C394374002A08EAC4532162939A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7208,7 +7208,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShaderPropertyInfo__ctor_m868E94A9044A02
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116001
+// Method Definition Index: 116003
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShaderPropertyAttributes__ctor_mEBB1DF680783FA48A43277646B27863176F2A8BB (ShaderPropertyAttributes_tB9A09CC99FD309FD8A37D66380ACF1359C54FE25* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7236,7 +7236,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShaderPropertyAttributes__ctor_mEBB1DF68
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116002
+// Method Definition Index: 116004
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShaderPassInfo__ctor_mF0F74BE429864D6CF3EDCFDB23008CB544237DC5 (ShaderPassInfo_t9512328661B113AD6AC33035715B0B8F20E13A0F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7264,7 +7264,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShaderPassInfo__ctor_mF0F74BE429864D6CF3
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116003
+// Method Definition Index: 116005
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetShaderParams__ctor_m2C3822A53F9C01280F8BA88126D57E727F9A3E62 (GetShaderParams_t74C6DF7875D836B0D51AD234C2D524A3B9982969* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7280,7 +7280,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetShaderParams__ctor_m2C3822A53F9C01280
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116004
+// Method Definition Index: 116006
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ListShadersParams__ctor_mC6CF707C6535768EC0E96D6E792B9AE72642407B (ListShadersParams_tBCC24A534114F004D2FADD990FC0386E2589F591* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7296,7 +7296,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ListShadersParams__ctor_mC6CF707C6535768
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116005
+// Method Definition Index: 116007
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShaderListResult__ctor_m1D6A39453F0A89332FF244AEE0D1456B7E6F02B3 (ShaderListResult_t1FCB1E5A5D5145352B33487A5243AF94ECD4150F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7324,7 +7324,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShaderListResult__ctor_m1D6A39453F0A8933
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116006
+// Method Definition Index: 116008
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShaderListItem__ctor_m0281270D4513170A236D16EAEF88D7FFA0E5F923 (ShaderListItem_t8132A394C5E96AB2E6CF46CAFC1F34B3B791276A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7340,7 +7340,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShaderListItem__ctor_m0281270D4513170A23
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116007
+// Method Definition Index: 116009
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FindShaderParams__ctor_m50EF3288C6F338D31268C2DC8BB4C55A04BDA297 (FindShaderParams_tA685FA866385AA22A13BAB5A73F97F6560D25BE0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7358,7 +7358,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FindShaderParams__ctor_m50EF3288C6F338D3
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116008
+// Method Definition Index: 116010
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextureInfo__ctor_m045E543A94BA95D9F895C83843041A6985EFDC2D (TextureInfo_t364674B1B484F08E1BE115B8BA9F7B210F660FAE* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7374,7 +7374,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextureInfo__ctor_m045E543A94BA95D9F895C
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116009
+// Method Definition Index: 116011
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextureImportSettingsData__ctor_mD187003275A1D22A2040BFDB061979246559DADB (TextureImportSettingsData_t8CFA363F7F09025B2FB6958DE8325A028C5CB277* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7390,7 +7390,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextureImportSettingsData__ctor_mD187003
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116010
+// Method Definition Index: 116012
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetTextureParams__ctor_m5E5ED0A11CD24F9986DE4F61D39D047F49F33AE3 (GetTextureParams_t5048C453E5D3A984700ACD88DCAFE547F3F02486* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7406,7 +7406,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetTextureParams__ctor_m5E5ED0A11CD24F99
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116011
+// Method Definition Index: 116013
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetTextureImportParams__ctor_m5EB91A9104CDA79ACAC29EE0E71484ADEF0C9A21 (SetTextureImportParams_t6353A263019BDA63180EE673EDDD494A58AC9CB0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7422,7 +7422,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetTextureImportParams__ctor_m5EB91A9104
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116012
+// Method Definition Index: 116014
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AssignTextureParams__ctor_mF5DFB61BB6C7F2492793A712F13528CBB2C5D581 (AssignTextureParams_t5F9EE1516E2115D9A496DFD4BF1248917F9FBB3A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7438,7 +7438,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AssignTextureParams__ctor_mF5DFB61BB6C7F
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116013
+// Method Definition Index: 116015
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LineRendererInfo__ctor_m2EFDC03202BAA2184285CAC3BE82576A542B73BC (LineRendererInfo_t81C42E547480089717E58DBD12435F50A38B5B08* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7487,7 +7487,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LineRendererInfo__ctor_m2EFDC03202BAA218
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116014
+// Method Definition Index: 116016
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WidthKeyframe__ctor_m768B653EBCC24C65446DCB4DACB55DC99D762A6E (WidthKeyframe_tF6A2C73FE897C6F5B93E0EE473BC8FB19FC74D59* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7503,7 +7503,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WidthKeyframe__ctor_m768B653EBCC24C65446
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116015
+// Method Definition Index: 116017
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GradientColorKey__ctor_m59DF7F1202DC625EC424879229852ADF5E242967 (GradientColorKey_t9CCF22A9A2855E57A22635CEC414CF75EB08011A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7519,7 +7519,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GradientColorKey__ctor_m59DF7F1202DC625E
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116016
+// Method Definition Index: 116018
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GradientAlphaKey__ctor_mECCCB913EFAE22B5E5479A5EA5E6D7C198ABF3E5 (GradientAlphaKey_tA9BC56EF2D433EC2C78F6B08EEFB469E5D44D353* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7535,7 +7535,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GradientAlphaKey__ctor_mECCCB913EFAE22B5
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116017
+// Method Definition Index: 116019
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetLineRendererParams__ctor_m3D0D2FFE0F4833A349B321C114C590F79C708CFD (GetLineRendererParams_tA55B0661B2E326530C67D0F4FB561E30B25F20D4* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7551,7 +7551,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetLineRendererParams__ctor_m3D0D2FFE0F4
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116018
+// Method Definition Index: 116020
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetLineRendererParams__ctor_mAD65741021C8D5B8D698ED575B617C6858380DE2 (SetLineRendererParams_t77F01D05A4114F349EA1A2E2CC7594CD965AC1BC* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7567,7 +7567,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetLineRendererParams__ctor_mAD65741021C
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116019
+// Method Definition Index: 116021
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AddLineRendererPointsParams__ctor_m47DE76A1263688623AFB83D9138224ABE21E82A1 (AddLineRendererPointsParams_t0FA73489D1822006D87EC1AD63A79BF4E3B7FF67* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7585,7 +7585,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AddLineRendererPointsParams__ctor_m47DE7
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116020
+// Method Definition Index: 116022
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LineRendererResult__ctor_m606DFE306552FCD4BBC807752BD5C7B0782AE1BA (LineRendererResult_tC3E20F6074CD61CE7B022BEF2D30A2D46CBFF7F6* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7601,7 +7601,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LineRendererResult__ctor_m606DFE306552FC
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116021
+// Method Definition Index: 116023
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SearchAssetsParams__ctor_m47E4A9E67AB983A0914123AA21BD21A515FAC636 (SearchAssetsParams_tC105F405B0038802AFA065755E3AEC21ABD0B547* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7631,7 +7631,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SearchAssetsParams__ctor_m47E4A9E67AB983
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116022
+// Method Definition Index: 116024
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AssetSearchResult__ctor_m2ADFA110D440EFA011278814E74627BFB33855FD (AssetSearchResult_t714040B554C4157D1776D650741C0591E64D8489* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7659,7 +7659,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AssetSearchResult__ctor_m2ADFA110D440EFA
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116023
+// Method Definition Index: 116025
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AssetInfo__ctor_mB21B4BDA96B103C762E321854A598E125B21A2D6 (AssetInfo_t9D3069BF44048EB304CA79E177EF6A0E6D5C8AA5* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7687,7 +7687,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AssetInfo__ctor_mB21B4BDA96B103C762E3218
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116024
+// Method Definition Index: 116026
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CreateFolderParams__ctor_m42CF521752EB64D2106FAFFA8B118D832E808E4D (CreateFolderParams_tA117FBD365414B6A86115C33FA949AD665D3A51B* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7703,7 +7703,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CreateFolderParams__ctor_m42CF521752EB64
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116025
+// Method Definition Index: 116027
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CreateFolderResult__ctor_mD0A8A6D15D0DFCEEA2D65D5BF44431B1F1314ACC (CreateFolderResult_tB1A31FFF86D4062B3E930DC53927B30C72A5F1BB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7719,7 +7719,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CreateFolderResult__ctor_mD0A8A6D15D0DFC
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116026
+// Method Definition Index: 116028
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RefreshDatabaseParams__ctor_m6590CF5445C178496D1F6442A411D9F034A031C9 (RefreshDatabaseParams_tFCB0868913FED679AFCBA958D1DB06425DBCC7F5* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7735,7 +7735,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RefreshDatabaseParams__ctor_m6590CF5445C
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116027
+// Method Definition Index: 116029
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetAssetLabelsParams__ctor_mF82E4BC32482CE95FA907FB0285E2688885C8A17 (SetAssetLabelsParams_t642612235440C6D91D79C6F44D8E3CC7C9C7D07A* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7763,7 +7763,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetAssetLabelsParams__ctor_mF82E4BC32482
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116028
+// Method Definition Index: 116030
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AssetLabelsResult__ctor_m0FC864A4115E0B5DF0E0577E916E15E111052567 (AssetLabelsResult_t5EB013846B9AB099695EE5E397693CACBCDB0776* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7791,7 +7791,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AssetLabelsResult__ctor_m0FC864A4115E0B5
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116029
+// Method Definition Index: 116031
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetStaticFlagsParams__ctor_mDD607EB41E48D9558AAA7B0990179A5E4526820E (SetStaticFlagsParams_t47109526FB846C1B6325993B2E4FDDA3702C798C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7807,7 +7807,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetStaticFlagsParams__ctor_mDD607EB41E48
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116030
+// Method Definition Index: 116032
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetStaticFlagsResult__ctor_mC643E8151D3087BACA7382B54203D3B25D72910B (SetStaticFlagsResult_t702500BD753CBDFD50A65AAB9387D08A8D7F5565* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7823,7 +7823,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetStaticFlagsResult__ctor_mC643E8151D30
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116031
+// Method Definition Index: 116033
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetModelImportSettingsParams__ctor_mC4436B139E230DA410B18E4E9448A297BB6ED86B (SetModelImportSettingsParams_tDF0D425FD6C1D67189C0E2A6D0F1A7C09FCDA663* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7839,7 +7839,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetModelImportSettingsParams__ctor_mC443
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116032
+// Method Definition Index: 116034
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetModelImportSettingsResult__ctor_mF018228011E25B63DFBC31BAFADD9ED0F90340C5 (SetModelImportSettingsResult_t968358CB2DB8F33AA34B84D1E5547DB0935EEC99* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7855,7 +7855,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetModelImportSettingsResult__ctor_mF018
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116033
+// Method Definition Index: 116035
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DeleteAssetParams__ctor_mB07480CD5AE282F10902152E6D1C0BA669CF6B88 (DeleteAssetParams_t51E04989D265045AF6A3E7FDF4554969CFAF1D09* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7871,7 +7871,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DeleteAssetParams__ctor_mB07480CD5AE282F
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116034
+// Method Definition Index: 116036
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DeleteAssetResult__ctor_mE4AC203ACE323C7E67C657D215583007841248EE (DeleteAssetResult_t769D86B28AA17991E004BD6A7B29785CB9616A05* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7887,7 +7887,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DeleteAssetResult__ctor_mE4AC203ACE323C7
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116035
+// Method Definition Index: 116037
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetVolumeProfileParams__ctor_m062384BDDC1A6B9B3F85CA371A214CB3FAB306A3 (GetVolumeProfileParams_t5D24A132A517EAFD443AC851E3B034A793843FDE* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7903,7 +7903,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetVolumeProfileParams__ctor_m062384BDDC
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116036
+// Method Definition Index: 116038
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VolumeProfileInfo__ctor_mB827169B8EA2A88375B2969C79F98199E0EA05D6 (VolumeProfileInfo_t4C18181A3A6FA6D69AAEB9C086EB3F8FBAB43C50* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7931,7 +7931,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VolumeProfileInfo__ctor_mB827169B8EA2A88
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116037
+// Method Definition Index: 116039
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VolumeComponentInfo__ctor_m50E48751D4C95E9789147D74BF9D16F3F94A4D54 (VolumeComponentInfo_tDE5F4762033BA0AC287E1655B51814A62ABC8E30* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7959,7 +7959,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VolumeComponentInfo__ctor_m50E48751D4C95
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116038
+// Method Definition Index: 116040
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VolumeParameterInfo__ctor_mDD7441072C02B3A951F4FDD6139F789E76703B36 (VolumeParameterInfo_t34D2AA13E5A5AE4BA1599C9D4F6E2B6FF22B5D48* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7975,7 +7975,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VolumeParameterInfo__ctor_mDD7441072C02B
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116039
+// Method Definition Index: 116041
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetVolumeOverrideParams__ctor_mAD063C21BF2CD1E07A15E460943FC4326DD9C742 (SetVolumeOverrideParams_tE05A2A2DCF7E1C09B61FEDA1BCB75FF5CDD43A21* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7991,7 +7991,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetVolumeOverrideParams__ctor_mAD063C21B
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116040
+// Method Definition Index: 116042
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CombineMeshesParams__ctor_m242830555CE67A5DB7F9F5732CC7F53FB0FCA030 (CombineMeshesParams_t5BEE92D9609AA06DD1AA678860E98A1DBED6B993* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8025,7 +8025,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CombineMeshesParams__ctor_m242830555CE67
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116041
+// Method Definition Index: 116043
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MeshGroupInfo__ctor_m83C49B8EC8A8F93014208B588974A8B740AA2A9B (MeshGroupInfo_t24785AC9387F63858018ECC270256A503197CEC4* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8041,7 +8041,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MeshGroupInfo__ctor_m83C49B8EC8A8F930142
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116042
+// Method Definition Index: 116044
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SrpShaderReport__ctor_m8AA2C68FCD488774A3F65E36F02933EA4BF6DEB5 (SrpShaderReport_tB038C268F8CDC774D90A07D80DBBCED43FE7118F* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8057,7 +8057,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SrpShaderReport__ctor_m8AA2C68FCD488774A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116043
+// Method Definition Index: 116045
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CombineMeshesResult__ctor_mE66A5B6663D76CF08CE2FE52CAF6C4116C1BEAB4 (CombineMeshesResult_t4CA0DCB8262172F8D3633AB9DF618AA1256263CF* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8100,7 +8100,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CombineMeshesResult__ctor_mE66A5B6663D76
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116044
+// Method Definition Index: 116046
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MCPRequest__ctor_m72D5E61BF4643B8DBDB0E36E018E8C75216F5F3C (MCPRequest_t8E34B30A72D0614896C58E7BDAD296C746FC0F41* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8116,7 +8116,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MCPRequest__ctor_m72D5E61BF4643B8DBDB0E3
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116045
+// Method Definition Index: 116047
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MCPResponse_tCE46D3D969D4A0E85534D793492FFDB762FF7E7B* MCPResponse_Success_m6455C64B071621606C7F088EF16828E09854C44E (String_t* ___0_id, RuntimeObject* ___1_result, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8157,7 +8157,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MCPResponse_tCE46D3D969D4A0E85534D793492FFDB7
 		return L_7;
 	}
 }
-// Method Definition Index: 116046
+// Method Definition Index: 116048
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MCPResponse_tCE46D3D969D4A0E85534D793492FFDB762FF7E7B* MCPResponse_Error_m5BB5B2A5958E08868D9ED24BCEAA56E9089532A1 (String_t* ___0_id, String_t* ___1_errorCode, String_t* ___2_message, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8210,7 +8210,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MCPResponse_tCE46D3D969D4A0E85534D793492FFDB7
 		return L_5;
 	}
 }
-// Method Definition Index: 116047
+// Method Definition Index: 116049
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MCPResponse__ctor_m0DA2912E9082A9112C232A776A0E2CD8521CC78A (MCPResponse_tCE46D3D969D4A0E85534D793492FFDB762FF7E7B* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8226,7 +8226,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MCPResponse__ctor_m0DA2912E9082A9112C232
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116048
+// Method Definition Index: 116050
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MCPError__ctor_mCF6BB2FA4FE87C6A2EF4A8F2DF8148D17D7482A9 (MCPError_t54566FF2BEEFE1CE1AA85E76C1A72D1FFBC8C5CA* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8242,7 +8242,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MCPError__ctor_mCF6BB2FA4FE87C6A2EF4A8F2
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116049
+// Method Definition Index: 116051
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MCPAuthMessage__ctor_m5FB7FBB62548289494204DD35903DA377AE86788 (MCPAuthMessage_t3B92F67DD5538666571F2C0A58CE71EBA661FF64* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8267,7 +8267,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MCPAuthMessage__ctor_m5FB7FBB62548289494
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116050
+// Method Definition Index: 116052
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MCPAuthResponse__ctor_mBEF44DFC456EB0786F5ECA1396C247CE29ADC7D6 (MCPAuthResponse_tAA26B23D976E89872AC4F6BF6A8F663254A3AE82* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8283,7 +8283,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MCPAuthResponse__ctor_mBEF44DFC456EB0786
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116051
+// Method Definition Index: 116053
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MCPEditorRequest__ctor_m28267709DABF2038A82EDB4865BB725AC2AF408B (MCPEditorRequest_tFA60226AB0CE40DC5C00F82328818CCB28CAD4D6* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8308,7 +8308,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MCPEditorRequest__ctor_m28267709DABF2038
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116052
+// Method Definition Index: 116054
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MCPEditorResponse__ctor_mDFAA5E5A5A0CB34C588E8096D01C4AF0E0A4C4EC (MCPEditorResponse_t32A51875C098446058DE84541C02CDDDBCEB2440* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8333,7 +8333,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MCPEditorResponse__ctor_mDFAA5E5A5A0CB34
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116053
+// Method Definition Index: 116055
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNode__ctor_m2178E84BB572FE8E6E65F2D6862E077C5D7BA471 (HierarchyNode_tE82C52CD4FFB0B891CA6E6E85D168B5457FC3ED2* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8368,7 +8368,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNode__ctor_m2178E84BB572FE8E6E6
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116054
+// Method Definition Index: 116056
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameObjectInfo__ctor_m6936EE5D2CED2EAB7AF94AEB210B09CCAEE740DD (GameObjectInfo_t02F8F36FAA24194854A412FA6257C09D326A726E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8396,7 +8396,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameObjectInfo__ctor_m6936EE5D2CED2EAB7A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116055
+// Method Definition Index: 116057
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TransformInfo__ctor_mB5AB07B90126DD866DCB224A7CF8AC709C1D7A5F (TransformInfo_t047FF3738645D18BCA5498904385A7BBC1C60A47* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8412,7 +8412,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TransformInfo__ctor_mB5AB07B90126DD866DC
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116056
+// Method Definition Index: 116058
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Vector3Data__ctor_m246FACE31D085D26DAE224E66596A985E297F80E (Vector3Data_t6C6F73BB6071C952C11E0F2B0F0C5E417046C378* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8422,7 +8422,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Vector3Data__ctor_m246FACE31D085D26DAE22
 		return;
 	}
 }
-// Method Definition Index: 116057
+// Method Definition Index: 116059
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Vector3Data__ctor_mB97298DF95F4F24A07431802588606A545645106 (Vector3Data_t6C6F73BB6071C952C11E0F2B0F0C5E417046C378* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_v, const RuntimeMethod* method) 
 {
 	{
@@ -8444,7 +8444,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Vector3Data__ctor_mB97298DF95F4F24A07431
 		return;
 	}
 }
-// Method Definition Index: 116058
+// Method Definition Index: 116060
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3Data_ToVector3_m789E03CCF710EF9829514F892FE2C5711C615294 (Vector3Data_t6C6F73BB6071C952C11E0F2B0F0C5E417046C378* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8466,7 +8466,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116059
+// Method Definition Index: 116061
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Vector2Data__ctor_m05C1C4FF18E4E71FEA458295C3C43EA40AAE5EA2 (Vector2Data_t51D6C3E97CC2C0386DE91C58299296A74A0B33DE* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8476,7 +8476,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Vector2Data__ctor_m05C1C4FF18E4E71FEA458
 		return;
 	}
 }
-// Method Definition Index: 116060
+// Method Definition Index: 116062
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Vector2Data__ctor_mDA0653A7F301B9338386192AB7E4E126DB4E2388 (Vector2Data_t51D6C3E97CC2C0386DE91C58299296A74A0B33DE* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_v, const RuntimeMethod* method) 
 {
 	{
@@ -8494,7 +8494,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Vector2Data__ctor_mDA0653A7F301B93383861
 		return;
 	}
 }
-// Method Definition Index: 116061
+// Method Definition Index: 116063
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2Data_ToVector2_mFAF6135D87D2CC57E0245C6F0F899A118F903049 (Vector2Data_t51D6C3E97CC2C0386DE91C58299296A74A0B33DE* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8515,7 +8515,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116062
+// Method Definition Index: 116064
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ComponentSummary__ctor_mC18A630E641B40AC011CD29BC94CA6D1BAC1AB53 (ComponentSummary_tB164E5E1121F49C0C3F8A6580C9C8267CD0BF91A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8531,7 +8531,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ComponentSummary__ctor_mC18A630E641B40AC
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116063
+// Method Definition Index: 116065
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConsoleLogEntry__ctor_m5597F9364DE00DD7022F5C0DD1C505314CC282C0 (ConsoleLogEntry_tDF7F1B5C1F7908CE2576E1D43B8ACFD301991902* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8547,7 +8547,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConsoleLogEntry__ctor_m5597F9364DE00DD70
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116064
+// Method Definition Index: 116066
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConsoleLogsResult__ctor_m306CF8CA3E0AF7EF59FC2FF3018D2885F8F5B80B (ConsoleLogsResult_t213FAC66B8490917667C6CFEF1D000C00CB034DB* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8575,7 +8575,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConsoleLogsResult__ctor_m306CF8CA3E0AF7E
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116065
+// Method Definition Index: 116067
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerSnapshot__ctor_mA0F4E116EEF72966313D3F500EA3201C4C92619E (ProfilerSnapshot_tA77E6AF88A0AAF53247913A45497CAD6288B254B* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8591,7 +8591,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerSnapshot__ctor_mA0F4E116EEF72966
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116066
+// Method Definition Index: 116068
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerMemoryParams__ctor_m7F6DE95D628199C7F980895F4CC2E7152DBB007C (ProfilerMemoryParams_t1FCA697BFDE07DF2AFC0F47C72DEE004707296BD* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8609,7 +8609,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerMemoryParams__ctor_m7F6DE95D6281
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116067
+// Method Definition Index: 116069
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerMemoryResult__ctor_m1DD8C0F4EE8CB31B7EF818A218EF6225F3B0B965 (ProfilerMemoryResult_t7C828EC9A47045D48454A527B2A30798D08D066B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8644,7 +8644,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerMemoryResult__ctor_m1DD8C0F4EE8C
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116068
+// Method Definition Index: 116070
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextureMemoryInfo__ctor_m3D39C0ADBA582707302BD7C87C2953BE39A04528 (TextureMemoryInfo_t1A0A5F5DC0B3FB9D42549C51CD2E4089683D5424* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8660,7 +8660,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextureMemoryInfo__ctor_m3D39C0ADBA58270
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116069
+// Method Definition Index: 116071
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MeshMemoryInfo__ctor_mE84B6ED9137A186034B466A6893632F32F8B3F23 (MeshMemoryInfo_tBF84E6F066ADC801593435705BF68364E868C3F0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8676,7 +8676,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MeshMemoryInfo__ctor_mE84B6ED9137A186034
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116070
+// Method Definition Index: 116072
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerRenderingResult__ctor_m81439E2E19AAF462413BBEBA7D79F2213996336B (ProfilerRenderingResult_tEA111967D41D3838506DF1F7E097C0CBDCCBBB4C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8692,7 +8692,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerRenderingResult__ctor_m81439E2E1
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116071
+// Method Definition Index: 116073
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerRecordingParams__ctor_m6F7FB93358667884FA2B0C2203ABD31E41E0A71D (ProfilerRecordingParams_tB2CE4C36E818DF948C1CE6376E3F04525D704FCB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8710,7 +8710,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerRecordingParams__ctor_m6F7FB9335
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116072
+// Method Definition Index: 116074
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerRecordingResult__ctor_m69047A203ED7B9792A5FA3E4518E5347F4FC0C78 (ProfilerRecordingResult_tC897EFD2516AD5ED175FAB5C12066E586C59F5F0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8726,7 +8726,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerRecordingResult__ctor_m69047A203
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116073
+// Method Definition Index: 116075
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerCPUFrameParams__ctor_m23A06C6B1ABAEB27D773FF9411D3C4AC360549F7 (ProfilerCPUFrameParams_tB12C529EB69C2F507139A4CACAA92BC6E440E0DB* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8757,7 +8757,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerCPUFrameParams__ctor_m23A06C6B1A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116074
+// Method Definition Index: 116076
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerCPUFrameResult__ctor_m8F70268D5AEF64BE8622C6B97154C23D52D5D1AE (ProfilerCPUFrameResult_t22DC03CEBBFD64A892CF47C72B6967419A973696* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8785,7 +8785,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerCPUFrameResult__ctor_m8F70268D5A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116075
+// Method Definition Index: 116077
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerFrameItem__ctor_m7AF063582489608D3D2E579DB147FD1EDA00E8B9 (ProfilerFrameItem_t541EF53D2D35E89BBABDCB85ADF3D7A583E303C7* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8813,7 +8813,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerFrameItem__ctor_m7AF063582489608
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116076
+// Method Definition Index: 116078
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerAnalyzeParams__ctor_mDE2E3067B1CEFF62DC37C7C3789FFECC99B6EC9F (ProfilerAnalyzeParams_t9877F1FF996CA919FF31BAD1CB1951CEFDC39E3D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8846,7 +8846,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerAnalyzeParams__ctor_mDE2E3067B1C
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116077
+// Method Definition Index: 116079
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerAnalyzeResult__ctor_mC51C67C8660BB130EFFB4F417E9A04512DC2478A (ProfilerAnalyzeResult_t0DA09F7966494F366E9CA68AF5078D19E3A9A372* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8886,7 +8886,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerAnalyzeResult__ctor_mC51C67C8660
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116078
+// Method Definition Index: 116080
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FrameSpike__ctor_mD53F149E81830C7FCA27BA83FFFD8362B1363C56 (FrameSpike_t0B6AE623CEBEE4CF20ED0EA8F35D687B7154C7DA* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8914,7 +8914,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FrameSpike__ctor_mD53F149E81830C7FCA27BA
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116079
+// Method Definition Index: 116081
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SpikeContributor__ctor_m65E29AE71B3EBD03DDE620D91CF4D063F75CF0F1 (SpikeContributor_tF1ED6D02694AFF5D2509EC728A00C78B912A29A9* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8930,7 +8930,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SpikeContributor__ctor_m65E29AE71B3EBD03
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116080
+// Method Definition Index: 116082
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerOffender__ctor_m39A6952D2694D4FA724D386C873F0D33B8CBB597 (ProfilerOffender_t588E44D0E0E54574AD41B5A3D0C43B59A6E59AC2* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8946,7 +8946,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerOffender__ctor_m39A6952D2694D4FA
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116081
+// Method Definition Index: 116083
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerCountersParams__ctor_mAF5F80B09E61267DE207CA095BF8B9F43DB0317E (ProfilerCountersParams_tC0D6450A6A527C828D9DCEF839682FC13FB865CE* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8980,7 +8980,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerCountersParams__ctor_mAF5F80B09E
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116082
+// Method Definition Index: 116084
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerCountersResult__ctor_m4987902610C76EFCEF01892A774B6118B96AB844 (ProfilerCountersResult_tCE5D13E4CA0C6E8A7710F050FA8489350FFDB35E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9008,7 +9008,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerCountersResult__ctor_m4987902610
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116083
+// Method Definition Index: 116085
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerCounterValue__ctor_mCAD173CA3321DE2B3FF6A68350077FD1834BA4CC (ProfilerCounterValue_t80F4A8E792BA36D5941508E6FAA087FF9A2754B0* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9036,7 +9036,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerCounterValue__ctor_mCAD173CA3321
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116084
+// Method Definition Index: 116086
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerObjectStatsParams__ctor_m254259AA03FE5C7EBA26E909D682316A22DB6CC7 (ProfilerObjectStatsParams_tBBEB102FEF0A022FA77DA36E07663C21C55DC6E6* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9067,7 +9067,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerObjectStatsParams__ctor_m254259A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116085
+// Method Definition Index: 116087
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerObjectStatsResult__ctor_mFCF308FDBA6DD80170EB1B5FF72E3D689347F2FD (ProfilerObjectStatsResult_tD0570A9C38290A6B3A829CD8FBAA766DF0F8B2F6* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9095,7 +9095,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerObjectStatsResult__ctor_mFCF308F
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116086
+// Method Definition Index: 116088
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ObjectTypeStats__ctor_mEA811B633678A942BDC575B5C2191ABFB350890E (ObjectTypeStats_t1E47E8A8D4D20250DB825AC3868073EBFEB0C06E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9123,7 +9123,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ObjectTypeStats__ctor_mEA811B633678A942B
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116087
+// Method Definition Index: 116089
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ObjectMemoryInfo__ctor_m79D6A1DFA86CE0A2897583213AEF36B34D5CC705 (ObjectMemoryInfo_t44DB1968ED93F37FDE6D6F8B1464610E8FCF9ABB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9139,7 +9139,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ObjectMemoryInfo__ctor_m79D6A1DFA86CE0A2
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116088
+// Method Definition Index: 116090
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScreenshotResult__ctor_m5B2362BC1435FAB0074D200ED1323677B3AE3598 (ScreenshotResult_t7EA81DB7800F1A023B46E49F167C01C673D3A54E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9155,7 +9155,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScreenshotResult__ctor_m5B2362BC1435FAB0
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116089
+// Method Definition Index: 116091
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SceneInfo__ctor_m0BCA71EA8F2CB61AB85E2DC944D371FCE6538BC7 (SceneInfo_tA38FF418BCE0A55032B3236EED7B0614809A1E44* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9171,7 +9171,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SceneInfo__ctor_m0BCA71EA8F2CB61AB85E2DC
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116090
+// Method Definition Index: 116092
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SceneListResult__ctor_m8FE025B12A124795DB182EB4D79396B1D0305691 (SceneListResult_tDADB7A7572C94E4678309E3E78093CC7916F8429* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9199,7 +9199,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SceneListResult__ctor_m8FE025B12A124795D
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116091
+// Method Definition Index: 116093
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EditorModeInfo__ctor_mD425830B0B5144845AA91C3EA97535A4638187C4 (EditorModeInfo_tE8A57BFD1D9CF9CAF5F77A39A3E808E2ED585240* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9215,7 +9215,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EditorModeInfo__ctor_mD425830B0B5144845A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116092
+// Method Definition Index: 116094
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyResult__ctor_mD0EEF931E726DD027F29FE02144FA2067DCDDF5F (HierarchyResult_tA0DC8A04B0C93FC9BAC075241111CBBD2A846659* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9243,7 +9243,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyResult__ctor_mD0EEF931E726DD027
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116093
+// Method Definition Index: 116095
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CreateGameObjectResult__ctor_m529FAA9234E5EF4E696775907853F3A83ACD70DC (CreateGameObjectResult_tBEBFA2D8FCEF44C9AAF10929B31566A0151F1963* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9259,7 +9259,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CreateGameObjectResult__ctor_m529FAA9234
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116094
+// Method Definition Index: 116096
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SuccessResult__ctor_mA8FE9070F401A4C0A56660BF739FF46222BF6EB6 (SuccessResult_t626E70A3C395C90BCE9067C892617ED6838489EF* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9277,7 +9277,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SuccessResult__ctor_mA8FE9070F401A4C0A56
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116095
+// Method Definition Index: 116097
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FindObjectsResult__ctor_m1B80F834AB1D3CFBB7038EB4F35FD5DB0C4EEDC9 (FindObjectsResult_tE46D7745A40F93BBD7AD614D2931B529D6FD9C76* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9305,7 +9305,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FindObjectsResult__ctor_m1B80F834AB1D3CF
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116096
+// Method Definition Index: 116098
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MCPBuildResult__ctor_m563551B7A2458CB0F1D9CBB11B32DA88612D210D (MCPBuildResult_t146C7AD6929EE9D3074BDDCA179BC93177D7C86E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9321,7 +9321,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MCPBuildResult__ctor_m563551B7A2458CB0F1
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116097
+// Method Definition Index: 116099
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TestResult__ctor_mE84A87DDEF282C0916E42ACC094D10DAD82F24AD (TestResult_t953309A3646F4BC27E01D00B0E7803080A0CC0EA* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9356,7 +9356,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TestResult__ctor_mE84A87DDEF282C0916E42A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116098
+// Method Definition Index: 116100
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TestFailureDetail__ctor_mAF6F39AE993515B4FAB6278865D5A65438F46E13 (TestFailureDetail_t7F424939A0A9B819FCF088274ACE3FE5F63E5D82* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9384,7 +9384,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TestFailureDetail__ctor_mAF6F39AE993515B
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116099
+// Method Definition Index: 116101
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RunTestsParams__ctor_m9A3ADC0B6F566A0938908E5AB2FEBFEA6139F7BB (RunTestsParams_t4B568F5B86B61003729327478D17464A95E82A91* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9428,7 +9428,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RunTestsParams__ctor_m9A3ADC0B6F566A0938
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116100
+// Method Definition Index: 116102
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetTestResultsParams__ctor_mE0326ACDC184DAA777A7B43A78B27125FCD11575 (GetTestResultsParams_tD7F9D9DC737FBF2D3664A147E38B3AEF47248B48* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9446,7 +9446,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetTestResultsParams__ctor_mE0326ACDC184
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116101
+// Method Definition Index: 116103
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StopTestsParams__ctor_m16A5ED59D23016D152D2F6A8734576B1ED137135 (StopTestsParams_t9D25589E5C96D9707B07F4256EEBE66A25D51215* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9462,7 +9462,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StopTestsParams__ctor_m16A5ED59D23016D15
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116102
+// Method Definition Index: 116104
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ListTestRunsParams__ctor_m02CFDE5A9F97CFFEE40E682A5D787BCD053C5FE3 (ListTestRunsParams_t8077CC0A2367142D309648DCF8DAF00F0D97CE99* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9480,7 +9480,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ListTestRunsParams__ctor_m02CFDE5A9F97CF
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116103
+// Method Definition Index: 116105
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TestRunList__ctor_m9AD8FEBC22F527499B7875217DE56510BAB0C5A0 (TestRunList_tCA4D2F7A01AC2F203387B456405FAB73DD245D2A* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9508,7 +9508,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TestRunList__ctor_m9AD8FEBC22F527499B787
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116104
+// Method Definition Index: 116106
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetAnimatorControllerParams__ctor_m201DDC5734C27E610175E12C174818228F60B0F7 (GetAnimatorControllerParams_t5AE98BA37A2B7C0DF751F1365E342F7BC814EC1A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9528,7 +9528,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetAnimatorControllerParams__ctor_m201DD
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116105
+// Method Definition Index: 116107
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyzeAnimatorParams__ctor_m376ED56FF70002790E2B8574B4BFF27574338453 (AnalyzeAnimatorParams_tBF1EDDFBBAD18BA41B92E34454AF976BEA7E4DAD* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9556,7 +9556,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyzeAnimatorParams__ctor_m376ED56FF70
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116106
+// Method Definition Index: 116108
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetAnimatorParameterParams__ctor_m9BB595346A777DEE026658E1EF476E5A09918B3F (SetAnimatorParameterParams_tB80109B1036F8B89699B094306E3BE849406F89E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9572,7 +9572,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetAnimatorParameterParams__ctor_m9BB595
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116107
+// Method Definition Index: 116109
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnimatorParameterData__ctor_mA415D133D1475E1BD43D08F7B1514C8809E9C5E2 (AnimatorParameterData_t96D2AFBAFFB9DD404E8CCA7286147991AAA87717* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9588,7 +9588,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnimatorParameterData__ctor_mA415D133D14
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116108
+// Method Definition Index: 116110
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ModifyAnimatorLayerParams__ctor_m07F1511F31696B2B51F221825F27570BC9AB189C (ModifyAnimatorLayerParams_tE838C08EF72E97F2A9CCA5AC775BE9BA0B5954B5* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9604,7 +9604,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ModifyAnimatorLayerParams__ctor_m07F1511
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116109
+// Method Definition Index: 116111
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnimatorLayerData__ctor_m7D6676DC95F8BE50D5F1A1826D32236DC604DF34 (AnimatorLayerData_t4EAA3366D747D5CB385E352AEC05E9DCCB7FF2EB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9620,7 +9620,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnimatorLayerData__ctor_m7D6676DC95F8BE5
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116110
+// Method Definition Index: 116112
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetAnimatorClipsParams__ctor_mD197E96EA9BA77344F2CD44D1BC85F20904D6C62 (GetAnimatorClipsParams_tC6658CA393224CB6E2C985EF2A13600E2E41E69A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9638,7 +9638,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetAnimatorClipsParams__ctor_mD197E96EA9
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116111
+// Method Definition Index: 116113
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetAnimatorRuntimeStateParams__ctor_m1B4BBCB0C904235EB9DA5189EBEA1DC25DD52BC7 (GetAnimatorRuntimeStateParams_tD51BB0AED62AEFF187622B989DCDE487A784CB1D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9656,7 +9656,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetAnimatorRuntimeStateParams__ctor_m1B4
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116112
+// Method Definition Index: 116114
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnimatorControllerInfo__ctor_m3AF9B893EAA488C02B1DB90201B4A73666FE9B0F (AnimatorControllerInfo_t9CEB3E00E9812D312AD8955EC5C113B9CF013D68* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9691,7 +9691,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnimatorControllerInfo__ctor_m3AF9B893EA
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116113
+// Method Definition Index: 116115
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnimatorParameterInfo__ctor_m96A3B3673D91E7B0E4BD216BF3B1FAD0D9B5845C (AnimatorParameterInfo_t8165F5E030E78F008468D66CF15EC03ECDE98FC5* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9707,7 +9707,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnimatorParameterInfo__ctor_m96A3B3673D9
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116114
+// Method Definition Index: 116116
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnimatorLayerInfo__ctor_mCD77EA10DC1C28F5A099ED42F72C9F5D1E5EA79C (AnimatorLayerInfo_t7847C7F7C4F576D1D46E63B868FCCB2FAF2D7E95* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9723,7 +9723,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnimatorLayerInfo__ctor_mCD77EA10DC1C28F
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116115
+// Method Definition Index: 116117
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StateMachineInfo__ctor_mC31C6B80520F8CE08343ECC4AF35598D82092214 (StateMachineInfo_tEFAF6DA2555D30F622257FC6AC25BA0D5BD6938B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9770,7 +9770,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StateMachineInfo__ctor_mC31C6B80520F8CE0
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116116
+// Method Definition Index: 116118
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StateInfo__ctor_mC462037D862D5306F33F1F7E300D9007E9F5D9FC (StateInfo_tC2D2A4D79230591A1DFFC3E20DF64332593F4EBA* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9805,7 +9805,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StateInfo__ctor_mC462037D862D5306F33F1F7
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116117
+// Method Definition Index: 116119
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TransitionInfo__ctor_mBBC12521A727D4737DFC8A521D6DB9B324427723 (TransitionInfo_tC5A5F429A1589EA9930D695993FEB266AFCB2308* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9833,7 +9833,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TransitionInfo__ctor_mBBC12521A727D4737D
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116118
+// Method Definition Index: 116120
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConditionInfo__ctor_m05D88B0CB6757D47C2B41671DC21ACDF42FA7FEB (ConditionInfo_tEB7A20D4F955B6A01719819CC2A7F660169476BF* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9849,7 +9849,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConditionInfo__ctor_m05D88B0CB6757D47C2B
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116119
+// Method Definition Index: 116121
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionInfo__ctor_mD8EDEC1F439D68759F9FCC6D540AAE1308589458 (MotionInfo_tEE7644E5D288ED05EB0141CB7A2AA2572164E0F7* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9877,7 +9877,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionInfo__ctor_mD8EDEC1F439D68759F9FCC
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116120
+// Method Definition Index: 116122
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BlendTreeChildInfo__ctor_mB46F57ECA9724F9E5730AEA6D11BD07FE8432E94 (BlendTreeChildInfo_t7C8F348A7335D91D04F33976A02DBEACD0182BB6* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9893,7 +9893,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BlendTreeChildInfo__ctor_mB46F57ECA9724F
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116121
+// Method Definition Index: 116123
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnimatorAnalysisResult__ctor_mBCFCC2A70153EAB5F27DBA5C0DB23126D11E72D0 (AnimatorAnalysisResult_t582FA4D33121D5AE5B75905134B97C4DEF4B5E17* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9928,7 +9928,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnimatorAnalysisResult__ctor_mBCFCC2A701
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116122
+// Method Definition Index: 116124
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ComplexityMetrics__ctor_mE43A7EEC76B2736EDCDED4881080052A3E61FAEA (ComplexityMetrics_t20E2BF6365DFD8276A96F6883DA65DA43EA51B3F* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9944,7 +9944,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ComplexityMetrics__ctor_mE43A7EEC76B2736
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116123
+// Method Definition Index: 116125
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnimatorIssue__ctor_m4000D76ADB87AF9D483A9C46778B4CAE6ED93B02 (AnimatorIssue_t4C323267E7471D80D245C1193605472CEE4B7CA6* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9960,7 +9960,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnimatorIssue__ctor_m4000D76ADB87AF9D483
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116124
+// Method Definition Index: 116126
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnimatorSuggestion__ctor_m172D104E3C65CAD0A8F10CEC3436F83304EAE6A8 (AnimatorSuggestion_t713B3C5985101BE48E3E31219288775E1CD7229B* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9976,7 +9976,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnimatorSuggestion__ctor_m172D104E3C65CA
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116125
+// Method Definition Index: 116127
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnimatorClipsResult__ctor_m813E5292430FDB28C267412ED5B469DED7D05116 (AnimatorClipsResult_t147692C4E129454B9B9D2247296771531AAA48EF* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10004,7 +10004,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnimatorClipsResult__ctor_m813E5292430FD
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116126
+// Method Definition Index: 116128
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnimationClipInfo__ctor_mFE5B7672CEBF1BE82DA2110241A1344F26725101 (AnimationClipInfo_t0BEE6BAD7A8483039CAF5A51FF777ED4E165234D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10037,7 +10037,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnimationClipInfo__ctor_mFE5B7672CEBF1BE
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116127
+// Method Definition Index: 116129
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnimatorRuntimeState__ctor_m300B53B2D1FF45BBFA4D53911775C49CEFF0FB65 (AnimatorRuntimeState_tB2381D4857C384A05CD8BC20F38A4FD51C43F18A* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10072,7 +10072,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnimatorRuntimeState__ctor_m300B53B2D1FF
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116128
+// Method Definition Index: 116130
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LayerRuntimeState__ctor_m7F6D7C28573563CC8B4A31FF1CD3BBC6EA20CDDD (LayerRuntimeState_t727458E9C352F768CE496E3E1E14ADDA77E0A85F* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10088,7 +10088,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LayerRuntimeState__ctor_m7F6D7C28573563C
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116129
+// Method Definition Index: 116131
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StateRuntimeInfo__ctor_m863F8FD0787BD55591614845FBE8A6E795CD21FF (StateRuntimeInfo_t007E8DD1FCF2176802747D5BE394FC26F937689D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10104,7 +10104,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StateRuntimeInfo__ctor_m863F8FD0787BD555
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116130
+// Method Definition Index: 116132
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParameterRuntimeValue__ctor_m327C2F806A5360A1A20976DC6C1FAC8E88329935 (ParameterRuntimeValue_t487BB6D7843A914CEF6263F3CD67CF7DD117DCF9* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10128,7 +10128,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParameterRuntimeValue__ctor_m327C2F806A5
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116131
+// Method Definition Index: 116133
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OrganizeAnimatorStatesParams__ctor_mA55A975473B44F82CDEC4B91EDBC9F1E4397EC87 (OrganizeAnimatorStatesParams_t9863BD1922E256F6FEAFC7F4BCCCE04F4FE4E3D6* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10161,7 +10161,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OrganizeAnimatorStatesParams__ctor_mA55A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116132
+// Method Definition Index: 116134
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OrganizeAnimatorStatesResult__ctor_mAD87854A030BEA96DD012E3A4B380FAD94655A7A (OrganizeAnimatorStatesResult_t2E04B4D77954D43D91122458FEA96320A1400D6A* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10189,7 +10189,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OrganizeAnimatorStatesResult__ctor_mAD87
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116133
+// Method Definition Index: 116135
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CreateAnimatorStateParams__ctor_m957BC7DE5214583F24735F27F87D4795B016F3A9 (CreateAnimatorStateParams_t14CA71555B4583853CCB987B8C4799A137BDDD85* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10205,7 +10205,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CreateAnimatorStateParams__ctor_m957BC7D
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116134
+// Method Definition Index: 116136
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DeleteAnimatorStateParams__ctor_m14231B515AB493960B06B3626C5AFE8F2635147E (DeleteAnimatorStateParams_t7EC596454F31813174C14142B6864E727642A6A6* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10221,7 +10221,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DeleteAnimatorStateParams__ctor_m14231B5
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116135
+// Method Definition Index: 116137
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ModifyAnimatorStateParams__ctor_mEF8D3F212D7EB185FA23ED768CD1ED4DB2E5A00A (ModifyAnimatorStateParams_tDB52CC8E44D401B69B7C42060CC3034706CF1F46* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10237,7 +10237,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ModifyAnimatorStateParams__ctor_mEF8D3F2
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116136
+// Method Definition Index: 116138
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnimatorStateResult__ctor_m8E7CB50FCFF4088D0612261C23EEE581CA75685A (AnimatorStateResult_t20CDF2C95628636E5F9576466CCE04EE1B5518A1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10253,7 +10253,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnimatorStateResult__ctor_m8E7CB50FCFF40
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116137
+// Method Definition Index: 116139
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CreateAnimatorTransitionParams__ctor_m9AF3A10716A99AF7445C5E6D9EAF042A87A2F75B (CreateAnimatorTransitionParams_tE9D423A26BEDA2F28D71605D4A0ED0BA7920C3B3* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10275,7 +10275,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CreateAnimatorTransitionParams__ctor_m9A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116138
+// Method Definition Index: 116140
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DeleteAnimatorTransitionParams__ctor_m18ECECB9152DE32190CD5799ACBE3BBDB562BD78 (DeleteAnimatorTransitionParams_t27CBEFDC4D02549068A942B88E9D63DD2E44E086* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10291,7 +10291,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DeleteAnimatorTransitionParams__ctor_m18
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116139
+// Method Definition Index: 116141
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ModifyAnimatorTransitionParams__ctor_m2CED5787184BB90F6D9CD2C80726A4D6B2773E1C (ModifyAnimatorTransitionParams_tCBDE62242E18A828427E6E70AECBCEEDED85C1A9* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10307,7 +10307,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ModifyAnimatorTransitionParams__ctor_m2C
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116140
+// Method Definition Index: 116142
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ModifyTransitionConditionsParams__ctor_m2498E1805DE0ABFCA1378F475F010BA4F9432218 (ModifyTransitionConditionsParams_tE5C2385865DAEA93DB77E569F40EFCDE78B5ACED* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10335,7 +10335,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ModifyTransitionConditionsParams__ctor_m
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116141
+// Method Definition Index: 116143
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConditionOperation__ctor_mBA9E1DDA39A63E2BD1DE7C35373A25C168C398F2 (ConditionOperation_tB84778156ADEEB1458188A04881D5178376F06A7* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10351,7 +10351,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConditionOperation__ctor_mBA9E1DDA39A63E
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116142
+// Method Definition Index: 116144
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnimatorTransitionResult__ctor_mCD1900D3798311FD288B7B7B709A219FCA52121A (AnimatorTransitionResult_t5CBB969EFC2421D74B6B4B79D792C7DE63BD6F20* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10367,7 +10367,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnimatorTransitionResult__ctor_mCD1900D3
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116143
+// Method Definition Index: 116145
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CreateBlendTreeParams__ctor_m0A7F94232F74A6D8F5783CB2D7751956F9593EDE (CreateBlendTreeParams_t97D0535A31D1BB8A4A369BFD8276A0FAC8070C9B* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10383,7 +10383,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CreateBlendTreeParams__ctor_m0A7F94232F7
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116144
+// Method Definition Index: 116146
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ModifyBlendTreeParams__ctor_m7EBBEF5C2F69DE9B703044346B8D08B44CFB6D8D (ModifyBlendTreeParams_tA73B689E3C99B520E156A3476B5609143564E2C2* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10399,7 +10399,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ModifyBlendTreeParams__ctor_m7EBBEF5C2F6
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116145
+// Method Definition Index: 116147
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BlendTreeChildData__ctor_m62DA9EA7C590248BAB2F4EC9CB3436B5077A5E12 (BlendTreeChildData_tC651E90B0340F667078F633DFC900589603CADD3* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10417,7 +10417,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BlendTreeChildData__ctor_m62DA9EA7C59024
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116146
+// Method Definition Index: 116148
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BlendTreeResult__ctor_m2E19A94F2AE591F956A5F0D87431F6659AB8186F (BlendTreeResult_tFCFEA7AB822A2DE128B64695A3039AB1AEB0E4D0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10433,7 +10433,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BlendTreeResult__ctor_m2E19A94F2AE591F95
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116147
+// Method Definition Index: 116149
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClearAnimatorLayerParams__ctor_m148730D6383E8968AB54985FB909BB0C9985B105 (ClearAnimatorLayerParams_t8663B031558AA1523C51EC86BE3F4E6B7D46019F* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10451,7 +10451,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClearAnimatorLayerParams__ctor_m148730D6
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116148
+// Method Definition Index: 116150
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClearStateTransitionsParams__ctor_m1CB7A7DB2716666AA04C4A0E6CC530744B2DF550 (ClearStateTransitionsParams_tA8B163E6067E893F04CADB25CC3E85B2B89E3C0B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10476,7 +10476,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClearStateTransitionsParams__ctor_m1CB7A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116149
+// Method Definition Index: 116151
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClearAnimatorLayerResult__ctor_mF7A9F051075CF54A36A3DD80B3EAB4774850CEA3 (ClearAnimatorLayerResult_t854C0CC0FA881E171613D7E267047F42764DD1BD* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10492,7 +10492,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClearAnimatorLayerResult__ctor_mF7A9F051
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116150
+// Method Definition Index: 116152
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClearStateTransitionsResult__ctor_mE8984FF4059A61451FAC39268469F52C85EBB631 (ClearStateTransitionsResult_t8A53569159A40146DC783316DEB22B5DE5854434* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10508,7 +10508,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClearStateTransitionsResult__ctor_mE8984
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116151
+// Method Definition Index: 116153
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CreateSubStateMachineParams__ctor_m2FDAEFD7F1F2D81B3D99669E89F1D8D9DF3E2F64 (CreateSubStateMachineParams_t8E9C0A068238E8FDF7D64382EBD6D7615E20D894* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10524,7 +10524,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CreateSubStateMachineParams__ctor_m2FDAE
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116152
+// Method Definition Index: 116154
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DeleteSubStateMachineParams__ctor_m6F3FF658B8D0755AE9DEAFF6A6BFAE881E613B40 (DeleteSubStateMachineParams_t92B9D0989C192686B8FA4365478B74D6356D4E62* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10540,7 +10540,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DeleteSubStateMachineParams__ctor_m6F3FF
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116153
+// Method Definition Index: 116155
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SubStateMachineResult__ctor_m3EF3D2404314B9F417719DF2D1FC838624806E36 (SubStateMachineResult_t25A0ABB772C53FCC388AA97D5DEF0FDAE36FBEDB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10556,7 +10556,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SubStateMachineResult__ctor_m3EF3D240431
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116154
+// Method Definition Index: 116156
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetAnimationImportParams__ctor_mED3BCBC1C5AEE4DC8A05D4E676A888A2D2F8B6F0 (GetAnimationImportParams_t27CE98230211EFC599A3231876528A30437FA644* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10572,7 +10572,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetAnimationImportParams__ctor_mED3BCBC1
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116155
+// Method Definition Index: 116157
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetAnimationImportParams__ctor_m4B0B623A8D5195EF97B6ED399F503577AF0B570B (SetAnimationImportParams_t2CCB52C5004524CDB204A771C8462DE5395DE042* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10588,7 +10588,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetAnimationImportParams__ctor_m4B0B623A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116156
+// Method Definition Index: 116158
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnimationClipImportSettings__ctor_m1120A3EEFECA0F78D7CFA93052A59C12A319C402 (AnimationClipImportSettings_t392E02B47528DC268CFE0070188CEEC85EDD34E5* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10604,7 +10604,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnimationClipImportSettings__ctor_m1120A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116157
+// Method Definition Index: 116159
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnimationImportSettingsResult__ctor_mA782403160AAE7735CA58A7AB2160C96F2FBC680 (AnimationImportSettingsResult_t76C5569D0E37D62E053075BBEBA1C72191F4B438* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10632,7 +10632,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnimationImportSettingsResult__ctor_mA78
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116158
+// Method Definition Index: 116160
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetDefaultStateParams__ctor_mC548A1F510596B5D667EAD02F5D6E632D2DA2BF3 (SetDefaultStateParams_tF54F66A620A26B14BCFF26DB295B2BA344BE995B* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10648,7 +10648,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetDefaultStateParams__ctor_mC548A1F5105
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116159
+// Method Definition Index: 116161
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetBlendTreeParams__ctor_m10B419A652FC62357AEB69C97C7C4D539151A481 (GetBlendTreeParams_t93DF99D7F52A035A18A710141E9D3C3BF04D72FC* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10664,7 +10664,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetBlendTreeParams__ctor_m10B419A652FC62
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116160
+// Method Definition Index: 116162
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BlendTreeDetailedResult__ctor_mC2CA509731BDD158240C55C57DF238D8B3BBBE20 (BlendTreeDetailedResult_t184AE700A66BC74D383D66519CC6DF10E87E5155* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10692,7 +10692,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BlendTreeDetailedResult__ctor_mC2CA50973
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116161
+// Method Definition Index: 116163
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BlendTreeChildDetailedInfo__ctor_m5330AB389DE649AD3C8714DDD203E07AF431BCA5 (BlendTreeChildDetailedInfo_t8EB3FE5DA35E8B0E16C8CCD7417760D46FAE34DE* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10708,7 +10708,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BlendTreeChildDetailedInfo__ctor_m5330AB
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116162
+// Method Definition Index: 116164
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ModifyBlendTreeEnhancedParams__ctor_mD5D93C38EEA526750E61FA219D9C0D01D746B526 (ModifyBlendTreeEnhancedParams_t1553E2FC17EF266B99E6914922F3F4A902C56C14* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10724,7 +10724,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ModifyBlendTreeEnhancedParams__ctor_mD5D
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116163
+// Method Definition Index: 116165
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CreateEntryTransitionParams__ctor_m245E1B9F22EF5AB27FC26C519EFD86C4AAAAD270 (CreateEntryTransitionParams_t2945B96B47D7AB1DB037678CAAFAB71795507607* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10752,7 +10752,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CreateEntryTransitionParams__ctor_m245E1
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116164
+// Method Definition Index: 116166
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryTransitionResult__ctor_m7CFBF434A37EA4BF0FF066972E9D7404056BF7B6 (EntryTransitionResult_tE45914BDA51E9521B7A2225E1B57117E273F1D9F* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10768,7 +10768,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryTransitionResult__ctor_m7CFBF434A37
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116165
+// Method Definition Index: 116167
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LodLevelParams__ctor_m74751E07D7BA626392123964C03751128AF56C4A (LodLevelParams_t94E294FC7AB851C611C8FD03AF956BD2786536C7* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10796,7 +10796,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LodLevelParams__ctor_m74751E07D7BA626392
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116166
+// Method Definition Index: 116168
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CreateLodGroupParams__ctor_m342127AF2E173FE193436AFD69C7880780760C1E (CreateLodGroupParams_t3BEC457451CF5B9DB78FDFCDAFFD94507AF5C35D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10826,7 +10826,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CreateLodGroupParams__ctor_m342127AF2E17
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116167
+// Method Definition Index: 116169
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LodGroupResult__ctor_mE79B262471D83A55C38120D8FEC149C12FAFF1E1 (LodGroupResult_t31717F9D8EC084F5B2EC9D25C67830EA947CA4E4* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10842,7 +10842,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LodGroupResult__ctor_mE79B262471D83A55C3
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116168
+// Method Definition Index: 116170
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LodAuditParams__ctor_m86D4EB065698F2FA4103D77B91B2B4640AD0D22F (LodAuditParams_tA3005C99C2BDB6449705AC6875B50FA423AF76F8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10858,7 +10858,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LodAuditParams__ctor_m86D4EB065698F2FA41
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116169
+// Method Definition Index: 116171
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LodAuditEntry__ctor_mFE3E9F859D655DABA540012B8B79D9DD26870A65 (LodAuditEntry_t36577A0F01E5C30C5D33BFEDE414E7ECF3C8A727* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10874,7 +10874,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LodAuditEntry__ctor_mFE3E9F859D655DABA54
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116170
+// Method Definition Index: 116172
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LodAuditResult__ctor_m2ECF199C55A899FA5B612CDB3115F019D71DE2A9 (LodAuditResult_t19E6934B81705481D521016AE41F16F08FBBA0EA* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10902,7 +10902,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LodAuditResult__ctor_m2ECF199C55A899FA5B
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116171
+// Method Definition Index: 116173
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AutoLodLevel__ctor_m8D0596127C6EF5D48DA40C25CC49F5BBE4D5033D (AutoLodLevel_tA6E676EA0616A75E9EAD18EA01506497CDD0B4E7* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10918,7 +10918,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AutoLodLevel__ctor_m8D0596127C6EF5D48DA4
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116172
+// Method Definition Index: 116174
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AutoLodParams__ctor_mD99453D3A87E2F2720702841771B6BCC712BE557 (AutoLodParams_tC604D202E26EF417CFDC2B5D085528111DCAA4F8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10946,7 +10946,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AutoLodParams__ctor_mD99453D3A87E2F27207
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116173
+// Method Definition Index: 116175
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AutoLodResult__ctor_mF9F61119A41BE2C3A41534602B4AD9CF0D6CFF46 (AutoLodResult_tA76B9B80E75C6EE4DA51B83D13CDE05FB52BC7C9* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10974,7 +10974,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AutoLodResult__ctor_mF9F61119A41BE2C3A41
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116174
+// Method Definition Index: 116176
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DecimateMeshParams__ctor_m72B5871213676913AFD0CBB5DA4091B0D09627D7 (DecimateMeshParams_tFB98C551753156B5A62FEAF14BB3C41853FCEE47* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10990,7 +10990,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DecimateMeshParams__ctor_m72B58712136769
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116175
+// Method Definition Index: 116177
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DecimateMeshResult__ctor_m0A01C64FD7982F85A4C1733A25F5141D4E555CCC (DecimateMeshResult_t92FA6384914743FE54982A0830FCCCEC743D5F4A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11006,7 +11006,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DecimateMeshResult__ctor_m0A01C64FD7982F
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116176
+// Method Definition Index: 116178
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SceneStatsParams__ctor_m1A5EAC58B0CAAE2E13CFA984DC65A5AEBACA75C7 (SceneStatsParams_t9AF08862B8ADCC4F3BABADD7AE318CFA44A13561* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11022,7 +11022,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SceneStatsParams__ctor_m1A5EAC58B0CAAE2E
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116177
+// Method Definition Index: 116179
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LightStatEntry__ctor_mAB4C1089B0079EF11C2C5E1782841B0A5EC42AAC (LightStatEntry_t5C1D38DF1B9EFF92234EB487C3B30DC58A346A93* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11038,7 +11038,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LightStatEntry__ctor_mAB4C1089B0079EF11C
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116178
+// Method Definition Index: 116180
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SceneStatsResult__ctor_m5D6C70ED9BBDADF113F8C2D6FF07B350A346D815 (SceneStatsResult_t55217AE3B98D99C67AEB8C055AC8512BA9018AB0* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11066,7 +11066,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SceneStatsResult__ctor_m5D6C70ED9BBDADF1
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116179
+// Method Definition Index: 116181
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BatchingAuditParams__ctor_m84724E42CA0A52A0C83CF7DD6B711D58601EBE57 (BatchingAuditParams_t856726EBE80D7F9CAB99BA0F47A29EA2701B1482* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11082,7 +11082,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BatchingAuditParams__ctor_m84724E42CA0A5
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116180
+// Method Definition Index: 116182
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BatchingIssueEntry__ctor_m5AEB829F976F9873A9F08877B6D6A583398ADF45 (BatchingIssueEntry_t17ED7E2D47CC205643B9DBA045685D742FE40B71* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11110,7 +11110,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BatchingIssueEntry__ctor_m5AEB829F976F98
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116181
+// Method Definition Index: 116183
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BatchingAuditResult__ctor_mBBCCBA0AF11A5845EBF15C24B477534F901D8F0E (BatchingAuditResult_tC09496BB8C1FB2FC58E7234F42D66FDE68EE0F26* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11138,7 +11138,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BatchingAuditResult__ctor_mBBCCBA0AF11A5
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116182
+// Method Definition Index: 116184
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FindMissingComponentsParams__ctor_m0C2749CF4138B4743F1FB5B4436534F1C764915C (FindMissingComponentsParams_t72D40C90AEFCA0FCFD0F0CB201BD5162E57B9B66* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11154,7 +11154,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FindMissingComponentsParams__ctor_m0C274
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116183
+// Method Definition Index: 116185
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MissingComponentEntry__ctor_m08BE8FBBCB9443ECF597C60DA52DAE511C2AD778 (MissingComponentEntry_tFFDCAE669115B4232257B63E075B053B773CD75A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11170,7 +11170,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MissingComponentEntry__ctor_m08BE8FBBCB9
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116184
+// Method Definition Index: 116186
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FindMissingComponentsResult__ctor_mA2C5006994607B6F40D2632AF8C134DABD3ED936 (FindMissingComponentsResult_t681BBA504E5D7B4F1FEE11082E849C9FBAEB57A1* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11198,7 +11198,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FindMissingComponentsResult__ctor_mA2C50
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116185
+// Method Definition Index: 116187
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyDepthParams__ctor_m6E6D8AD59376B62BEEA74AB755C2D9C763B311C2 (HierarchyDepthParams_tFC0DE92178E23CC88224B8E1F3E1E7B8CEDE8F18* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11214,7 +11214,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyDepthParams__ctor_m6E6D8AD59376
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116186
+// Method Definition Index: 116188
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyDepthEntry__ctor_m960B7EED4E4B77D49249B679F48F2E910BA3693C (HierarchyDepthEntry_tB256649A41984EF9E52BCE444AA9ED30A387640F* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11230,7 +11230,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyDepthEntry__ctor_m960B7EED4E4B7
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116187
+// Method Definition Index: 116189
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyDepthResult__ctor_m6FA46F4DDF58508F58E0407D256D7255820ECF83 (HierarchyDepthResult_tBA411937546D8536DFF7206610501ABA208D9152* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11258,7 +11258,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyDepthResult__ctor_m6FA46F4DDF58
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116188
+// Method Definition Index: 116190
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextureAuditParams__ctor_mFFAB9767ABA10DE5B00DD21E19F2387841BBCAC8 (TextureAuditParams_t3BCA6BA1DAA383651DFE402013AAFB0B70C476B7* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11274,7 +11274,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextureAuditParams__ctor_mFFAB9767ABA10D
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116189
+// Method Definition Index: 116191
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextureAuditEntry__ctor_m8A20B53D331D97FC5EC04BBFEE033FB295726192 (TextureAuditEntry_tE44F1AD89EC9A50A352FB905D93E60EC155093C2* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11302,7 +11302,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextureAuditEntry__ctor_m8A20B53D331D97F
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116190
+// Method Definition Index: 116192
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextureAuditResult__ctor_mFC63CC280F89908D4C455C37BAD0EA1632A4B39F (TextureAuditResult_tF970AC746AF5BA08DE3A413732CFA67095A689A8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11330,7 +11330,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextureAuditResult__ctor_mFC63CC280F8990
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116191
+// Method Definition Index: 116193
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MeshStatsParams__ctor_mCB5DE60567F1E4C9E5DBF9BE2B2EFCE050434638 (MeshStatsParams_t59FE2247419122317F12CB11ED31F61A6177A4F8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11346,7 +11346,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MeshStatsParams__ctor_mCB5DE60567F1E4C9E
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116192
+// Method Definition Index: 116194
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MeshStatEntry__ctor_m0983460E1736EEB25D1037DC1C4AF8583E5AB0E8 (MeshStatEntry_t971162E97C6704B1926EBD42BD0B9606704C5773* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11362,7 +11362,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MeshStatEntry__ctor_m0983460E1736EEB25D1
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116193
+// Method Definition Index: 116195
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MeshStatsResult__ctor_m059EA08B5EAD169D6E0AF33C2852AB4F012CEFE7 (MeshStatsResult_tED2EB925C43735940BE1402CDAB3BB3A742A1006* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11390,7 +11390,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MeshStatsResult__ctor_m059EA08B5EAD169D6
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116194
+// Method Definition Index: 116196
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FindDuplicateAssetsParams__ctor_m5BA585F780EB8A4E1432FAF9C22AD6492E1FD820 (FindDuplicateAssetsParams_tFBA30D518B124FC43A7B957E5368574931704D4F* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11406,7 +11406,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FindDuplicateAssetsParams__ctor_m5BA585F
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116195
+// Method Definition Index: 116197
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DuplicateAssetGroup__ctor_m952EB14C497F453E5BCD17580D0EB9A90415E586 (DuplicateAssetGroup_tFFCE2FD886F9266373A4FDDBDD4A39814B19410C* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11434,7 +11434,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DuplicateAssetGroup__ctor_m952EB14C497F4
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116196
+// Method Definition Index: 116198
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FindDuplicateAssetsResult__ctor_m7C8EAA08F70E21271E707EB73562A3A42F483F61 (FindDuplicateAssetsResult_tAF3AE7C3069F1FE5D30EA6B0F1392EA9BE2C705B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11462,7 +11462,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FindDuplicateAssetsResult__ctor_m7C8EAA0
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116197
+// Method Definition Index: 116199
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PhysicsAuditParams__ctor_m93D242A426465C3B121D37E0C71BBB0E63826566 (PhysicsAuditParams_tF43AEE80AD91D85FC582A3E80AFA83C8CB5A0A39* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11478,7 +11478,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PhysicsAuditParams__ctor_m93D242A426465C
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116198
+// Method Definition Index: 116200
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PhysicsIssueEntry__ctor_m1C66D4D9C764B27B717BC74B5C9A9C2E9638D795 (PhysicsIssueEntry_t6E84642B645A1485306C6C0D90E554D722BF77B3* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11506,7 +11506,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PhysicsIssueEntry__ctor_m1C66D4D9C764B27
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116199
+// Method Definition Index: 116201
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PhysicsAuditResult__ctor_m273B99B9CD1DD775CC1900A80465696127E58BA3 (PhysicsAuditResult_t91EB7729C03C392C5AB5FD8A022605506620B2F6* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11534,7 +11534,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PhysicsAuditResult__ctor_m273B99B9CD1DD7
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116200
+// Method Definition Index: 116202
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LightingAuditParams__ctor_m7B563CE933F4FC24D51E87013033F94DB4EF9617 (LightingAuditParams_tE84C14D1E22E025DF40E693A3C8102168151DC63* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11550,7 +11550,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LightingAuditParams__ctor_m7B563CE933F4F
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116201
+// Method Definition Index: 116203
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LightAuditEntry__ctor_mCA583E1EFBB206EC4300F08EBF966C7BB9D9A861 (LightAuditEntry_t7FD0C90121528AA209EF5B7FF6531FD2363855BA* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11566,7 +11566,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LightAuditEntry__ctor_mCA583E1EFBB206EC4
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116202
+// Method Definition Index: 116204
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LightingAuditResult__ctor_mEDD3AAA83313B8450141A76A6CCDF3AC969D58B2 (LightingAuditResult_tCF309FFDC36B396023E898032E1E55F5BC06A9EF* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11601,7 +11601,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LightingAuditResult__ctor_mEDD3AAA83313B
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116203
+// Method Definition Index: 116205
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConsolidateMaterialsParams__ctor_m3F0E97FD63EA6ACD5EC8CBB0AF14B4715942D7D2 (ConsolidateMaterialsParams_tD4A06C6A3CAF6187885CBA0686565308AE2846EB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11617,7 +11617,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConsolidateMaterialsParams__ctor_m3F0E97
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116204
+// Method Definition Index: 116206
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MaterialConsolidationGroup__ctor_mA43923CD074F40921F0628A0D22C7AEA6355AA7E (MaterialConsolidationGroup_tA9E48C6EB39F303D51E32A6A9A3D5769B737E028* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11645,7 +11645,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MaterialConsolidationGroup__ctor_mA43923
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116205
+// Method Definition Index: 116207
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConsolidateMaterialsResult__ctor_mA748B7EFEA8C25695834C4B9042862DF23029344 (ConsolidateMaterialsResult_t905B00280F2BDBDF195FB2A8F82936F452D4CB0E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11673,7 +11673,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConsolidateMaterialsResult__ctor_mA748B7
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116206
+// Method Definition Index: 116208
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxCurveData__ctor_mA7AE0843DF3383CBFD1E9EC42CE9A5CF22E9D301 (MinMaxCurveData_t5841481CFF31F4B675EC0DEB03C31B316A7461FE* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11685,7 +11685,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxCurveData__ctor_mA7AE0843DF3383CBF
 		return;
 	}
 }
-// Method Definition Index: 116207
+// Method Definition Index: 116209
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxCurveData__ctor_m2DF7D5E29C88C5984A5F6D27ACC97832C6170154 (MinMaxCurveData_t5841481CFF31F4B675EC0DEB03C31B316A7461FE* __this, MinMaxCurve_t812D571297EED6498776CC58949A42B172E60E23 ___0_source, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11788,7 +11788,7 @@ IL_00b4:
 		return;
 	}
 }
-// Method Definition Index: 116208
+// Method Definition Index: 116210
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MinMaxCurve_t812D571297EED6498776CC58949A42B172E60E23 MinMaxCurveData_ToMinMaxCurve_m881ACE86EA553561A6385B8AFD723F5180BA6A45 (MinMaxCurveData_t5841481CFF31F4B675EC0DEB03C31B316A7461FE* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12060,7 +12060,7 @@ IL_0122:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116209
+// Method Definition Index: 116211
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnimationCurveData__ctor_m10659E84F45C6FDB9268A208D55DFA4238AAABD3 (AnimationCurveData_tC7861D0C33E5F0513EC8BE152B2870FE2FDF0E2C* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12089,7 +12089,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnimationCurveData__ctor_m10659E84F45C6F
 		return;
 	}
 }
-// Method Definition Index: 116210
+// Method Definition Index: 116212
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnimationCurveData__ctor_mE4E0506BE6C562D66C8F6AA66231B99A5143451D (AnimationCurveData_tC7861D0C33E5F0513EC8BE152B2870FE2FDF0E2C* __this, AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* ___0_source, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12204,7 +12204,7 @@ IL_0087:
 		return;
 	}
 }
-// Method Definition Index: 116211
+// Method Definition Index: 116213
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* AnimationCurveData_ToAnimationCurve_m3661520A4D7BFF6CE8E7E4DFC61097208A34BBC7 (AnimationCurveData_tC7861D0C33E5F0513EC8BE152B2870FE2FDF0E2C* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12327,7 +12327,7 @@ IL_0078:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116212
+// Method Definition Index: 116214
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CurveKeyframeData__ctor_mC05E25AC89C279BE25DCF38A62AFB1DC8B2AB8DB (CurveKeyframeData_t0BEA3EB419551FD55653A71F4064EC2C1EAA3AC9* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12346,7 +12346,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CurveKeyframeData__ctor_mC05E25AC89C279B
 		return;
 	}
 }
-// Method Definition Index: 116213
+// Method Definition Index: 116215
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CurveKeyframeData__ctor_mC6C56C7C3E246217A369D117C32B70A42304757C (CurveKeyframeData_t0BEA3EB419551FD55653A71F4064EC2C1EAA3AC9* __this, Keyframe_tB9C67DCBFE10C0AE9C52CB5C66E944255C9254F0 ___0_source, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12400,7 +12400,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CurveKeyframeData__ctor_mC6C56C7C3E24621
 		return;
 	}
 }
-// Method Definition Index: 116214
+// Method Definition Index: 116216
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Keyframe_tB9C67DCBFE10C0AE9C52CB5C66E944255C9254F0 CurveKeyframeData_ToKeyframe_mBCB3AFBB8F118B7022541A4DE6F01D403E50EC84 (CurveKeyframeData_t0BEA3EB419551FD55653A71F4064EC2C1EAA3AC9* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12452,7 +12452,7 @@ IL_0042:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116215
+// Method Definition Index: 116217
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxGradientData__ctor_mA4D8A5875E15F60C394C6281D2B64907A65DFA52 (MinMaxGradientData_t2C290056327E8DB8A5186D8E99621B3128D8A6EF* __this, const RuntimeMethod* method) 
 {
 	{
@@ -12462,7 +12462,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxGradientData__ctor_mA4D8A5875E15F6
 		return;
 	}
 }
-// Method Definition Index: 116216
+// Method Definition Index: 116218
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxGradientData__ctor_m036BC0812A39C6FAD32B9A30A8B40ED21A3429F3 (MinMaxGradientData_t2C290056327E8DB8A5186D8E99621B3128D8A6EF* __this, MinMaxGradient_tFF31B8EC2855D0074AB86E8B37BEA6609070AC69 ___0_source, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12578,7 +12578,7 @@ IL_00b5:
 		return;
 	}
 }
-// Method Definition Index: 116217
+// Method Definition Index: 116219
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MinMaxGradient_tFF31B8EC2855D0074AB86E8B37BEA6609070AC69 MinMaxGradientData_ToMinMaxGradient_m29CDDF0AC70B5392D75B71E58985A90FCBFC2071 (MinMaxGradientData_t2C290056327E8DB8A5186D8E99621B3128D8A6EF* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13045,7 +13045,7 @@ IL_014e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116218
+// Method Definition Index: 116220
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GradientData__ctor_mA7E6C47CF1D364347BF18D7028210896B100FF54 (GradientData_tE2FE92E5E6D90492394E57E700A862492D448FC9* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13078,7 +13078,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GradientData__ctor_mA7E6C47CF1D364347BF1
 		return;
 	}
 }
-// Method Definition Index: 116219
+// Method Definition Index: 116221
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GradientData__ctor_m8CECDEFC84FE0772DEB9C0C1867EB30AE7DC464D (GradientData_tE2FE92E5E6D90492394E57E700A862492D448FC9* __this, Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* ___0_source, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13263,7 +13263,7 @@ IL_00d3:
 		return;
 	}
 }
-// Method Definition Index: 116220
+// Method Definition Index: 116222
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* GradientData_ToGradient_m37D4A1DB8EFBB55D9D7956BAAC6F5F8A21AAB2DF (GradientData_tE2FE92E5E6D90492394E57E700A862492D448FC9* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13503,7 +13503,7 @@ IL_0112:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116221
+// Method Definition Index: 116223
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GradientColorKeyData__ctor_mE6B902D3DAC759568F2B62E6ADA72443804821AB (GradientColorKeyData_tA7EE0B39CAA4731F89DA7916E8F4F10E9779897B* __this, const RuntimeMethod* method) 
 {
 	{
@@ -13519,7 +13519,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GradientColorKeyData__ctor_mE6B902D3DAC7
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116222
+// Method Definition Index: 116224
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GradientAlphaKeyData__ctor_m525801CEC27AAE992C08F6C7A12B91DDB6FCFEE6 (GradientAlphaKeyData_t6CEA8E62DBE71E9ED46835373DBAE3D6723B0FC8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -13535,7 +13535,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GradientAlphaKeyData__ctor_m525801CEC27A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116223
+// Method Definition Index: 116225
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleSystemInfo__ctor_m39CFEC8B3158EDCD142288E1AF5FAA800FA2346F (ParticleSystemInfo_t23C5E4DAA525C2663DBBDCF95CFEE06A9B35D495* __this, const RuntimeMethod* method) 
 {
 	{
@@ -13551,7 +13551,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleSystemInfo__ctor_m39CFEC8B3158ED
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116224
+// Method Definition Index: 116226
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MainModuleInfo__ctor_m21D2108F7DD4178716F445AB67A7107B73C35882 (MainModuleInfo_tF45C28A8AC5AA7C8D8618DC4845E44C7BAC1B8AB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -13567,7 +13567,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MainModuleInfo__ctor_m21D2108F7DD4178716
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116225
+// Method Definition Index: 116227
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EmissionModuleInfo__ctor_mF94A38496A5D8915C1FAF7CA22C6F2F64138BD5D (EmissionModuleInfo_t7C5E20A84A2AEF07B2E2F4D2A99C0F6CAA42161E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13595,7 +13595,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EmissionModuleInfo__ctor_mF94A38496A5D89
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116226
+// Method Definition Index: 116228
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstData__ctor_m6D17BDC0907C1841045006EEC32B5CDB286C1E87 (BurstData_tBA9713061FFC41CC3B5F10CF7D2B734E745B1082* __this, const RuntimeMethod* method) 
 {
 	{
@@ -13605,7 +13605,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstData__ctor_m6D17BDC0907C1841045006E
 		return;
 	}
 }
-// Method Definition Index: 116227
+// Method Definition Index: 116229
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstData__ctor_mCE47F1E1FEC54646D6B6B220EB429F36AA9EF694 (BurstData_tBA9713061FFC41CC3B5F10CF7D2B734E745B1082* __this, Burst_tFF720C12C0A87FA1F5A7AEAE04A43065A4900858 ___0_source, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13644,7 +13644,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstData__ctor_mCE47F1E1FEC54646D6B6B22
 		return;
 	}
 }
-// Method Definition Index: 116228
+// Method Definition Index: 116230
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Burst_tFF720C12C0A87FA1F5A7AEAE04A43065A4900858 BurstData_ToBurst_mDD56C95B3C0C75880D4A18DA4A48F2A4796BF3EE (BurstData_tBA9713061FFC41CC3B5F10CF7D2B734E745B1082* __this, const RuntimeMethod* method) 
 {
 	Burst_tFF720C12C0A87FA1F5A7AEAE04A43065A4900858 V_0;
@@ -13715,7 +13715,7 @@ IL_002c:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116229
+// Method Definition Index: 116231
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShapeModuleInfo__ctor_mF7BC6B6ED301603208025F1B4453C6D512F43BEC (ShapeModuleInfo_tCC8EB493F8DBA56331C4CAE0C25DAFCEEDCDB356* __this, const RuntimeMethod* method) 
 {
 	{
@@ -13731,7 +13731,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShapeModuleInfo__ctor_mF7BC6B6ED30160320
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116230
+// Method Definition Index: 116232
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VelocityOverLifetimeModuleInfo__ctor_mF6011B51D6BBEE879C0D8FFB56EB6553DC12D7DC (VelocityOverLifetimeModuleInfo_tB1F86B75711CFAFDC2562CECAB47184F02E18CC4* __this, const RuntimeMethod* method) 
 {
 	{
@@ -13747,7 +13747,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VelocityOverLifetimeModuleInfo__ctor_mF6
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116231
+// Method Definition Index: 116233
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColorOverLifetimeModuleInfo__ctor_m682FBD9F285C290737A0F61D2AAD56F681A3A7A9 (ColorOverLifetimeModuleInfo_t08B8DC9576E4AE113F21CD6E3A8733BD1DD5A105* __this, const RuntimeMethod* method) 
 {
 	{
@@ -13763,7 +13763,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColorOverLifetimeModuleInfo__ctor_m682FB
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116232
+// Method Definition Index: 116234
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SizeOverLifetimeModuleInfo__ctor_m976C1E68A4C07EF93A873741B5A7D7C876C1E877 (SizeOverLifetimeModuleInfo_t2A3B6D7DD9E86D9B573C626B752C3BD8EA90687C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -13779,7 +13779,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SizeOverLifetimeModuleInfo__ctor_m976C1E
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116233
+// Method Definition Index: 116235
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RotationOverLifetimeModuleInfo__ctor_mB59BF946F011CDB5B91298D992A08B495CC18C51 (RotationOverLifetimeModuleInfo_t6AE2FFB3408C197DEA0D77926058B81E1E38F01A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -13795,7 +13795,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RotationOverLifetimeModuleInfo__ctor_mB5
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116234
+// Method Definition Index: 116236
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NoiseModuleInfo__ctor_mE712B19D26D6454E9A32F285B73EC5FCC9935D57 (NoiseModuleInfo_tC429BE34FBF273B81FBB814BE2A1E2F072246D42* __this, const RuntimeMethod* method) 
 {
 	{
@@ -13811,7 +13811,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NoiseModuleInfo__ctor_mE712B19D26D6454E9
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116235
+// Method Definition Index: 116237
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CollisionModuleInfo__ctor_m80C4CB5366D9FC32E4A200218DB34D6C9A559B2D (CollisionModuleInfo_tBFA837952B3516074279D1C2C5A7E0A1D82F871F* __this, const RuntimeMethod* method) 
 {
 	{
@@ -13827,7 +13827,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CollisionModuleInfo__ctor_m80C4CB5366D9F
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116236
+// Method Definition Index: 116238
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RendererModuleInfo__ctor_mC80DDA894FC0ABEEA791489EDA5284894259E96E (RendererModuleInfo_t2FBA32784A0236AEDE4E2991DBEB0CB7907C8BCA* __this, const RuntimeMethod* method) 
 {
 	{
@@ -13843,7 +13843,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RendererModuleInfo__ctor_mC80DDA894FC0AB
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116237
+// Method Definition Index: 116239
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TrailsModuleInfo__ctor_m7FBBD30853F05F4F4E2FCF7EECED1E6ECCBAC355 (TrailsModuleInfo_t73AEC2F994D707A466F1DC3709077086635A1F5E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -13859,7 +13859,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TrailsModuleInfo__ctor_m7FBBD30853F05F4F
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116238
+// Method Definition Index: 116240
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetParticleSystemParams__ctor_m65EAFAB90C869BF15D2D10C04DCD6675DFDE7903 (GetParticleSystemParams_t2A17EC8F2F88ED0AEDD5204B98590DBDE2807F1E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13887,7 +13887,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetParticleSystemParams__ctor_m65EAFAB90
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116239
+// Method Definition Index: 116241
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FindParticleSystemsParams__ctor_m129CC3E1D662A5034D3B828714F3E0BC797CC617 (FindParticleSystemsParams_t8C5BDD2003415B973E3DEE1D76E936E07AF2B4B0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -13905,7 +13905,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FindParticleSystemsParams__ctor_m129CC3E
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116240
+// Method Definition Index: 116242
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AddParticleSystemParams__ctor_m8325171D6BAFF6FA46A005A0C5375A9BA9D48BEC (AddParticleSystemParams_tA26598BA9D955FD8D63A2FE9C35CF29B319504D0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -13921,7 +13921,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AddParticleSystemParams__ctor_m8325171D6
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116241
+// Method Definition Index: 116243
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetParticleSystemRuntimeParams__ctor_m5031D1DAC404200AB1C6DFBD39CBA7142D193FBE (GetParticleSystemRuntimeParams_t3535AD28773569B23E0F32D002A8C924E0BE3935* __this, const RuntimeMethod* method) 
 {
 	{
@@ -13937,7 +13937,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetParticleSystemRuntimeParams__ctor_m50
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116242
+// Method Definition Index: 116244
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyzeParticleSystemParams__ctor_m4DF32C2237EDF31664D933D49C49DD886FBF263A (AnalyzeParticleSystemParams_t55C06D18D05DFAB586D315D94C06D27FA9B28F5B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13965,7 +13965,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyzeParticleSystemParams__ctor_m4DF32
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116243
+// Method Definition Index: 116245
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetParticleMainModuleParams__ctor_m348ADCFB4DED13505B933F851547C16545744CBB (SetParticleMainModuleParams_t152EFD053E47290A3FF08CD0D3207C9697D2DA37* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14005,7 +14005,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetParticleMainModuleParams__ctor_m348AD
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116244
+// Method Definition Index: 116246
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetParticleEmissionModuleParams__ctor_mF7CBDB03B184BE79A4D7865B74617E607516FE07 (SetParticleEmissionModuleParams_t087454DA770A6B056A8C81BC6FBE895F21089978* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14027,7 +14027,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetParticleEmissionModuleParams__ctor_mF
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116245
+// Method Definition Index: 116247
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetParticleShapeModuleParams__ctor_mAC75C758FE5AAD3F47514041613E8A39DC37A734 (SetParticleShapeModuleParams_t2E3669F538458EC6BFF405A9C44D268700365802* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14065,7 +14065,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetParticleShapeModuleParams__ctor_mAC75
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116246
+// Method Definition Index: 116248
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetParticleVelocityModuleParams__ctor_m7012D6AE8184B27358DB5147CF79097F534677E1 (SetParticleVelocityModuleParams_tCC95373F1AA728D4ACCAC5DF52F0D0A5725CE40A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14083,7 +14083,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetParticleVelocityModuleParams__ctor_m7
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116247
+// Method Definition Index: 116249
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetParticleColorModuleParams__ctor_m20777206A3ECF544E6E20699F5EC031AB0EA4B32 (SetParticleColorModuleParams_t808F7A6A98838CA2147702F44201B4FD7740ADAE* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14101,7 +14101,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetParticleColorModuleParams__ctor_m2077
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116248
+// Method Definition Index: 116250
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetParticleSizeModuleParams__ctor_m42B0A3B5959990E2028E5CC42205A5999F040B66 (SetParticleSizeModuleParams_t43EF43A1063A0DE4F3BFF92276C6997FE9DB1C1F* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14121,7 +14121,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetParticleSizeModuleParams__ctor_m42B0A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116249
+// Method Definition Index: 116251
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetParticleRotationModuleParams__ctor_m23724906C17D07BCC0690D033A8CAF1806F9B429 (SetParticleRotationModuleParams_tBC8A78092FA52B7BE76DA5623548E3BC5886C445* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14141,7 +14141,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetParticleRotationModuleParams__ctor_m2
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116250
+// Method Definition Index: 116252
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetParticleNoiseModuleParams__ctor_mBD680D642AA2205B2D416D17F4E069CAE61EA1AF (SetParticleNoiseModuleParams_t8AF4A16EBABDBD0F5ACDB2E9C5A90096F9514CD8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14171,7 +14171,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetParticleNoiseModuleParams__ctor_mBD68
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116251
+// Method Definition Index: 116253
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetParticleCollisionModuleParams__ctor_mD9EB3ADD154657C6F56718A0A146311E57DEE6A0 (SetParticleCollisionModuleParams_tF91CDAF80E503D6A128F0479254FA0C08346C217* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14203,7 +14203,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetParticleCollisionModuleParams__ctor_m
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116252
+// Method Definition Index: 116254
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetParticleRendererModuleParams__ctor_m15663E245F5CCC650E6CA8807560040415059211 (SetParticleRendererModuleParams_t9A6E61EB51C125CD63832357397054E817805B3F* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14235,7 +14235,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetParticleRendererModuleParams__ctor_m1
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116253
+// Method Definition Index: 116255
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetParticleTrailsModuleParams__ctor_m3553F2AB12B04634C74CD35F261F21FAC29652A6 (SetParticleTrailsModuleParams_t57A69EEA0F9F00F34A5E74AEE5D38571E7DD2F04* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14267,7 +14267,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetParticleTrailsModuleParams__ctor_m355
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116254
+// Method Definition Index: 116256
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ControlParticleSystemParams__ctor_mFD104045EBBF78DFB88EE5B4709563FD6B2A622A (ControlParticleSystemParams_tBE18644E6A2452AAB34BC51A2FE9C941819DC06B* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14285,7 +14285,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ControlParticleSystemParams__ctor_mFD104
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116255
+// Method Definition Index: 116257
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EmitParticlesParams__ctor_mFE346CDDD2A2F7601EC3473F7A02DA7622EE2E59 (EmitParticlesParams_tA49CFE3AF38297E4998ACE78C2B906F55ADFE963* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14301,7 +14301,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EmitParticlesParams__ctor_mFE346CDDD2A2F
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116256
+// Method Definition Index: 116258
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FindParticleSystemsResult__ctor_mCB5B8120DE0D2FCD97C973883C647F09F620D17A (FindParticleSystemsResult_tDFCDC81025C5CCB5E6814DC0F5E3033B170E6464* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14329,7 +14329,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FindParticleSystemsResult__ctor_mCB5B812
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116257
+// Method Definition Index: 116259
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleSystemSummary__ctor_m9A7B3C65BD9EA0B995D33BCBEFB7BCEB9B244B4A (ParticleSystemSummary_tAAFF392B13EDB5667908D2CED70BCAFDEF40BE21* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14345,7 +14345,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleSystemSummary__ctor_m9A7B3C65BD9
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116258
+// Method Definition Index: 116260
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleSystemRuntimeState__ctor_m727F61ECF6D1B2EE07483C047A165D95ADC9D88C (ParticleSystemRuntimeState_t227CBDFFB6237E382521882458EB3795B48A72A7* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14361,7 +14361,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleSystemRuntimeState__ctor_m727F61
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116259
+// Method Definition Index: 116261
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleData__ctor_mB4FA3E8C9FEAB595ECC5593297B6255E2DCA3BAF (ParticleData_t27F64E8A1A3300B7DFA272152408289C1BBDE945* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14377,7 +14377,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleData__ctor_mB4FA3E8C9FEAB595ECC5
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116260
+// Method Definition Index: 116262
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleSystemAnalysisResult__ctor_m7ACFC4BBE47B1F88793F6CF07D4E531CEF9B3FDB (ParticleSystemAnalysisResult_t349D870966E1CEB17FEF4477947E200B785CD56D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14412,7 +14412,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleSystemAnalysisResult__ctor_m7ACF
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116261
+// Method Definition Index: 116263
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleSystemMetrics__ctor_mE80DE61925962136FBD8B792C0BB31DFD0945217 (ParticleSystemMetrics_tCCB380560F6750920002A989824906A4FC2772E3* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14428,7 +14428,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleSystemMetrics__ctor_mE80DE619259
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116262
+// Method Definition Index: 116264
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleSystemIssue__ctor_mC48F12A8B6FB13ABC1F2761003B79EC77BC32F8C (ParticleSystemIssue_tEDA8BEB955B3B2FB172F8DC0F62C2D993BC1099B* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14444,7 +14444,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleSystemIssue__ctor_mC48F12A8B6FB1
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116263
+// Method Definition Index: 116265
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleSystemSuggestion__ctor_mB11B4E0BDE3E9ED8AB6699EE1783C4501D083C6D (ParticleSystemSuggestion_t83B0DEB26BB839EA839F0B7C2353D00DD5FB256B* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14460,7 +14460,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleSystemSuggestion__ctor_mB11B4E0B
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116264
+// Method Definition Index: 116266
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleSystemResult__ctor_mD0A91DC2C8792C0CAEE65106731F6D2C914A13C5 (ParticleSystemResult_t50CBD8B337DE14AD2D964C235FCFA6338326FB26* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14486,7 +14486,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleSystemResult__ctor_mD0A91DC2C879
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116265
+// Method Definition Index: 116267
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerThreadsParams__ctor_mC88E763001F68B0AB362BEB612D2D821384E4D30 (ProfilerThreadsParams_t4ED54F5AC51D57E28567982E928A2A5868B55131* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14504,7 +14504,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerThreadsParams__ctor_mC88E763001F
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116266
+// Method Definition Index: 116268
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerThreadsResult__ctor_mAA93E50832282D44806B6ADDAF70191080FC94D1 (ProfilerThreadsResult_tE3E6CB1ED0EBE86B7E86C8EC6707805DC6A6F7B6* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14532,7 +14532,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerThreadsResult__ctor_mAA93E508322
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116267
+// Method Definition Index: 116269
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerThreadInfo__ctor_mCDD8959D752F52232D6C3FBA85A08E506767201D (ProfilerThreadInfo_t6D8E700CC58A696893797BD3B8A9F9F923C9F49E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14548,7 +14548,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerThreadInfo__ctor_mCDD8959D752F52
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116268
+// Method Definition Index: 116270
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerRawFrameParams__ctor_m50B7785BAF18B40C13BCC437500229D4365182DB (ProfilerRawFrameParams_tB447294B618BD7B843041F9A432F4B1316179AAF* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14568,7 +14568,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerRawFrameParams__ctor_m50B7785BAF
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116269
+// Method Definition Index: 116271
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerRawFrameResult__ctor_m7626C521BA3FBA49EFE92FDBE0301628B47B4307 (ProfilerRawFrameResult_t8A60849DEB897BBEF6720C5F2327BAD50124B675* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14596,7 +14596,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerRawFrameResult__ctor_m7626C521BA
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116270
+// Method Definition Index: 116272
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerRawSample__ctor_mCDFFBFE637803ADA7F9DB80B70586E7756DEDE6C (ProfilerRawSample_t4C5606089835127E77C9E605B58BEE3B976C9408* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14612,7 +14612,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerRawSample__ctor_mCDFFBFE637803AD
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116271
+// Method Definition Index: 116273
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerHierarchyAllParams__ctor_mE9E9A6C75C1EA344492A403FCD6F9CC3302EF36D (ProfilerHierarchyAllParams_t6B9E3570967C656E818C73A1151DDB4B45467137* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14643,7 +14643,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerHierarchyAllParams__ctor_mE9E9A6
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116272
+// Method Definition Index: 116274
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerHierarchyAllResult__ctor_m38EAF8869C8BB6D1A7DCCE9E9AF2BFC36D111C49 (ProfilerHierarchyAllResult_t47B9C33307468EBE48656F241AC08956A7694622* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14671,7 +14671,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerHierarchyAllResult__ctor_m38EAF8
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116273
+// Method Definition Index: 116275
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerThreadHierarchy__ctor_m1EB81FB66B7175E0038CEE387F2FC413A522D39C (ProfilerThreadHierarchy_t676ED93AE6DD6B768AEB10B1076B503C82015DB8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14699,7 +14699,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerThreadHierarchy__ctor_m1EB81FB66
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116274
+// Method Definition Index: 116276
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerListCountersParams__ctor_mB67154079965E7236351777758DB847520E8B59A (ProfilerListCountersParams_t7840853CAAD6541F2FC2863AF319CA0394FD4C6D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14717,7 +14717,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerListCountersParams__ctor_mB67154
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116275
+// Method Definition Index: 116277
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerListCountersResult__ctor_m8184F54AC179DD5492B56E6E2036854DFC852EEC (ProfilerListCountersResult_t7D12E269664A59976E27BDDC1E9A2BD2A1D54018* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14745,7 +14745,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerListCountersResult__ctor_m8184F5
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116276
+// Method Definition Index: 116278
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerCounterDescriptor__ctor_m6CD1B9403A13E960CA4260072B63E28AF37840C9 (ProfilerCounterDescriptor_t364F52F45D6288F3E21CCDDA2E4C0D2C84F227A1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14761,7 +14761,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerCounterDescriptor__ctor_m6CD1B94
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116277
+// Method Definition Index: 116279
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerFrameTimingParams__ctor_mE808FEE883DE0A0509FAAAA5841D7D1D3482AB36 (ProfilerFrameTimingParams_t7166F7099AC8587E2135132B153D751315948AB7* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14779,7 +14779,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerFrameTimingParams__ctor_mE808FEE
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116278
+// Method Definition Index: 116280
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerFrameTimingResult__ctor_mE0CFC0966EA80DB75D14434D3A99DA9EC4DC31A5 (ProfilerFrameTimingResult_tBF332D1ACB6788BA435581005E5D53B7652C60C4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14807,7 +14807,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerFrameTimingResult__ctor_mE0CFC09
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116279
+// Method Definition Index: 116281
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerFrameTimingEntry__ctor_m59230295F319E9602DB2619C80B60C2CA66DEA3E (ProfilerFrameTimingEntry_tE5D44F712499A824AD985405521A70925633E35A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14823,7 +14823,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerFrameTimingEntry__ctor_m59230295
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116280
+// Method Definition Index: 116282
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerCaptureFileParams__ctor_m2893F013F646F5572711B12565506E2CBCF253C7 (ProfilerCaptureFileParams_tEE00FC2364BB2B1B0D0BBA679E32F80871AB8D63* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14839,7 +14839,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerCaptureFileParams__ctor_m2893F01
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116281
+// Method Definition Index: 116283
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerCaptureFileResult__ctor_mAFE88B3B9C1627B70CEFAEEE4764EF75D04121CD (ProfilerCaptureFileResult_t534ABE649CA0D8076519E638EE7B4EDB88EFD38E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14855,7 +14855,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerCaptureFileResult__ctor_mAFE88B3
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116282
+// Method Definition Index: 116284
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerDeepProfileParams__ctor_mC17EDAEF9506C77D666A296B43DF7AB798217ACE (ProfilerDeepProfileParams_t65011DC9211449E94928F81A247172C037B4B0FF* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14871,7 +14871,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerDeepProfileParams__ctor_mC17EDAE
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116283
+// Method Definition Index: 116285
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerDeepProfileResult__ctor_m9986B6111C6D7DC49080B0EDC9365D5889A30125 (ProfilerDeepProfileResult_tB8C182FD07320A084DA0255E75CC85EAD2307DF0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14887,7 +14887,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerDeepProfileResult__ctor_m9986B61
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116284
+// Method Definition Index: 116286
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerConnectionParams__ctor_m9C3E554A3D3C683863B4BB6F08340108E3513BFB (ProfilerConnectionParams_t3AC2785A0765090289F28298E077C4644E903E7D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14905,7 +14905,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerConnectionParams__ctor_m9C3E554A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116285
+// Method Definition Index: 116287
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerConnectionResult__ctor_mC61024C558E6C1D2E6C5C7030A8D07A2EE1AB45F (ProfilerConnectionResult_tD86C0B38915F305883300DD01BA97D6E7C93409C* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14933,7 +14933,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerConnectionResult__ctor_mC61024C5
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116286
+// Method Definition Index: 116288
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerConnectionTarget__ctor_m59A13F89B6BDB13506290E53BBD6BA9608CB0743 (ProfilerConnectionTarget_t0A168A533C9E0D76927C8FD44F0A3B8EFBE9BA3E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14949,7 +14949,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerConnectionTarget__ctor_m59A13F89
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116287
+// Method Definition Index: 116289
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerAreaParams__ctor_m160A33DF4A997B8F6C7C2183B9DBC975498F6E99 (ProfilerAreaParams_tC515E100D2EC33CF702377F5D9B63425CA4DB2C0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14965,7 +14965,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerAreaParams__ctor_m160A33DF4A997B
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116288
+// Method Definition Index: 116290
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerAreaResult__ctor_m57EA2E5146C1C62D746EF5E50CCD9756EA55396B (ProfilerAreaResult_t3C5A6D78148FF538107751791906DFBAC5ECDB82* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14993,7 +14993,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerAreaResult__ctor_m57EA2E5146C1C6
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116289
+// Method Definition Index: 116291
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerAreaState__ctor_m2CB59D220A0066E93E7C7D0BB80316907A589C4B (ProfilerAreaState_tD4666252204296CBE8A16096DDBEF659C6F23198* __this, const RuntimeMethod* method) 
 {
 	{
@@ -15009,7 +15009,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerAreaState__ctor_m2CB59D220A0066E
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116290
+// Method Definition Index: 116292
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerMarkerParams__ctor_m493618B50514FD9441236B21947EB000EFB1AE66 (ProfilerMarkerParams_t20A735BC14069380AA5B0A29DE495EDC0A956583* __this, const RuntimeMethod* method) 
 {
 	{
@@ -15025,7 +15025,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerMarkerParams__ctor_m493618B50514
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116291
+// Method Definition Index: 116293
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerMarkerResult__ctor_m8FC03BE8711CADFCCB031D422E47F37CA0BE6F94 (ProfilerMarkerResult_tBB012FFF05B9C920BF6040414C582BA04C6A89A9* __this, const RuntimeMethod* method) 
 {
 	{
@@ -15041,7 +15041,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerMarkerResult__ctor_m8FC03BE8711C
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116292
+// Method Definition Index: 116294
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FrameDebuggerParams__ctor_m66ED21DCC66838F88B441DF968AF21A2D045F6C3 (FrameDebuggerParams_t9B410F61FF0F8C69E190752AA03051D2655F94D1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -15061,7 +15061,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FrameDebuggerParams__ctor_m66ED21DCC6683
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116293
+// Method Definition Index: 116295
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FrameDebuggerResult__ctor_mE8EE28429F8491FC1983DD6061BEE23EBA9B62EF (FrameDebuggerResult_tDFD010F226728BA42F9D3EC5DC5CD31C19973AA4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15089,7 +15089,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FrameDebuggerResult__ctor_mE8EE28429F849
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116294
+// Method Definition Index: 116296
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FrameDebuggerEventInfo__ctor_mBFFC077E42DC97C57D3B8917311F63994EFE3DC0 (FrameDebuggerEventInfo_t33054156CF7DB47783BEC7DBD8550E24870BC9C1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -15105,7 +15105,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FrameDebuggerEventInfo__ctor_mBFFC077E42
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116295
+// Method Definition Index: 116297
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerGpuParams__ctor_m08622236F26C95C5DCB01F837086922887E6A4C4 (ProfilerGpuParams_tFF2211427853D2BE85F1654018AAA99EBFB07368* __this, const RuntimeMethod* method) 
 {
 	{
@@ -15125,7 +15125,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerGpuParams__ctor_m08622236F26C95C
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116296
+// Method Definition Index: 116298
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerGpuResult__ctor_mB694F465751AA4920A8707CAB4E9827271F82E13 (ProfilerGpuResult_tDCDB00232FF85777B68690FEA4F388D02BDF2314* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15153,7 +15153,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerGpuResult__ctor_mB694F465751AA49
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116297
+// Method Definition Index: 116299
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerGpuSample__ctor_mD9E36E28BC5F7730C0B391A2AA4E75D873987DC7 (ProfilerGpuSample_t880F7C49ADAAC09E3F9052637524B26BB64C1047* __this, const RuntimeMethod* method) 
 {
 	{
@@ -15169,7 +15169,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerGpuSample__ctor_mD9E36E28BC5F773
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116298
+// Method Definition Index: 116300
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShaderCompileStallParams__ctor_m93E127C54ED3C866AA049EC5847526FAC58675A9 (ShaderCompileStallParams_t8217ACAED5D633D03A87DB4F131C432F9D3DB78C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -15191,7 +15191,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShaderCompileStallParams__ctor_m93E127C5
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116299
+// Method Definition Index: 116301
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShaderCompileStallResult__ctor_m1A21E506FACA195F1420833614E8477D86B21B46 (ShaderCompileStallResult_t036F2ADB862EB0A0CAE76797C2E14953D589667D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15219,7 +15219,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShaderCompileStallResult__ctor_m1A21E506
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116300
+// Method Definition Index: 116302
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShaderStallEntry__ctor_mEC1613E621E8763C2198F4F9D864993581124816 (ShaderStallEntry_t3DC8FA81D352B08882387363570F231811F75D70* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15247,7 +15247,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShaderStallEntry__ctor_mEC1613E621E8763C
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116301
+// Method Definition Index: 116303
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MemorySnapshotParams__ctor_m390D71634250E7BCAFF2C282F40C8416E0037E26 (MemorySnapshotParams_t0EFCFD312E0E0E1041B3BF218D8F1349010F98B5* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15272,7 +15272,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MemorySnapshotParams__ctor_m390D71634250
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116302
+// Method Definition Index: 116304
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MemorySnapshotResult__ctor_m1E2985864DA7609017612877C075E85B43230C21 (MemorySnapshotResult_t4BAB5F4A4FEF5433C78BCBB1B19D419203EE58B6* __this, const RuntimeMethod* method) 
 {
 	{
@@ -15288,7 +15288,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MemorySnapshotResult__ctor_m1E2985864DA7
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116303
+// Method Definition Index: 116305
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MemorySnapshotAnalyzeParams__ctor_mDCAA287BBEFA76540D1745A5C963D56E1BF99A79 (MemorySnapshotAnalyzeParams_tC2C01BBF57330E1DC0B041AD7B204E5479BB3AEA* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15315,7 +15315,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MemorySnapshotAnalyzeParams__ctor_mDCAA2
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116304
+// Method Definition Index: 116306
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MemorySnapshotAnalyzeResult__ctor_mA162E1AC61068AE36A7F70E1B6C9F665338D5266 (MemorySnapshotAnalyzeResult_t605450C856263F3F05FFFB33817303F8AC591DDF* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15348,7 +15348,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MemorySnapshotAnalyzeResult__ctor_mA162E
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116305
+// Method Definition Index: 116307
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MemoryTypeEntry__ctor_m49EFA7270EF657BEF73E33C403C27F20F8E6A32F (MemoryTypeEntry_tDC887A8C7427B2C663BEA41F1EAAD9E0D70D8CF6* __this, const RuntimeMethod* method) 
 {
 	{
@@ -15364,7 +15364,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MemoryTypeEntry__ctor_m49EFA7270EF657BEF
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116306
+// Method Definition Index: 116308
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MemoryDiffParams__ctor_m9F3017FADC705B8952FD44BCD95697856AE006A7 (MemoryDiffParams_t8DB3193BA889DD88B53C179AAEC01D231F44D478* __this, const RuntimeMethod* method) 
 {
 	{
@@ -15382,7 +15382,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MemoryDiffParams__ctor_m9F3017FADC705B89
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116307
+// Method Definition Index: 116309
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MemoryDiffResult__ctor_m8291B692C60AC78C284DC2B011242F4F09E410B4 (MemoryDiffResult_t4425D9CFEFF2FC83D0EB441DE44613A8200DAD32* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15415,7 +15415,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MemoryDiffResult__ctor_m8291B692C60AC78C
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116308
+// Method Definition Index: 116310
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MemoryDiffEntry__ctor_m53EB24E8D874B62A8CEC23ABCEACF3143BB7F1FC (MemoryDiffEntry_tAF7C30E468D12D4CC42BA1741621C55DFBDCB2BD* __this, const RuntimeMethod* method) 
 {
 	{
@@ -15431,7 +15431,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MemoryDiffEntry__ctor_m53EB24E8D874B62A8
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116309
+// Method Definition Index: 116311
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerWatchStartParams__ctor_m874D155D14D22753A8767F73B6573AD8B9CFB3F2 (ProfilerWatchStartParams_tB424227543383754333E7813967234CF1536871F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15481,7 +15481,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerWatchStartParams__ctor_m874D155D
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116310
+// Method Definition Index: 116312
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerWatchStartResult__ctor_m815574401F48A247602067A130CA2BD12D2022FF (ProfilerWatchStartResult_tE18E4C103EB7CC0E150F264950DC6826286B5FD4* __this, const RuntimeMethod* method) 
 {
 	{
@@ -15497,7 +15497,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerWatchStartResult__ctor_m81557440
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116311
+// Method Definition Index: 116313
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerWatchTailParams__ctor_mFAED3B9DE3899DBA2801C5C3A29C8FC90A34DB6A (ProfilerWatchTailParams_t60F0F0E8B66A8278DCC313D7F52223153A3E1BE5* __this, const RuntimeMethod* method) 
 {
 	{
@@ -15515,7 +15515,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerWatchTailParams__ctor_mFAED3B9DE
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116312
+// Method Definition Index: 116314
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerWatchTailResult__ctor_mDF6F659548777BC1703DF46C518B8532D968799E (ProfilerWatchTailResult_tDC539938AB11EE5A8AF6B495DB0865AE3CEBA197* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15543,7 +15543,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerWatchTailResult__ctor_mDF6F65954
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116313
+// Method Definition Index: 116315
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerWatchStopParams__ctor_m5F15CC359890EA7B5003DC2478BD4B1EE21E5145 (ProfilerWatchStopParams_tA117F94A29B354FBB40B776180D8B562A69C270C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -15561,7 +15561,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerWatchStopParams__ctor_m5F15CC359
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116314
+// Method Definition Index: 116316
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerWatchStopResult__ctor_m02FA866B6F963CB5224B319036FE4A9CC34C44D3 (ProfilerWatchStopResult_t30DB1D54BB420B29747B5F020E774BEF62432D14* __this, const RuntimeMethod* method) 
 {
 	{
@@ -15577,7 +15577,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerWatchStopResult__ctor_m02FA866B6
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116315
+// Method Definition Index: 116317
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerEventDto__ctor_m5C26A4B2E22F0B93A25CFD0E703E7E7F3ABA12B0 (ProfilerEventDto_t63A1E12F86F496F89CB0A4DF34FE1E9BF8D414DC* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15605,7 +15605,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerEventDto__ctor_m5C26A4B2E22F0B93
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116316
+// Method Definition Index: 116318
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerReportParams__ctor_mDA6DB2C332A1776205C7E8BFBA9C72E51E9C24EC (ProfilerReportParams_t9F7DF86EAF0E600EBA74FDE53D8B2DE086E08F41* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15636,7 +15636,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerReportParams__ctor_mDA6DB2C332A1
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116317
+// Method Definition Index: 116319
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerReportResult__ctor_mCE8C767ABD97CE786B6E55F845F3A79BBC642AA8 (ProfilerReportResult_tDADCCC2FEFAEA2716807D102D309939DDA0D09A9* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15703,7 +15703,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerReportResult__ctor_mCE8C767ABD97
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116318
+// Method Definition Index: 116320
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VerdictDto__ctor_mBE3C77431C77C02DDE47453E84E278D1C4363129 (VerdictDto_t28E6C012D02510D2A995EBD2CD647E77F2A5A0F7* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15735,7 +15735,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VerdictDto__ctor_mBE3C77431C77C02DDE4745
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116319
+// Method Definition Index: 116321
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FrameBudgetDto__ctor_mD23F796EA64671AF2177FA533FF8843465CBE89D (FrameBudgetDto_t31170A1C9CAFFDB1A76F2C70130AC28B6DA75D46* __this, const RuntimeMethod* method) 
 {
 	{
@@ -15751,7 +15751,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FrameBudgetDto__ctor_mD23F796EA64671AF21
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116320
+// Method Definition Index: 116322
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HotspotDto__ctor_m11DB06CB414964752EEE7F39B48E95B83B808432 (HotspotDto_t2B3F336181794087DE0BDB249E57A8F2E20F5E1E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -15767,7 +15767,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HotspotDto__ctor_m11DB06CB414964752EEE7F
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116321
+// Method Definition Index: 116323
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RenderingSummaryDto__ctor_m273B613B38E82951D1E4D3375CF0ED444E4F4A54 (RenderingSummaryDto_t539E5D7D5B06ECD413D54BF69E9417B687D1AE20* __this, const RuntimeMethod* method) 
 {
 	{
@@ -15783,7 +15783,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RenderingSummaryDto__ctor_m273B613B38E82
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116322
+// Method Definition Index: 116324
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MemorySummaryDto__ctor_m0C91CE97B1C50B52302FF52CB3205DA1BED4CC06 (MemorySummaryDto_t4724AA6BB4AB824BA909298C0E11059D349996F3* __this, const RuntimeMethod* method) 
 {
 	{
@@ -15799,7 +15799,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MemorySummaryDto__ctor_m0C91CE97B1C50B52
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116323
+// Method Definition Index: 116325
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcSummaryDto__ctor_m46A1BAB95452B49BF16B254646EB3DE299FB6358 (GcSummaryDto_t96293D23714AFD5451FC99E55C7AC6BBA674362B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15827,7 +15827,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcSummaryDto__ctor_m46A1BAB95452B49BF16B
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116324
+// Method Definition Index: 116326
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RecommendationDto__ctor_m9951A8DA99A95FD3A7C8CCCD67AF186957E63E6F (RecommendationDto_t831C68AFA666F71267FFF1D240918BD39FBC37B9* __this, const RuntimeMethod* method) 
 {
 	{
@@ -15843,7 +15843,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RecommendationDto__ctor_m9951A8DA99A95FD
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116325
+// Method Definition Index: 116327
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerSessionListResult__ctor_m8326E7B8C485CAED27B9FFC2381BBF376CD6EF21 (ProfilerSessionListResult_t13CAFC8FF059151DB28DAE25D70F2F37EB01BD6A* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15871,7 +15871,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerSessionListResult__ctor_m8326E7B
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116326
+// Method Definition Index: 116328
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerSessionInfo__ctor_m7DC843C7118FA0C94A68D7B24A594B504F146B41 (ProfilerSessionInfo_t000B7B829F791E4BA6D2012C987FA9D026E0C176* __this, const RuntimeMethod* method) 
 {
 	{
@@ -15887,7 +15887,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerSessionInfo__ctor_m7DC843C7118FA
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116327
+// Method Definition Index: 116329
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerWatchListParams__ctor_mEDAF0342E1927DBC235012076898DFC69FDB63EE (ProfilerWatchListParams_t538C0E7982142E2486D609F0A8AF8A2AF0AED742* __this, const RuntimeMethod* method) 
 {
 	{
@@ -15903,7 +15903,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerWatchListParams__ctor_mEDAF0342E
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116328
+// Method Definition Index: 116330
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerSubscribeParams__ctor_mF724B8960E8B0D4C92A8583C885D8443C537E2C0 (ProfilerSubscribeParams_t7777EFFEC3FBF1C3DD9F0ED21F595F62C813FA66* __this, const RuntimeMethod* method) 
 {
 	{
@@ -15919,7 +15919,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerSubscribeParams__ctor_mF724B8960
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116329
+// Method Definition Index: 116331
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerPushEnvelope__ctor_m123658B62B45FC6BDFA0CA1AF2B84E6F06AB9BA5 (ProfilerPushEnvelope_t925903183C44F3B2868B347E89D06F61627E714D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15944,7 +15944,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerPushEnvelope__ctor_m123658B62B45
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116330
+// Method Definition Index: 116332
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerFrameSummaryDto__ctor_m3CEB7BFC9005B476F71130DDC06EB872D5B7B9B2 (ProfilerFrameSummaryDto_t7A50BBB790D2CB2D55159912FB84130CF184D06D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15979,7 +15979,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerFrameSummaryDto__ctor_m3CEB7BFC9
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116331
+// Method Definition Index: 116333
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerSessionSummaryFile__ctor_m8CFFF45E684ED6AE28172352446CB28D6764C5CD (ProfilerSessionSummaryFile_t93DB79ABEA17C4BDE7DFC74C5658DC9C5C2F9E34* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16014,7 +16014,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerSessionSummaryFile__ctor_m8CFFF4
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116332
+// Method Definition Index: 116334
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetGraphicsSettingsParams__ctor_mCA947FE9C2819AC74C8CBA7E7E8F235572993A4B (GetGraphicsSettingsParams_t4844F28853F5B823822B06EC135A99C63EA2496C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16030,7 +16030,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetGraphicsSettingsParams__ctor_mCA947FE
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116333
+// Method Definition Index: 116335
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GraphicsSettingsResult__ctor_mC9E2BD36AE81D39224351AA330F92C68F0B22C94 (GraphicsSettingsResult_t85D8E8C4DE02B2125163CDA9235529AF4BA54096* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16063,7 +16063,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GraphicsSettingsResult__ctor_mC9E2BD36AE
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116334
+// Method Definition Index: 116336
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetGraphicsSettingsParams__ctor_m5704272D76A9E9F0E05921E69092D2B61D7FD47C (SetGraphicsSettingsParams_tA968766DC92F172D29EC4FE2309B9BE3F6C13A58* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16079,7 +16079,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetGraphicsSettingsParams__ctor_m5704272
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116335
+// Method Definition Index: 116337
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetQualitySettingsParams__ctor_m0C5C11D8F7B835985B10585BEAEB4ED85F3B0578 (GetQualitySettingsParams_t3214803BA5A507D01D74F1FF4E31CF3EBACE7ECB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16095,7 +16095,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetQualitySettingsParams__ctor_m0C5C11D8
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116336
+// Method Definition Index: 116338
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void QualitySettingsResult__ctor_m3869A4A57B0A7FD218EEDA1FBE2A7808AB783B53 (QualitySettingsResult_tAF8688D4FD3492CDD4F2C94FD7CDD4A7B5A6A8D5* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16123,7 +16123,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void QualitySettingsResult__ctor_m3869A4A57B0
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116337
+// Method Definition Index: 116339
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void QualityLevelInfo__ctor_m0D419A8B5683F98E5DD7767D204C16E8B350F6D5 (QualityLevelInfo_tA113E9482B578CA0B9B7395BA0549B6A1B6C958D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16139,7 +16139,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void QualityLevelInfo__ctor_m0D419A8B5683F98E
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116338
+// Method Definition Index: 116340
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetQualitySettingsParams__ctor_m1C49D964371EBEC7D95AB9E2B5F9BEBAC0C03191 (SetQualitySettingsParams_t0F274E2DA2A160C670707A39DDB9613D5428EC32* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16175,7 +16175,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetQualitySettingsParams__ctor_m1C49D964
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116339
+// Method Definition Index: 116341
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetQualityLevelParams__ctor_mB913FCD82680A1F7CB70661B9225A274AEB4E189 (SetQualityLevelParams_tE1EF18EBC1853E26F496E2174A2454869444D682* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16195,7 +16195,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetQualityLevelParams__ctor_mB913FCD8268
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116340
+// Method Definition Index: 116342
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void QualityLevelResult__ctor_m293F383DE9B046873E07AB0E6834754421E932D9 (QualityLevelResult_t408D2E4B29B6F79A6C0618B7B0451DB69B07DB30* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16211,7 +16211,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void QualityLevelResult__ctor_m293F383DE9B046
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116341
+// Method Definition Index: 116343
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetEnvironmentSettingsParams__ctor_mB6FAA10EF4CE2C832A38CD94C065A84BEA000F34 (GetEnvironmentSettingsParams_t1E9E71DB0FCC61AD8D749B87C0D9B9FA9954938A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16227,7 +16227,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetEnvironmentSettingsParams__ctor_mB6FA
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116342
+// Method Definition Index: 116344
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EnvironmentSettingsResult__ctor_mA14D61C8812186B64F9A1C76F76A517FA9B2981E (EnvironmentSettingsResult_t226155578A609CCC5916DE5950D390BC1BD90B29* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16243,7 +16243,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EnvironmentSettingsResult__ctor_mA14D61C
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116343
+// Method Definition Index: 116345
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetEnvironmentSettingsParams__ctor_m70DC5D55509A12ED5E466B40218B20DCAA03E5B2 (SetEnvironmentSettingsParams_t317A7435F666EA0DA0DBDA11E494453E0898C776* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16273,7 +16273,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetEnvironmentSettingsParams__ctor_m70DC
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116344
+// Method Definition Index: 116346
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetLightmapSettingsParams__ctor_m4952B8E0DA3FD3C50D10BB5DD75E849AE48D4325 (GetLightmapSettingsParams_tD74922B3F416E6B2B62B9D28247495B4931B385D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16289,7 +16289,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetLightmapSettingsParams__ctor_m4952B8E
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116345
+// Method Definition Index: 116347
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LightmapSettingsResult__ctor_mF68E39A3E611628E717F908F8A0F9AA3CE46FD29 (LightmapSettingsResult_tA864A3E007D9FEEBA0AF53388AE989903E90FA62* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16305,7 +16305,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LightmapSettingsResult__ctor_mF68E39A3E6
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116346
+// Method Definition Index: 116348
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetLightmapSettingsParams__ctor_m8EA465C1736BD9308721676DD114089FA696DD05 (SetLightmapSettingsParams_tED5F36D1400554072FE1306B57C52D25BE62A371* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16331,7 +16331,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetLightmapSettingsParams__ctor_m8EA465C
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116347
+// Method Definition Index: 116349
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BakeLightmapsParams__ctor_mB5B650653E1D12A601E03946060E1DAD6A9686B7 (BakeLightmapsParams_t9A1C9EBFD17711A216FB07F04D82154991CA88D0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16349,7 +16349,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BakeLightmapsParams__ctor_mB5B650653E1D1
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116348
+// Method Definition Index: 116350
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BakeLightmapsResult__ctor_m5F91A294B0BE6C7857F68BFCB0D3225FAB4F0A04 (BakeLightmapsResult_t8F0398F36FAFF4237C07AD3DC0CF314E924E88A0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16365,7 +16365,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BakeLightmapsResult__ctor_m5F91A294B0BE6
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116349
+// Method Definition Index: 116351
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetURPRendererDataParams__ctor_m93F1AE7F222736952E23C131319804221DC1E99A (GetURPRendererDataParams_t523A14B9BDDDA1EEC2809ABD86587AC08F1CF86B* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16381,7 +16381,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetURPRendererDataParams__ctor_m93F1AE7F
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116350
+// Method Definition Index: 116352
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void URPRendererDataResult__ctor_m6D69F89E201878267D77F7A73340EFF7FDCB0231 (URPRendererDataResult_t35BEDACDFCAB3CC8548B66A7850FEC296F8A6EB8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16409,7 +16409,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void URPRendererDataResult__ctor_m6D69F89E201
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116351
+// Method Definition Index: 116353
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void URPRendererFeatureDetail__ctor_mADA44B095AAFEE87C5BA067317BC82AEA842E8D1 (URPRendererFeatureDetail_t665C3E50B20D021780B61265BA92240EE2E87C36* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16437,7 +16437,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void URPRendererFeatureDetail__ctor_mADA44B09
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116352
+// Method Definition Index: 116354
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void URPRendererFeatureProperty__ctor_mBAFC31BAC8AE3043C4EAA5FFD8D86B290180DF86 (URPRendererFeatureProperty_t9376346F3E537A18D2FAF66C75D772FCC954C4E8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16453,7 +16453,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void URPRendererFeatureProperty__ctor_mBAFC31
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116353
+// Method Definition Index: 116355
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetURPRendererDataParams__ctor_m56184B4C3B83F0277FC846F7BD0D93E5FAFA7694 (SetURPRendererDataParams_t568D7D49B35A3E52AC521E989C8045DC0DF2CDB0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16473,7 +16473,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetURPRendererDataParams__ctor_m56184B4C
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116354
+// Method Definition Index: 116356
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AddURPRendererFeatureParams__ctor_mEA789A7E1DEC316ACE8D8C9C6A0D6BD4325A3822 (AddURPRendererFeatureParams_t30C53840BD323BF3169F767A1D2A3D1C86A61AEA* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16489,7 +16489,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AddURPRendererFeatureParams__ctor_mEA789
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116355
+// Method Definition Index: 116357
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RemoveURPRendererFeatureParams__ctor_mFD8E54DB1A81DDBBB6E13412E5A3CA4C560C72C8 (RemoveURPRendererFeatureParams_tF9F5133213C5A3DD03FACAD2FE611E6D1A20F907* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16507,7 +16507,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RemoveURPRendererFeatureParams__ctor_mFD
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116356
+// Method Definition Index: 116358
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetURPRendererFeatureParams__ctor_mEBE49E94E2E7CEC6B44C25E5DBD6759F7D117567 (SetURPRendererFeatureParams_t8D0C10688308EBF0F582F5D8A4C8D4998DD780B8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16537,7 +16537,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetURPRendererFeatureParams__ctor_mEBE49
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116357
+// Method Definition Index: 116359
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void URPRendererFeaturePropertyValue__ctor_m3E8677271CD3FD81363980D5864A54B9CD307397 (URPRendererFeaturePropertyValue_t70F0CBB6FADBF567D9FF9C863FFF4956C89CD90D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16553,7 +16553,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void URPRendererFeaturePropertyValue__ctor_m3
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116358
+// Method Definition Index: 116360
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void URPRendererFeatureResult__ctor_m1649F540A50AEB02DF549E7E89BD516EDD20174B (URPRendererFeatureResult_t31D1D50F77B35704939A258360803D51C48ECBB9* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16569,7 +16569,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void URPRendererFeatureResult__ctor_m1649F540
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116359
+// Method Definition Index: 116361
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetBuildSettingsParams__ctor_m7D972AEA44AE512F727C63D9F22F666E63C723A4 (GetBuildSettingsParams_tA8D1DA674B8F3E40A9D31E153E2CCAD89B91950A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16585,7 +16585,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetBuildSettingsParams__ctor_m7D972AEA44
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116360
+// Method Definition Index: 116362
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BuildSettingsResult__ctor_m527F58A3C96750E1E76FE8EC052BC8C8DD1808F8 (BuildSettingsResult_tFD4DDEE3CDAD631B1F711D9F4B68D34B2F3E3179* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16613,7 +16613,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BuildSettingsResult__ctor_m527F58A3C9675
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116361
+// Method Definition Index: 116363
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BuildSceneEntry__ctor_m77ECD02ABBA9ABBF58390FD4BDC52CED219602B4 (BuildSceneEntry_t2BB1B5423A2164CCEB9EA213E868995CEF201822* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16629,7 +16629,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BuildSceneEntry__ctor_m77ECD02ABBA9ABBF5
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116362
+// Method Definition Index: 116364
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetBuildScenesParams__ctor_m2D308AB54178338DFA8E0FE2368BC2C4182C8538 (SetBuildScenesParams_t21CFF36369BB8A64AB80894F212851A5333D0564* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16661,7 +16661,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetBuildScenesParams__ctor_m2D308AB54178
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116363
+// Method Definition Index: 116365
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SwitchBuildTargetParams__ctor_m30B397DF711BCEA9F6E595421ADF005E0FE12CA2 (SwitchBuildTargetParams_tD46C14BFFA1DA89EF7C5725FD687F1FA61D6B7EE* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16677,7 +16677,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SwitchBuildTargetParams__ctor_m30B397DF7
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116364
+// Method Definition Index: 116366
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BuildTargetResult__ctor_m38FC0A1D0F64C0736ADA4A88942FEDA5EE39092E (BuildTargetResult_t9103C9BB8ED142BC5802B7D408B7BFA2DB997438* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16693,7 +16693,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BuildTargetResult__ctor_m38FC0A1D0F64C07
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116365
+// Method Definition Index: 116367
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetDefineSymbolsParams__ctor_mBE4587257D4C78AC6F1D171CAAC55C5794D5650C (GetDefineSymbolsParams_t073BEC72D68C7F12E5B732CE13A8E5BACA49F3DF* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16709,7 +16709,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetDefineSymbolsParams__ctor_mBE4587257D
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116366
+// Method Definition Index: 116368
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetDefineSymbolsParams__ctor_m277834F9EE3337EDB524CA4309DCA3F09CECD614 (SetDefineSymbolsParams_t67D9477911412803BAEEE30F3EE7F16254E4A73F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16741,7 +16741,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetDefineSymbolsParams__ctor_m277834F9EE
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116367
+// Method Definition Index: 116369
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefineSymbolsResult__ctor_mF9ED21DA697C05108CA0447D43411F45AF384266 (DefineSymbolsResult_t375F3E41F325AB00CE84559A1A3F99B490FF36ED* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16769,7 +16769,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefineSymbolsResult__ctor_mF9ED21DA697C0
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116368
+// Method Definition Index: 116370
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetPlayerSettingsParams__ctor_m4DCB6E47F756DFC6E189815BD3EC5072D168E11B (GetPlayerSettingsParams_t12C7A1B68DFF45C28175E8A69DEBFE77477F1B91* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16785,7 +16785,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetPlayerSettingsParams__ctor_m4DCB6E47F
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116369
+// Method Definition Index: 116371
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerSettingsResult__ctor_m14826EA30857C02C685AAFA7D54A7118F2B2B899 (PlayerSettingsResult_t50336EBCC989A704F4E1EF6155424C1ADCE6C344* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16801,7 +16801,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerSettingsResult__ctor_m14826EA30857
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116370
+// Method Definition Index: 116372
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetPlayerSettingsParams__ctor_mF7DFFF4D466A8941C329BFC4F2BF6D7A3C960EC4 (SetPlayerSettingsParams_tDEA5FA4F1394CD26E16149241B9345E7048FC2E5* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16817,7 +16817,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetPlayerSettingsParams__ctor_mF7DFFF4D4
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116371
+// Method Definition Index: 116373
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetWebGLSettingsParams__ctor_m351A2AF63FAEF9762D6C09D6568DC677B4765955 (GetWebGLSettingsParams_t17D50D2AB0DA9EBC2B71B47DDD314E949281E6CA* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16833,7 +16833,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetWebGLSettingsParams__ctor_m351A2AF63F
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116372
+// Method Definition Index: 116374
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebGLSettingsResult__ctor_m9F12711DF820CFB93553F8D7A614F9E4A93435F8 (WebGLSettingsResult_tE69E45D6C946B68031E9991DACF9C08646825624* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16849,7 +16849,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebGLSettingsResult__ctor_m9F12711DF820C
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116373
+// Method Definition Index: 116375
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetWebGLSettingsParams__ctor_mA198DE5F85CC97B78CE7B3DC1F403ED25572CEDF (SetWebGLSettingsParams_t30040BC3F21C97B1554990ACC45F84B1285EAE58* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16871,7 +16871,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetWebGLSettingsParams__ctor_mA198DE5F85
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116374
+// Method Definition Index: 116376
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetXRSettingsParams__ctor_m9A61F08E39267341351F9303CD692279C0BBC697 (GetXRSettingsParams_tA262DC7B77482C194FD599865FAFF119475D36B3* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16887,7 +16887,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetXRSettingsParams__ctor_m9A61F08E39267
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116375
+// Method Definition Index: 116377
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRSettingsResult__ctor_mCEFA909E259457D3BDD386B8FF8F196D22135F20 (XRSettingsResult_tC0E27911F7873FD862621C45F8CB37E843A86C81* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16934,7 +16934,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRSettingsResult__ctor_mCEFA909E259457D3
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116376
+// Method Definition Index: 116378
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRLoaderInfo__ctor_m71E9293CCEE33955AC047DF8AA4488FBB630E43C (XRLoaderInfo_tF8EB4351E9FF41F44E8F38E191E08A33BFB31517* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16950,7 +16950,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRLoaderInfo__ctor_m71E9293CCEE33955AC04
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116377
+// Method Definition Index: 116379
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XROpenXRFeatureInfo__ctor_mE724BC7B5F50FBF8702721A41EEE2ED3D87F9D70 (XROpenXRFeatureInfo_tC32A2B4581E5A02DD3A93216BE9DE6F6D702687D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16966,7 +16966,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XROpenXRFeatureInfo__ctor_mE724BC7B5F50F
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116378
+// Method Definition Index: 116380
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetXRSettingsParams__ctor_m9A0607DFBD4007D76B677A313315409061EB978A (SetXRSettingsParams_tE3090EB60BF89369CC072DEA7F65820773CBFE14* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16999,7 +16999,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetXRSettingsParams__ctor_m9A0607DFBD400
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116379
+// Method Definition Index: 116381
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ListXRLoadersParams__ctor_m03C397937A7DB147A6EBFC3F71EB14165B9DAB83 (ListXRLoadersParams_t151824E8699B457C77A3CC0456BB47B56333706C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17015,7 +17015,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ListXRLoadersParams__ctor_m03C397937A7DB
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 116380
+// Method Definition Index: 116382
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ListXRLoadersResult__ctor_m9B15E0922246739C96A4F901793014DCCB8CAAB0 (ListXRLoadersResult_tFB8EC0A614775FFADBA62E1C8E9CFF225F8DEFB8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17124,7 +17124,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector2__ctor_m9525B79969AFF
 		return;
 	}
 }
-// Method Definition Index: 121283
+// Method Definition Index: 121418
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t MinMaxCurve_get_mode_m3501926642278B695E0CDFE2E24B641A560B9526_inline (MinMaxCurve_t812D571297EED6498776CC58949A42B172E60E23* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17132,7 +17132,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t MinMaxCurve_get_mode_m350
 		return L_0;
 	}
 }
-// Method Definition Index: 121289
+// Method Definition Index: 121424
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float MinMaxCurve_get_constant_m4F2B7693C00CC9FAEDE1DAD32FEEE893414FBE91_inline (MinMaxCurve_t812D571297EED6498776CC58949A42B172E60E23* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17140,7 +17140,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float MinMaxCurve_get_constant_m4
 		return L_0;
 	}
 }
-// Method Definition Index: 121288
+// Method Definition Index: 121423
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float MinMaxCurve_get_constantMin_mB39AF05209B993DC31AB4247D9BE8D4F80E5D710_inline (MinMaxCurve_t812D571297EED6498776CC58949A42B172E60E23* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17148,7 +17148,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float MinMaxCurve_get_constantMin
 		return L_0;
 	}
 }
-// Method Definition Index: 121287
+// Method Definition Index: 121422
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float MinMaxCurve_get_constantMax_mBC9884017B40BDF911C768F521950370A6B41463_inline (MinMaxCurve_t812D571297EED6498776CC58949A42B172E60E23* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17156,7 +17156,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float MinMaxCurve_get_constantMax
 		return L_0;
 	}
 }
-// Method Definition Index: 121284
+// Method Definition Index: 121419
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float MinMaxCurve_get_curveMultiplier_m3C3EF4A373A3B2E51A4D27B88F7D1ADEA5B35936_inline (MinMaxCurve_t812D571297EED6498776CC58949A42B172E60E23* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17164,7 +17164,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float MinMaxCurve_get_curveMultip
 		return L_0;
 	}
 }
-// Method Definition Index: 121290
+// Method Definition Index: 121425
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* MinMaxCurve_get_curve_mE735424B0F4A9F55699BD82254F159D4226F9661_inline (MinMaxCurve_t812D571297EED6498776CC58949A42B172E60E23* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17172,7 +17172,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR AnimationCurve_tCBFFAAD05CEBB35EF
 		return L_0;
 	}
 }
-// Method Definition Index: 121286
+// Method Definition Index: 121421
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* MinMaxCurve_get_curveMin_m2F6041CAA8760D21D39A6204973B411D7109CF00_inline (MinMaxCurve_t812D571297EED6498776CC58949A42B172E60E23* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17180,7 +17180,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR AnimationCurve_tCBFFAAD05CEBB35EF
 		return L_0;
 	}
 }
-// Method Definition Index: 121285
+// Method Definition Index: 121420
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* MinMaxCurve_get_curveMax_m455705B0A048A51461E94DACD1503EA1DEAB68B8_inline (MinMaxCurve_t812D571297EED6498776CC58949A42B172E60E23* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17253,7 +17253,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Keyframe_set_weightedMode_m3
 		return;
 	}
 }
-// Method Definition Index: 121299
+// Method Definition Index: 121434
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t MinMaxGradient_get_mode_mC4B1A93FD93B41544AED855AB1FC520EC642AA98_inline (MinMaxGradient_tFF31B8EC2855D0074AB86E8B37BEA6609070AC69* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17261,7 +17261,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t MinMaxGradient_get_mode_m
 		return L_0;
 	}
 }
-// Method Definition Index: 121304
+// Method Definition Index: 121439
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F MinMaxGradient_get_color_m534E35D538D549F006E9F90E453D41B92FBAC3BF_inline (MinMaxGradient_tFF31B8EC2855D0074AB86E8B37BEA6609070AC69* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17269,7 +17269,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED02
 		return L_0;
 	}
 }
-// Method Definition Index: 121303
+// Method Definition Index: 121438
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F MinMaxGradient_get_colorMin_mD8698D56F1E88B7EE97638A3DC48AFC3FD2A6664_inline (MinMaxGradient_tFF31B8EC2855D0074AB86E8B37BEA6609070AC69* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17277,7 +17277,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED02
 		return L_0;
 	}
 }
-// Method Definition Index: 121302
+// Method Definition Index: 121437
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F MinMaxGradient_get_colorMax_mB9E445D4D3E2788B10EA785B0BA8A76015FEDD1C_inline (MinMaxGradient_tFF31B8EC2855D0074AB86E8B37BEA6609070AC69* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17285,7 +17285,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED02
 		return L_0;
 	}
 }
-// Method Definition Index: 121305
+// Method Definition Index: 121440
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* MinMaxGradient_get_gradient_m012030F7AEAE915DCC71C80674564E3FFD02FF9D_inline (MinMaxGradient_tFF31B8EC2855D0074AB86E8B37BEA6609070AC69* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17293,7 +17293,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Gradient_tA7FEBE2FDB4929FFF6C9971
 		return L_0;
 	}
 }
-// Method Definition Index: 121301
+// Method Definition Index: 121436
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* MinMaxGradient_get_gradientMin_m906D46F5A5F72C83AF7651A910A97B616342DE4E_inline (MinMaxGradient_tFF31B8EC2855D0074AB86E8B37BEA6609070AC69* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17301,7 +17301,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Gradient_tA7FEBE2FDB4929FFF6C9971
 		return L_0;
 	}
 }
-// Method Definition Index: 121300
+// Method Definition Index: 121435
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* MinMaxGradient_get_gradientMax_m94B2E99380FFCC82F0387C4B1E685DDD5B9C7947_inline (MinMaxGradient_tFF31B8EC2855D0074AB86E8B37BEA6609070AC69* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17329,7 +17329,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED02
 		return L_0;
 	}
 }
-// Method Definition Index: 121270
+// Method Definition Index: 121405
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Burst_get_time_mFE9C4DD3570A906B8399CCCA6746A31AFA29F920_inline (Burst_tFF720C12C0A87FA1F5A7AEAE04A43065A4900858* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17337,7 +17337,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Burst_get_time_mFE9C4DD3570
 		return L_0;
 	}
 }
-// Method Definition Index: 121275
+// Method Definition Index: 121410
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Burst_get_repeatInterval_m3AE1E349F62542CCC4087E73381F70CA968BD9AC_inline (Burst_tFF720C12C0A87FA1F5A7AEAE04A43065A4900858* __this, const RuntimeMethod* method) 
 {
 	{

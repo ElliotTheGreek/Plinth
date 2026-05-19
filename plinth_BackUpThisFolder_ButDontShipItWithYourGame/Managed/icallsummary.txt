@@ -1141,6 +1141,7 @@ UnityEngine.Mesh/MeshDataArray::ApplyToMeshImpl_Injected
 UnityEngine.Mesh/MeshDataArray::CreateNewMeshDatas
 UnityEngine.Mesh/MeshDataArray::ReleaseMeshDatas
 UnityEngine.MeshCollider::get_convex_Injected
+UnityEngine.MeshCollider::set_convex_Injected
 UnityEngine.MeshCollider::set_sharedMesh_Injected
 UnityEngine.MeshFilter::get_mesh_Injected
 UnityEngine.MeshFilter::get_sharedMesh_Injected

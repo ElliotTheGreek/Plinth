@@ -9,17 +9,20 @@ Sibling docs:
 
 ## 1. What Plinth is right now (May 2026)
 
-Plinth was forked from `E:\FlowdotPlatform\FlowDot-VR` on 2026-05-18. The fork retains FlowDot-VR's UI chrome (wrist hand-menu, draggable spatial panels, soft keyboard bridge, XRI ray + poke input) and discards the FlowDot-specific service graph (auth, OAuth, agent runtime, LiveKit calling, characters).
+Plinth was forked from `E:\FlowdotPlatform\FlowDot-VR` on 2026-05-18 and stripped clean on 2026-05-19. The fork retains FlowDot-VR's UI chrome (wrist hand-menu, draggable spatial panels, soft keyboard bridge, XRI ray + poke input) and discards the FlowDot-specific service graph (auth, OAuth, agent runtime, LiveKit calling, characters).
 
-**The strip is not done yet.** The repo currently still contains FlowDot-specific scripts under `Assets/Scripts/FlowDot/` and a FlowDot-named scene. Phase 0 of `ROADMAP.md` performs the strip surgically through the unity-mcp bridge with Unity open, so script references stay consistent and the scene continues to load. Until Phase 0 lands, treat anything FlowDot-named as "to be removed or renamed."
+**Phase 0 strip is complete.** All FlowDot-named scripts, icons, scenes, namespaces, and asmdefs have been renamed or removed. The project compiles clean as `Plinth.Runtime.dll` + `Plinth.Tests.dll` under namespace `Plinth.VR.*`. The active scene is `Assets/Scenes/PlinthMR.unity`. Player Settings carry `Inventaplay` / `Plinth` / `io.inventaplay.plinth`.
 
-The target architecture once stripped is small:
+**Phase 1 is in progress.** A starter cube auto-spawns on launch at world position (0, 1.0, 0.6). The wrist menu opens to the Build tab, where a Mode pill toggles between Object mode (grab the whole cube, two-handed scale + rotate via XRGeneralGrabTransformer) and Edit mode (eight vertex handles on the corners; grab one to deform the mesh in real time). Reset pill restores the cube to a unit shape. Single-object only; the full scene-graph / multi-primitive / save-load work is the rest of Phase 1.
 
-* A single scene `Plinth.unity` with an XR Origin, the wrist menu canvas, and a `Spatial Panels` root for floating windows
-* A `PlinthBootstrap` MonoBehaviour that owns the scene graph, the plugin registry, and the asset library
-* A `SceneGraph` model holding a list of `SceneObject` instances (id, name, transform, mesh source, material)
-* A `PluginRegistry` that lists installed plugins and surfaces their capabilities into UI menus
-* Built-in primitives and glTF / GLB loading are handled in the core. Everything else (AI, asset stores, mesh ops) is delegated to plugins.
+Current architecture:
+
+* Scene `PlinthMR.unity` with an XR Origin (controllers + hand tracking subsystem), the wrist menu canvas, and a `Plinth` root GameObject hosting `PlinthBootstrap`.
+* `PlinthBootstrap` (singleton) spawns the starter cube on `Start()`. Phase 1 rest will swap this hardcoded spawn for a `SceneGraph` + persisted scene load.
+* `PanelController` runs the wrist menu — five nav circles (Settings, Build, Scene, Plugins, More), title row with the Plinth logo and active-view text. Currently registers `SettingsView` and `BuildView`. Scene / Plugins / More log "view not registered yet" with a phase hint when tapped.
+* `EditableObject` is the cube's runtime host. Owns the procedural mesh (24-vert flat-shaded cube), the root `XRGrabInteractable` for Object mode, and 8 `VertexHandle` spheres for Edit mode. Subscribes to `PlinthEditMode.ModeChanged` to flip between the two modes.
+* `PlinthEditMode` is a static singleton with a `Mode` enum (Object / Edit) and a `ModeChanged` event.
+* Built-in primitives and glTF / GLB loading are handled in the core. Everything else (AI, asset stores, mesh ops) will be delegated to plugins from Phase 3 onward.
 
 ## 2. Hard rules
 
@@ -34,49 +37,57 @@ These come from project hygiene and lessons inherited from FlowDot-VR. Break one
 7. **No telemetry, no analytics, no auto-update.** Plinth does not phone home. The user installs plugins consciously; those plugins may call the network, but Plinth itself does not.
 8. **Privacy story is the brand.** "Your VR doesn't phone home unless you install a plugin that does." Don't undermine it.
 
-## 3. Top-level structure (current, will evolve through Phase 0)
+## 3. Top-level structure (current as of 2026-05-19)
 
 ```
 Plinth/
 ├── Assets/
 │   ├── Scenes/
 │   │   ├── SampleScene.unity            Original Meta MR Template scene (untouched, reference)
-│   │   └── FlowDotMR.unity              Active scene, to be renamed Plinth.unity in Phase 0
-│   ├── Scripts/FlowDot/                 To be renamed to Assets/Scripts/Plinth/ in Phase 0
-│   │   ├── UI/                          Wrist panel + spatial panel chrome (KEEP)
-│   │   │   ├── FlowDotPanelController.cs    → PanelController.cs
-│   │   │   ├── SpatialPanel.cs              KEEP
-│   │   │   ├── UiTokens.cs                  KEEP
-│   │   │   ├── RoundedSpriteFactory.cs      KEEP
-│   │   │   ├── VrSoftKeyboardBridge.cs      KEEP
-│   │   │   ├── IFlowDotView.cs              → IPlinthView.cs
-│   │   │   ├── Widgets/                     KEEP (CircleNavButton, PillButton, etc.)
-│   │   │   └── Views/                       PARTIAL — keep SettingsView shell, delete FlowDot-specific views
-│   │   ├── Services/                    REMOVE (HubApiClient, AuthService, CharacterService, etc.)
-│   │   ├── Agent/                       REMOVE (AgentRuntime, OAuthCodexRoute, HubAgentRoute)
-│   │   ├── OAuth/                       REMOVE (all)
-│   │   ├── LiveKit/                     REMOVE (all)
-│   │   ├── Tools/                       REMOVE (FlowDot-specific tool stubs)
-│   │   ├── Navigation/                  KEEP, rename if it references FlowDot
+│   │   └── PlinthMR.unity               THE scene we ship
+│   ├── Scripts/Plinth/                  All Plinth code, namespace Plinth.VR.*
+│   │   ├── Plinth.Runtime.asmdef        Assembly definition (Plinth.VR root namespace)
 │   │   ├── Bootstrap/
-│   │   │   └── FlowDotBootstrap.cs      → PlinthBootstrap.cs, gut FlowDot service wiring
-│   │   └── Config/
-│   │       └── FlowDotConfig.cs         → PlinthConfig.cs, strip FlowDot-specific knobs
+│   │   │   └── PlinthBootstrap.cs       Singleton; spawns the starter cube on Start
+│   │   ├── Scene/
+│   │   │   ├── PlinthEditMode.cs        Static singleton: Object / Edit mode + ModeChanged event
+│   │   │   ├── PlinthCubeMesh.cs        Procedural 24-vert cube + corner→mesh-vert index mapping
+│   │   │   ├── EditableObject.cs        Runtime cube host: mesh + root grab + 8 VertexHandles
+│   │   │   └── VertexHandle.cs          One grabbable sphere per corner (Edit mode)
+│   │   ├── Services/
+│   │   │   ├── PlinthLogger.cs          Dual-channel logger (Debug.Log + android.util.Log tag "Plinth")
+│   │   │   ├── SecureStorage.cs         PlayerPrefs-backed storage (carryover, used by plugins later)
+│   │   │   └── UnityWebRequestExtensions.cs  Task-based async over UnityWebRequest
+│   │   └── UI/
+│   │       ├── PanelController.cs       Wrist menu controller (5 nav circles, view registration)
+│   │       ├── IPlinthView.cs           Interface: Mount / Refresh / SetVisible / Recall / OnFocusChanged
+│   │       ├── SpatialPanel.cs          Draggable spatial-panel factory (carryover)
+│   │       ├── UiTokens.cs              Design system (colors, sizes)
+│   │       ├── RoundedSpriteFactory.cs  Procedural rounded sprites at runtime
+│   │       ├── VrSoftKeyboardBridge.cs  TouchScreenKeyboard ↔ TMP_InputField glue
+│   │       ├── Icons/                   IconImage + MinimalIconLibrary (icon-by-name lookup)
+│   │       ├── Widgets/                 CircleNavButton, PillButton, PillToggle, RowItem
+│   │       └── Views/
+│   │           ├── SettingsView.cs      Phase 0 shell — passthrough toggle + placeholder text
+│   │           └── BuildView.cs         Phase 1 — Mode toggle pill + Reset cube pill
 │   ├── Plugins/Android/
-│   │   └── AndroidManifest.xml          KEEP (overlay keyboard + RECORD_AUDIO permission for plugin use)
-│   ├── Editor/Tests/                    Keep generic widget tests, delete CallView / OAuth / Character tests
-│   ├── UI/Icons/                        Replace logo and icons
+│   │   └── AndroidManifest.xml          oculus.software.overlay_keyboard + RECORD_AUDIO
+│   ├── Editor/Tests/
+│   │   ├── Plinth.Tests.asmdef          EditMode test assembly
+│   │   └── WidgetTests.cs               Widget coverage (CircleNavButton, PillButton, PillToggle, RowItem)
+│   ├── UI/Icons/                        Build.png, Scene.png, Plugins.png, Settings.png, More.png
+│   ├── UI/Logo/                         plinth.png (orb-on-pedestal mark)
 │   ├── XR/, XRI/, Settings/             Unity-managed, keep
 │   └── MRTemplateAssets/                Original MR template assets (untouched)
-├── Packages/manifest.json               No scoped registries; UnityMCPBridge file: ref carries over
-├── ProjectSettings/                     Update Company Name, Product Name, Bundle ID in Phase 0
+├── Packages/manifest.json               No scoped registries; UnityMCPBridge file: ref
+├── ProjectSettings/                     Inventaplay / Plinth / io.inventaplay.plinth
 ├── README.md
 ├── DEV_GUIDE.md (this file)
 ├── ROADMAP.md
 └── PLUGINS.md
 ```
 
-`Library/`, `Temp/`, `Logs/`, `UserSettings/`, `android/`, IL2CPP backup folders, and Burst debug folders are .gitignored (regenerated on next open). The Plinth fork was created with those exclusions in place.
+`Library/`, `Temp/`, `Logs/`, `UserSettings/`, `android/`, IL2CPP backup folders, and Burst debug folders are .gitignored (regenerated on next open).
 
 ## 4. Prerequisites
 
@@ -98,42 +109,61 @@ Current build settings inherited from the fork:
 * `androidApplicationEntry: 2` (GameActivity)
 * Scripting defines: `USE_INPUT_SYSTEM_POSE_CONTROL;USE_STICK_CONTROL_THUMBSTICKS`
 
-Phase 0 updates the Company Name, Product Name, and Bundle Identifier in Player Settings. Until then the project still identifies as `com.DefaultCompany.MixedRealityTemplate`.
+Player Settings carry `Inventaplay` / `Plinth` / `io.inventaplay.plinth` as of 2026-05-19. Build commands are in §9.
 
-## 5. Initial-setup checklist (one-time after fork)
+## 5. First-run smoke test
 
-This list is the operator's responsibility because every step touches a UI Unity exposes only through the editor. Treat it as the Phase 0 checklist.
+After `Window > ElliotTheGreek > MCP Bridge` is open and the project compiles clean, sideload with the §9 commands. In headset you should see:
 
-1. Open `E:\FlowdotPlatform\Plinth\` in Unity Hub (Add → choose folder → Open with 6000.4.5f1).
-2. Wait for the first import to complete. Unity will rebuild the Library folder (~5 minutes).
-3. `Edit > Project Settings > Player`:
-   * Company Name: `Inventaplay`
-   * Product Name: `Plinth`
-   * Override Default Package Name: `io.inventaplay.plinth`
-4. `File > Save Project`.
-5. Rename `Assets/Scenes/FlowDotMR.unity` to `Plinth.unity` (right-click in the Project window, Rename).
-6. Open `Plinth.unity` and make it the active scene. Set it as scene `0` in Build Settings.
-7. Replace `Assets/UI/Logo/flowdot.png` with the Plinth logo (placeholder Plinth wordmark for now).
-8. Run the Phase 0 script strip through unity-mcp (sequence captured in `ROADMAP.md`).
-9. Build once to confirm Player Settings + IL2CPP + Android NDK all align.
+* Wrist menu opens to the Build tab (Build is the default in Phase 1).
+* Title row: small Plinth logo on the left, "Build" text centered.
+* Five nav circles in the bottom bar: Settings, Build, Scene, Plugins, More. Tapping Scene / Plugins / More logs a "view not registered yet (Phase X feature)" message.
+* A 20 cm light-gray cube floats 60 cm in front of you at 1 m height.
+* Build view shows "Mode: Object" pill, "Starter cube: Reset" pill, and status text.
 
-Until step 5 lands the inherited scene name is still `FlowDotMR.unity`. Anything in the docs that says `Plinth.unity` is forward-looking.
+Try:
+1. Grab the cube with one controller. It follows the trigger ray, maintaining the original grab distance.
+2. Grab with both controllers. Pull apart to scale up, push together to scale down. Rotate by moving one controller around the other.
+3. Tap the Mode pill. It flips to "Mode: Edit". Eight olive-green spheres appear at the cube corners; the root-grab is disabled.
+4. Grab a corner sphere. Its center stays at your grip; the mesh corner follows in real time. Release to drop.
+5. Tap Mode again to return to Object. Spheres disappear; the deformed cube is grabbable again.
+6. Tap Reset to restore the canonical 20 cm cube.
 
-## 6. The service graph (target state, post-strip)
+## 6. The service graph
+
+Current state (Phase 0 done + Phase 1 starter cube):
 
 ```
-PlinthBootstrap (single MonoBehaviour, sits on the Plinth root GameObject)
-  ├── SceneGraph              (in-memory list of SceneObjects)
-  │     └── persistence to JSON on local app storage
-  ├── PluginRegistry          (list of installed plugins, MCP clients per plugin)
-  │     └── persistence to JSON on local app storage
-  ├── AssetLibrary            (recent imports, pinned items)
-  └── PanelController         (wrist menu + spatial panels)
-        ├── BuildView         (primitive spawner + recent assets)
-        ├── SceneView         (object list, save/load)
-        ├── PluginsView       (install / configure / disable)
-        ├── SettingsView      (units, snap, themes)
-        └── PluginPanelHosts  (each installed plugin can register one or more panels)
+PlinthBootstrap                                  (singleton on the Plinth root GameObject)
+  └── EditableObject (starter cube)              (spawned on Start at world (0, 1.0, 0.6))
+        ├── XRGrabInteractable (Object mode)     selectMode=Multiple + XRGeneralGrabTransformer for two-handed scale
+        ├── MeshFilter + MeshRenderer            24-vert procedural cube (PlinthCubeMesh)
+        ├── MeshCollider (convex)                rebuilt on every vertex move
+        └── VertexHandles                        8 child spheres, one per corner (Edit mode)
+              └── VertexHandle × 8               XRGrabInteractable each, push corner moves to mesh via Owner.InverseTransformPoint
+
+PanelController                                  (wrist menu controller, on the Spatial Panel Scroll canvas)
+  ├── BuildView                                  Mode pill + Reset pill (active by default in Phase 1)
+  └── SettingsView                               Passthrough toggle + Phase 0 placeholder text
+
+PlinthEditMode (static)                          Object / Edit toggle + ModeChanged event
+```
+
+Planned for the rest of Phase 1 and beyond:
+
+```
+PlinthBootstrap
+  ├── SceneGraph                                 in-memory list of SceneObjects (Phase 1 rest)
+  │     └── persistence to JSON                  Application.persistentDataPath/scenes/*.json
+  ├── AssetLibrary                               recent imports + pinned items (Phase 1 rest / Phase 2)
+  └── PluginRegistry                             MCP clients per installed plugin (Phase 3)
+
+PanelController
+  ├── BuildView                                  expands: full primitive palette + plugin asset sources
+  ├── SceneView                                  object list, save/load (Phase 1 rest)
+  ├── PluginsView                                install / configure / disable (Phase 3)
+  ├── SettingsView                               units / snap / themes (Phase 1+)
+  └── PluginPanelHosts                           one wrist tab per installed plugin's panel capability
 ```
 
 `PlinthBootstrap.Instance` is the static singleton. UI components grab it lazily, never in `OnEnable` early-return branches (the original FlowDot-VR codebase taught us why; see Section 12 — Common Pitfalls).
@@ -175,14 +205,14 @@ If logs go missing from a buffer dump the per-app rate limiter probably rolled t
 
 ## 9. Build, sign, sideload, run
 
-Once Player Settings carry the Plinth identifiers (Phase 0 step 3):
+Player Settings already carry the Plinth identifiers, so the standard flow is:
 
 ```
 cd E:/FlowdotPlatform/Plinth/android
 ./gradlew assembleRelease
 ```
 
-Output: `android/app/build/outputs/apk/release/app-release.apk`. ~5 to 10 minutes on a warm cache.
+Output: `android/app/build/outputs/apk/release/app-release.apk`. ~5 to 10 minutes on a warm cache; first build takes longer because `android/` is regenerated from scratch.
 
 Install on Quest:
 
@@ -199,13 +229,15 @@ Launch:
 adb -s <device-id> shell am start -n io.inventaplay.plinth/com.unity3d.player.UnityPlayerGameActivity
 ```
 
+Alternative: Unity's `Build And Run` in `Build Profiles` builds + installs + launches in one shot. Watch the editor console for "launch failed" popups; if you see one, dismiss it before doing more work — modal dialogs there block the bridge.
+
 ## 10. Testing
 
 Two layers.
 
 ### 10.1 EditMode tests through unity-mcp
 
-`Assets/Editor/Tests/Plinth.Tests.asmdef` (renamed from `FlowDot.Tests.asmdef` in Phase 0) holds Plinth's EditMode tests. Run from Claude or any unity-mcp client:
+`Assets/Editor/Tests/Plinth.Tests.asmdef` holds Plinth's EditMode tests. Run from Claude or any unity-mcp client:
 
 ```
 unity_run_tests(mode=edit, filter=<class>, wait=true)
@@ -213,7 +245,7 @@ unity_run_tests(mode=edit, filter=<class>, wait=true)
 
 Or from the editor: `Window > General > Test Runner > EditMode > Run All`.
 
-The FlowDot-VR widget tests carry over and continue to cover `CircleNavButton`, `PillButton`, `PillToggle`, `RowItem`. The FlowDot-specific tests (`AgentCharacterApiTests`, `BubbleRenderTest`, anything CallView-related) get removed during Phase 0.
+The surviving FlowDot-VR widget tests cover `CircleNavButton`, `PillButton`, `PillToggle`, `RowItem`. FlowDot-specific tests (AgentCharacterApi, BubbleRender, CallView, PermissionCache, LiveKit, etc.) were removed during the Phase 0 strip. Phase 1 tests for `PlinthCubeMesh` corner-mapping and `PlinthEditMode` toggle are open work.
 
 ### 10.2 Live device inspection through unity-mcp
 

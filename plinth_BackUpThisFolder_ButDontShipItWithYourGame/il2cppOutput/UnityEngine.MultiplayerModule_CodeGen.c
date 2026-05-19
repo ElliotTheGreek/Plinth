@@ -20,7 +20,7 @@ static const int32_t s_InvokerIndices[3] =
 {
 	22607,
 	17071,
-	37343,
+	37347,
 };
 IL2CPP_EXTERN_C const Il2CppCodeGenModule g_UnityEngine_MultiplayerModule_CodeGenModule;
 const Il2CppCodeGenModule g_UnityEngine_MultiplayerModule_CodeGenModule = 

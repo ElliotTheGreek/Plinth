@@ -3,11 +3,15 @@ using UnityEngine;
 namespace Plinth.VR.Scene
 {
     /// <summary>
-    /// Procedural cube mesh with 24 verts (6 faces × 4 corners) so each
-    /// face can carry its own normal for flat shading. Each of the 8 unique
-    /// XYZ corner positions maps to 3 mesh-vertex indices, captured in
-    /// <see cref="CornerToMeshIndices"/> so vertex-handle drags can update
-    /// all 3 shared verts at once and the faces stay seamless.
+    /// Procedural cube mesh with 24 verts (6 faces x 4 corners) so each face
+    /// can carry its own normal for flat shading. Each of the 8 unique XYZ
+    /// corner positions maps to 3 mesh-vertex indices, captured in
+    /// <see cref="CornerToMeshIndices"/> so vertex-handle drags can update all
+    /// 3 shared verts at once and the faces stay seamless.
+    ///
+    /// Topology (edges + faces) is also published here so EdgeHandle and
+    /// FaceHandle can build their shapes from corner pairs / corner lists
+    /// without each one re-deriving the cube's topology.
     ///
     /// Corner indexing (matches a right-handed Y-up coordinate system):
     ///   0: (-1,-1,-1)  1: (+1,-1,-1)  2: (+1,+1,-1)  3: (-1,+1,-1)
@@ -18,8 +22,44 @@ namespace Plinth.VR.Scene
         public const int CornerCount = 8;
         public const int MeshVertCount = 24;
 
-        // Each corner's mesh-vertex indices.
+        // Populated by Build(). Each corner's 3 mesh-vertex indices (one per
+        // adjacent face).
         public static readonly int[][] CornerToMeshIndices = new int[CornerCount][];
+
+        /// <summary>
+        /// 12 edges of a cube. Each entry is { cornerA, cornerB }.
+        /// Order: 4 bottom (-Y) ring, 4 top (+Y) ring, 4 vertical pillars.
+        /// </summary>
+        public static readonly int[][] EdgesByCorner = new[]
+        {
+            new[] { 0, 1 },
+            new[] { 1, 5 },
+            new[] { 5, 4 },
+            new[] { 4, 0 },
+            new[] { 3, 2 },
+            new[] { 2, 6 },
+            new[] { 6, 7 },
+            new[] { 7, 3 },
+            new[] { 0, 3 },
+            new[] { 1, 2 },
+            new[] { 5, 6 },
+            new[] { 4, 7 },
+        };
+
+        /// <summary>
+        /// 6 faces of a cube. Each entry is the ordered corner-id list (4 per
+        /// face for a cube). Order matches the face order in Build(): front,
+        /// right, back, left, top, bottom.
+        /// </summary>
+        public static readonly int[][] FacesByCorner = new[]
+        {
+            new[] { 3, 2, 1, 0 }, // Front  (-Z)
+            new[] { 2, 6, 5, 1 }, // Right  (+X)
+            new[] { 6, 7, 4, 5 }, // Back   (+Z)
+            new[] { 7, 3, 0, 4 }, // Left   (-X)
+            new[] { 3, 7, 6, 2 }, // Top    (+Y)
+            new[] { 4, 0, 1, 5 }, // Bottom (-Y)
+        };
 
         // Build a fresh mesh at the given half-extents.
         public static Mesh Build(float halfExtent = 0.1f)
@@ -35,8 +75,8 @@ namespace Plinth.VR.Scene
             corners[6] = new Vector3(+halfExtent, +halfExtent, +halfExtent);
             corners[7] = new Vector3(-halfExtent, +halfExtent, +halfExtent);
 
-            // Each face is 4 corners + 2 triangles. Order: front, right, back, left, top, bottom.
-            // Corner ids per face — counter-clockwise as viewed from outside, Unity convention.
+            // Same face order as FacesByCorner. Counter-clockwise as viewed
+            // from outside, Unity convention.
             var faceCorners = new int[6 * 4]
             {
                 3, 2, 1, 0,   // Front  (-Z)  normal (0,0,-1)
@@ -50,7 +90,7 @@ namespace Plinth.VR.Scene
             var verts = new Vector3[MeshVertCount];
             var normals = new Vector3[MeshVertCount];
             var uvs = new Vector2[MeshVertCount];
-            var tris = new int[6 * 6]; // 6 faces × 2 tris × 3 indices
+            var tris = new int[6 * 6];
 
             var faceNormals = new Vector3[6]
             {
@@ -59,12 +99,11 @@ namespace Plinth.VR.Scene
                 new Vector3(0, +1, 0), new Vector3(0, -1, 0),
             };
 
-            // Reset corner-to-mesh-index map.
             for (int i = 0; i < CornerCount; i++)
             {
                 CornerToMeshIndices[i] = new int[3];
             }
-            var cornerSlot = new int[CornerCount]; // counter for each corner
+            var cornerSlot = new int[CornerCount];
 
             for (int f = 0; f < 6; f++)
             {
@@ -77,7 +116,6 @@ namespace Plinth.VR.Scene
                     int meshIdx = mvBase + k;
                     verts[meshIdx] = corners[cornerId];
                     normals[meshIdx] = faceNormals[f];
-                    // UV: each face is its own (0,0)→(1,1) square.
                     uvs[meshIdx] = k switch
                     {
                         0 => new Vector2(0, 1),
@@ -88,7 +126,6 @@ namespace Plinth.VR.Scene
                     CornerToMeshIndices[cornerId][cornerSlot[cornerId]++] = meshIdx;
                 }
 
-                // Two triangles per face: 0,1,2 and 0,2,3.
                 tris[triBase + 0] = mvBase + 0;
                 tris[triBase + 1] = mvBase + 1;
                 tris[triBase + 2] = mvBase + 2;

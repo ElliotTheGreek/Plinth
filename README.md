@@ -32,17 +32,24 @@ But you don't need FlowDot. You can write your own plugin in any language as lon
 
 | Feature | Status | Phase |
 |---|---|---|
-| Spatial UI (wrist menu, draggable windows, soft keyboard) | Inherited from the FlowDot-VR fork, working | (carried in) |
-| Scene graph + serialization | Planned | Phase 1 |
-| Primitives | Planned | Phase 1 |
-| Selection + XRI manipulation (translate, scale, rotate) | Largely working from inheritance | Phase 1 |
+| Spatial UI (wrist menu, draggable windows, soft keyboard) | Working on device | Phase 0 done |
+| Player Settings identity (Inventaplay / Plinth / `io.inventaplay.plinth`) | Done | Phase 0 done |
+| FlowDot strip (scripts, scene, namespaces, asmdefs, icons, logo) | Done | Phase 0 done |
+| Starter cube auto-spawns on launch | Working on device | Phase 1 partial |
+| Object / Edit mode toggle (Blender-style Tab) | Working on device | Phase 1 partial |
+| Vertex grab in Edit mode | Working on device | Phase 1 partial |
+| Two-handed scale + rotate in Object mode | Working on device | Phase 1 partial |
+| Scene graph + serialization (multi-object, save/load JSON) | Planned | Phase 1 rest |
+| Full primitive palette (sphere, cylinder, plane, capsule, torus) | Planned | Phase 1 rest |
+| Asset library (recent / pinned imports) | Planned | Phase 1 rest |
 | glTF / GLB load | Planned | Phase 2 |
 | Plugin system | Planned | Phase 3 |
 | FlowDot plugin | Planned | Phase 4 |
 | Modeling ops (extrude, subdivide, boolean) | Planned | Phase 6 |
-| Quest 3 / 3S / Pro | Yes, primary target | (current) |
+| Hand tracking on device | Broken (TBD) | side issue |
+| Quest 3 / 3S / Pro | Yes, primary target | current |
 | PCVR (SteamVR via OpenXR) | Planned | Phase 7 |
-| Apple Vision Pro | Possible, not committed | (future) |
+| Apple Vision Pro | Possible, not committed | future |
 
 Full plan in `ROADMAP.md`.
 
@@ -50,12 +57,12 @@ Full plan in `ROADMAP.md`.
 
 Plinth is not yet packaged for end users. To run from source you need:
 
-* Unity 6000.3.9f1 (Unity 6.3) with the Android Build Support module
+* Unity 6000.4.5f1 (Unity 6.4) with the Android Build Support module
 * A Meta Quest device in developer mode with USB pairing
 * ADB on your path
 * Visual Studio Build Tools (Windows) or Xcode Command Line Tools (macOS) for IL2CPP
 
-Open the repo as a Unity project. The active scene during early development is the inherited `Assets/Scenes/FlowDotMR.unity`; this will be renamed to `Plinth.unity` during the Phase 0 strip. Build instructions live in `DEV_GUIDE.md`.
+Open the repo as a Unity project. The active scene is `Assets/Scenes/PlinthMR.unity` (set as scene 0 in Build Settings). Build instructions live in `DEV_GUIDE.md`.
 
 ## Contributing
 

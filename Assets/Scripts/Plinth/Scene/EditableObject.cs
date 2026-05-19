@@ -9,28 +9,47 @@ namespace Plinth.VR.Scene
 {
     /// <summary>
     /// A single editable Plinth scene object. Currently hardcoded to a cube
-    /// primitive — Phase 1's "Hello, world." Future phases add sphere,
-    /// cylinder, glTF-loaded meshes, etc.
+    /// primitive — Phase 1's "Hello, world." Future phases add other
+    /// primitives via the IEditableTopology interface (Phase 1c).
     ///
-    /// Two interaction modes:
-    ///   - <see cref="PlinthEditMode.Mode.Object"/> — XRGrabInteractable on
-    ///     the root is active; vertex handles are hidden. Grab and move the
-    ///     whole cube.
-    ///   - <see cref="PlinthEditMode.Mode.Edit"/> — root grab is disabled;
-    ///     8 vertex handles spawn at the corners. Grab a handle to move
-    ///     that corner; the mesh recomputes in real time.
+    /// Three modes of interaction:
+    ///
+    ///   - PlinthEditMode.Mode.Object  → root XRGrabInteractable active,
+    ///     handle groups hidden. Grab and move/rotate/scale the whole cube
+    ///     (two-handed scale via XRGeneralGrabTransformer).
+    ///
+    ///   - PlinthEditMode.Mode.Edit + SubMode.Vertex → 8 vertex spheres
+    ///     visible. Grab a sphere to move 1 corner.
+    ///
+    ///   - PlinthEditMode.Mode.Edit + SubMode.Edge → 12 edge cylinders
+    ///     visible. Grab one to rigid-slide both endpoint corners by the
+    ///     same delta.
+    ///
+    ///   - PlinthEditMode.Mode.Edit + SubMode.Face → 6 face polygons
+    ///     visible. Grab one to rigid-slide all corners of that face by the
+    ///     same delta.
+    ///
+    /// All 26 handles are spawned at Awake and parked under three group
+    /// transforms (vertex / edge / face). Only the active group is
+    /// SetActive(true) at any time, so XRI's hover/select detection only
+    /// runs on the currently-relevant handle set.
     /// </summary>
     public class EditableObject : MonoBehaviour
     {
-        public float HalfExtent = 0.1f; // 20 cm cube by default.
+        public float HalfExtent = 0.1f;
 
         Mesh _mesh;
         Vector3[] _verts;
-        Vector3[] _cornerPositions;       // 8 entries, mesh-local
+        Vector3[] _cornerPositions;
         XRGrabInteractable _rootGrab;
         MeshCollider _meshCollider;
-        readonly List<VertexHandle> _handles = new List<VertexHandle>();
-        Transform _handlesRoot;
+
+        Transform _vertexHandlesRoot;
+        Transform _edgeHandlesRoot;
+        Transform _faceHandlesRoot;
+        readonly List<VertexHandle> _vertexHandles = new List<VertexHandle>();
+        readonly List<EdgeHandle> _edgeHandles = new List<EdgeHandle>();
+        readonly List<FaceHandle> _faceHandles = new List<FaceHandle>();
 
         public static EditableObject Spawn(Vector3 worldPosition, Quaternion worldRotation, Transform parent = null)
         {
@@ -44,27 +63,39 @@ namespace Plinth.VR.Scene
         {
             BuildMesh();
             BuildRootGrab();
-            BuildHandles();
-            ApplyMode(PlinthEditMode.Current);
+            BuildVertexHandles();
+            BuildEdgeHandles();
+            BuildFaceHandles();
+            BuildSubModeIndicator();
+            RefreshActiveHandleGroup();
+        }
+
+        void BuildSubModeIndicator()
+        {
+            SubModeIndicator.Build(this);
         }
 
         void OnEnable()
         {
-            PlinthEditMode.ModeChanged += ApplyMode;
+            PlinthEditMode.ModeChanged += OnModeChanged;
+            PlinthEditMode.SubModeChanged += OnSubModeChanged;
         }
 
         void OnDisable()
         {
-            PlinthEditMode.ModeChanged -= ApplyMode;
+            PlinthEditMode.ModeChanged -= OnModeChanged;
+            PlinthEditMode.SubModeChanged -= OnSubModeChanged;
         }
+
+        void OnModeChanged(PlinthEditMode.Mode _) => RefreshActiveHandleGroup();
+        void OnSubModeChanged(PlinthEditMode.SubMode _) => RefreshActiveHandleGroup();
+
+        public Vector3 GetCornerPosition(int cornerId) => _cornerPositions[cornerId];
 
         void BuildMesh()
         {
             _mesh = PlinthCubeMesh.Build(HalfExtent);
             _verts = _mesh.vertices;
-
-            // Snapshot the 8 corner positions so OnVertexMoved can write
-            // back the canonical local positions for each handle.
             _cornerPositions = PlinthCubeMesh.DefaultCorners(HalfExtent);
 
             var mf = gameObject.AddComponent<MeshFilter>();
@@ -72,10 +103,8 @@ namespace Plinth.VR.Scene
 
             var mr = gameObject.AddComponent<MeshRenderer>();
             var mat = new Material(Shader.Find("Universal Render Pipeline/Lit"));
-            mat.color = new Color(0.85f, 0.85f, 0.85f, 1f); // neutral light gray
+            mat.color = new Color(0.85f, 0.85f, 0.85f, 1f);
             mr.material = mat;
-            mr.shadowCastingMode = UnityEngine.Rendering.ShadowCastingMode.On;
-            mr.receiveShadows = true;
 
             _meshCollider = gameObject.AddComponent<MeshCollider>();
             _meshCollider.sharedMesh = _mesh;
@@ -84,7 +113,6 @@ namespace Plinth.VR.Scene
 
         void BuildRootGrab()
         {
-            // The cube's whole-body grab. Disabled in Edit mode.
             var rb = gameObject.AddComponent<Rigidbody>();
             rb.isKinematic = true;
             rb.useGravity = false;
@@ -97,75 +125,141 @@ namespace Plinth.VR.Scene
             _rootGrab.trackScale = true;
             _rootGrab.throwOnDetach = false;
             _rootGrab.useDynamicAttach = true;
-            // Multi-grab: allow two interactors to hold the cube at once
-            // so two-handed scale + rotate works the Blender / Gravity
-            // Sketch way. Default Single mode kicks off the first hand
-            // when a second hand grabs.
             _rootGrab.selectMode = InteractableSelectMode.Multiple;
 
-            // The general grab transformer is what actually turns two
-            // simultaneous grabs into a scale + rotate. Without it,
-            // XRGrabInteractable's default transformer chain only does
-            // single-grab translate+rotate.
-            //
-            // thresholdMoveRatioForScale = 0 disables XRI's default 5%
-            // dead-zone before scaling kicks in. With the dead zone the
-            // two-handed scale feels "approximate" — small grip-distance
-            // changes are ignored and the cube only resizes once the user
-            // has moved their hands at least 5% of the starting distance.
-            // Setting it to 0 makes the scale track the grips 1:1.
             var transformer = gameObject.AddComponent<XRGeneralGrabTransformer>();
             transformer.allowTwoHandedScaling = true;
             transformer.allowTwoHandedRotation = XRGeneralGrabTransformer.TwoHandedRotationMode.FirstHandDirectedTowardsSecondHand;
             transformer.thresholdMoveRatioForScale = 0f;
-            transformer.clampScaling = false; // don't cap min/max for now — Phase 1 wants raw feel
+            transformer.clampScaling = false;
         }
 
-        void BuildHandles()
+        void BuildVertexHandles()
         {
             var rootGo = new GameObject("VertexHandles");
             rootGo.transform.SetParent(transform, false);
-            _handlesRoot = rootGo.transform;
-
+            _vertexHandlesRoot = rootGo.transform;
             for (int i = 0; i < PlinthCubeMesh.CornerCount; i++)
             {
-                var h = VertexHandle.Build(_handlesRoot, i, _cornerPositions[i], this);
-                _handles.Add(h);
+                var h = VertexHandle.Build(_vertexHandlesRoot, i, _cornerPositions[i], this);
+                _vertexHandles.Add(h);
             }
         }
 
-        void ApplyMode(PlinthEditMode.Mode mode)
+        void BuildEdgeHandles()
         {
-            bool isEdit = mode == PlinthEditMode.Mode.Edit;
+            var rootGo = new GameObject("EdgeHandles");
+            rootGo.transform.SetParent(transform, false);
+            _edgeHandlesRoot = rootGo.transform;
+            for (int i = 0; i < PlinthCubeMesh.EdgesByCorner.Length; i++)
+            {
+                var pair = PlinthCubeMesh.EdgesByCorner[i];
+                var h = EdgeHandle.Build(_edgeHandlesRoot, i, pair[0], pair[1], this);
+                _edgeHandles.Add(h);
+            }
+        }
 
-            if (_rootGrab != null) _rootGrab.enabled = !isEdit;
-            if (_handlesRoot != null) _handlesRoot.gameObject.SetActive(isEdit);
-
-            PlinthLogger.Info("Editable", $"Mode -> {mode}");
+        void BuildFaceHandles()
+        {
+            var rootGo = new GameObject("FaceHandles");
+            rootGo.transform.SetParent(transform, false);
+            _faceHandlesRoot = rootGo.transform;
+            for (int i = 0; i < PlinthCubeMesh.FacesByCorner.Length; i++)
+            {
+                var cornerIds = PlinthCubeMesh.FacesByCorner[i];
+                var h = FaceHandle.Build(_faceHandlesRoot, i, cornerIds, this);
+                _faceHandles.Add(h);
+            }
         }
 
         /// <summary>
-        /// Called by a VertexHandle when its local position changes while
-        /// grabbed. Updates the 3 mesh-vertex indices that share this
-        /// corner and recomputes normals + collider.
+        /// Show the right handle group for the current Mode + SubMode, hide
+        /// the others, and rebuild the now-visible group from current corner
+        /// data (so visuals are coherent even if corners moved while this
+        /// group was hidden).
         /// </summary>
+        void RefreshActiveHandleGroup()
+        {
+            var mode = PlinthEditMode.Current;
+            var sub = PlinthEditMode.CurrentSubMode;
+            bool inEdit = mode == PlinthEditMode.Mode.Edit;
+
+            if (_rootGrab != null) _rootGrab.enabled = !inEdit;
+
+            bool vertexActive = inEdit && sub == PlinthEditMode.SubMode.Vertex;
+            bool edgeActive   = inEdit && sub == PlinthEditMode.SubMode.Edge;
+            bool faceActive   = inEdit && sub == PlinthEditMode.SubMode.Face;
+
+            if (_vertexHandlesRoot != null) _vertexHandlesRoot.gameObject.SetActive(vertexActive);
+            if (_edgeHandlesRoot   != null) _edgeHandlesRoot.gameObject.SetActive(edgeActive);
+            if (_faceHandlesRoot   != null) _faceHandlesRoot.gameObject.SetActive(faceActive);
+
+            if (vertexActive)
+            {
+                for (int i = 0; i < _vertexHandles.Count; i++)
+                {
+                    _vertexHandles[i].transform.localPosition = _cornerPositions[i];
+                }
+            }
+            else if (edgeActive)
+            {
+                for (int i = 0; i < _edgeHandles.Count; i++) _edgeHandles[i].RebuildShape();
+            }
+            else if (faceActive)
+            {
+                for (int i = 0; i < _faceHandles.Count; i++) _faceHandles[i].RebuildShape();
+            }
+
+            PlinthLogger.Info("Editable", $"Mode={mode} SubMode={sub}");
+        }
+
+        /// <summary>Called by VertexHandle when its corner moves to an absolute mesh-local position.</summary>
         public void OnVertexMoved(int cornerId, Vector3 newLocalPos)
         {
             if (cornerId < 0 || cornerId >= PlinthCubeMesh.CornerCount) return;
             _cornerPositions[cornerId] = newLocalPos;
+            ApplyCornersToMesh();
+            RefreshVisibleNeighborHandles();
+        }
 
-            var indices = PlinthCubeMesh.CornerToMeshIndices[cornerId];
-            for (int i = 0; i < indices.Length; i++)
+        /// <summary>Called by EdgeHandle while grabbed. deltaLocal is the per-frame motion.</summary>
+        public void OnEdgeMoved(int edgeId, Vector3 deltaLocal)
+        {
+            if (edgeId < 0 || edgeId >= PlinthCubeMesh.EdgesByCorner.Length) return;
+            var pair = PlinthCubeMesh.EdgesByCorner[edgeId];
+            _cornerPositions[pair[0]] += deltaLocal;
+            _cornerPositions[pair[1]] += deltaLocal;
+            ApplyCornersToMesh();
+            RefreshVisibleNeighborHandles();
+        }
+
+        /// <summary>Called by FaceHandle while grabbed. deltaLocal is the per-frame motion.</summary>
+        public void OnFaceMoved(int faceId, Vector3 deltaLocal)
+        {
+            if (faceId < 0 || faceId >= PlinthCubeMesh.FacesByCorner.Length) return;
+            var corners = PlinthCubeMesh.FacesByCorner[faceId];
+            for (int i = 0; i < corners.Length; i++)
             {
-                _verts[indices[i]] = newLocalPos;
+                _cornerPositions[corners[i]] += deltaLocal;
             }
+            ApplyCornersToMesh();
+            RefreshVisibleNeighborHandles();
+        }
 
+        void ApplyCornersToMesh()
+        {
+            for (int c = 0; c < PlinthCubeMesh.CornerCount; c++)
+            {
+                var indices = PlinthCubeMesh.CornerToMeshIndices[c];
+                var pos = _cornerPositions[c];
+                for (int j = 0; j < indices.Length; j++)
+                {
+                    _verts[indices[j]] = pos;
+                }
+            }
             _mesh.vertices = _verts;
             _mesh.RecalculateNormals();
             _mesh.RecalculateBounds();
-
-            // Collider rebuild — only the convex hull is used for selection
-            // and collision, so refresh it as the mesh deforms.
             if (_meshCollider != null)
             {
                 _meshCollider.sharedMesh = null;
@@ -174,33 +268,59 @@ namespace Plinth.VR.Scene
         }
 
         /// <summary>
-        /// Restore the cube to its starting unit shape. Called by the
-        /// "Reset cube" pill on BuildView.
+        /// After any corner movement, refresh handles in the visible group so
+        /// their shapes stay coherent. Skips whichever handle is currently
+        /// grabbed (XRI owns its transform during a grab).
         /// </summary>
+        void RefreshVisibleNeighborHandles()
+        {
+            if (PlinthEditMode.Current != PlinthEditMode.Mode.Edit) return;
+            var sub = PlinthEditMode.CurrentSubMode;
+
+            if (sub == PlinthEditMode.SubMode.Vertex)
+            {
+                for (int i = 0; i < _vertexHandles.Count; i++)
+                {
+                    var h = _vertexHandles[i];
+                    if (!h.IsGrabbed) h.transform.localPosition = _cornerPositions[i];
+                }
+            }
+            else if (sub == PlinthEditMode.SubMode.Edge)
+            {
+                for (int i = 0; i < _edgeHandles.Count; i++)
+                {
+                    if (!_edgeHandles[i].IsGrabbed) _edgeHandles[i].RebuildShape();
+                }
+            }
+            else
+            {
+                for (int i = 0; i < _faceHandles.Count; i++)
+                {
+                    if (!_faceHandles[i].IsGrabbed) _faceHandles[i].RebuildShape();
+                }
+            }
+        }
+
+        /// <summary>Restore the cube to its canonical starting shape.</summary>
         public void ResetShape()
         {
             var canonical = PlinthCubeMesh.DefaultCorners(HalfExtent);
             for (int i = 0; i < PlinthCubeMesh.CornerCount; i++)
             {
                 _cornerPositions[i] = canonical[i];
-                if (i < _handles.Count && _handles[i] != null)
-                {
-                    _handles[i].transform.localPosition = canonical[i];
-                }
-                var indices = PlinthCubeMesh.CornerToMeshIndices[i];
-                for (int j = 0; j < indices.Length; j++)
-                {
-                    _verts[indices[j]] = canonical[i];
-                }
             }
-            _mesh.vertices = _verts;
-            _mesh.RecalculateNormals();
-            _mesh.RecalculateBounds();
-            if (_meshCollider != null)
+            ApplyCornersToMesh();
+
+            // Re-snap all handle visuals from the canonical positions, even
+            // hidden ones, so the next sub-mode switch shows them in the
+            // right place without a one-frame jitter.
+            for (int i = 0; i < _vertexHandles.Count; i++)
             {
-                _meshCollider.sharedMesh = null;
-                _meshCollider.sharedMesh = _mesh;
+                if (_vertexHandles[i] != null) _vertexHandles[i].transform.localPosition = canonical[i];
             }
+            for (int i = 0; i < _edgeHandles.Count; i++) _edgeHandles[i]?.RebuildShape();
+            for (int i = 0; i < _faceHandles.Count; i++) _faceHandles[i]?.RebuildShape();
+
             PlinthLogger.Info("Editable", "Cube reset to unit shape");
         }
     }

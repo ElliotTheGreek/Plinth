@@ -89,14 +89,15 @@ namespace Plinth.VR.UI
                 PlinthLogger.Info("Panel", "Created Spatial Panels root (none assigned in inspector)");
             }
 
-            // Phase 0: only SettingsView is registered. Build, Scene, and
-            // Plugins views land in subsequent phases (ROADMAP.md). The
-            // corresponding nav circles still appear in the bottom bar so
-            // the layout is final; tapping them logs a "view not registered
-            // yet" message instead of crashing.
+            // Phase 1: Settings + Build registered. Scene + Plugins views
+            // land in subsequent phases (ROADMAP.md). The corresponding nav
+            // circles still appear in the bottom bar so the layout is
+            // final; tapping them logs a "view not registered yet" message
+            // instead of crashing.
             RegisterView(SettingsView.Build(BodyContainer));
+            RegisterView(BuildView.Build(BodyContainer));
 
-            ShowView("settings");
+            ShowView("build");
         }
 
         void BuildTitle()
@@ -230,7 +231,6 @@ namespace Plinth.VR.UI
         // Helper to give nicer not-yet-implemented messages per the roadmap.
         static string ViewPhase(string key) => key switch
         {
-            "build"   => "1",
             "scene"   => "1 or 2",
             "plugins" => "3",
             _         => "later"
